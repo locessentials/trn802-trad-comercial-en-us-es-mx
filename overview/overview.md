@@ -19,12 +19,12 @@ El curso se estructura en **cuatro unidades temáticas** que ofrecen una progres
 - **4 meses en total**  
 - **4 unidades** con un proyecto integrador de evaluación
 
-### Unidad 1: Introducción a la traducción comercial y publicitaria
+### Unidad 1: introducción a la traducción comercial y publicitaria
 **Semanas 1-2**
 - Semana 1: Introducción a la traducción comercial y publicitaria
 - Semana 2: Voz de marca, perfiles de audiencia y propósito comunicativo
 
-### Unidad 2: Comunicaciones informativas y la traducción
+### Unidad 2: comunicaciones informativas y la traducción
 **Semanas 3-8**
 - Semana 3: Fundamentos teóricos de las comunicaciones empresariales internacionales
 - Semana 4: Correspondencia con proveedores
@@ -33,7 +33,7 @@ El curso se estructura en **cuatro unidades temáticas** que ofrecen una progres
 - Semana 7: Comunicaciones internas (políticas, correos, memorandos, informes, presentaciones)
 - Semana 8: Resumen y proyecto comercial informativo
 
-### Unidad 3: Comunicaciones persuasivas y la transcreación
+### Unidad 3: comunicaciones persuasivas y la transcreación
 **Semanas 9-14**
 - Semana 9: Fundamentos teóricos de la publicidad y el marketing (recorrido del comprador, empresas B2C y B2B)
 - Semana 10: Publicidad impresa y marketing digital
@@ -42,7 +42,7 @@ El curso se estructura en **cuatro unidades temáticas** que ofrecen una progres
 - Semana 13: Eslóganes, lemas y textos creativos
 - Semana 14: Resumen y proyecto de transcreación persuasiva
 
-### Unidad 4: Conclusiones del curso y proyectos finales
+### Unidad 4: conclusiones del curso y proyectos finales
 **Semanas 15-17**
 - Semana 15: Introducción a los proyectos finales
 - Semana 16: Proyecto final - traducción (Examen parcial 3)

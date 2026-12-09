@@ -1,13 +1,11 @@
 ---
 layout: default
-title: Conclusión de la Unidad 1
+title: Conclusión - unidad 1
 parent: Unidad 1
 nav_order: 3
 ---
 
-# Conclusión de la Unidad 1: Introducción a la Traducción Comercial y Publicitaria
-
-## Lo Que Has Logrado
+# Conclusión de la unidad 1: introducción a la traducción comercial y publicitaria
 
 Durante esta primera unidad, has desarrollado las competencias conceptuales fundamentales para la traducción comercial y publicitaria. Has aprendido a identificar las características distintivas de estos campos especializados, a reconocer oportunidades profesionales en el mercado laboral, y a comprender los elementos estratégicos que guían las decisiones de traducción en contextos empresariales.
 
@@ -39,48 +37,18 @@ Este conocimiento conceptual servirá como base sólida para todas las unidades 
 
 - **La base conceptual establecida** te prepara para abordar tanto la precisión terminológica requerida en comunicaciones comerciales como la creatividad cultural necesaria en la transcreación publicitaria.
 
-## Lista de Autoevaluación
-
-Califica tu confianza (escala 1-5) en estas competencias de la Unidad 1:
-
-### Fundamentos Profesionales
-- [ ] Identificar características distintivas de la traducción comercial y publicitaria
-- [ ] Reconocer oportunidades profesionales en estos campos especializados
-- [ ] Comprender el perfil del traductor comercial y publicitario
-
-### Análisis de Voz de Marca
-- [ ] Definir y analizar elementos de la voz de marca
-- [ ] Identificar voz de marca en textos corporativos reales
-- [ ] Relacionar voz de marca con decisiones de traducción
-
-### Perfiles de Audiencia
-- [ ] Comprender conceptos de segmentación de audiencia
-- [ ] Crear buyer personas para mercados hispanohablantes
-- [ ] Aplicar análisis de audiencia a estrategias de traducción
-
-### Propósito Comunicativo
-- [ ] Determinar el propósito comunicativo de textos empresariales
-- [ ] Diferenciar entre textos informativos y persuasivos
-- [ ] Integrar propósito comunicativo en decisiones de traducción
-
-### Integración Estratégica
-- [ ] Relacionar voz de marca, audiencia y propósito en análisis integral
-- [ ] Aplicar estos conceptos a casos de estudio empresariales
-- [ ] Comprender la progresión hacia transcreación publicitaria
-
 ## Preguntas de Reflexión
 
 Considera estas preguntas mientras avanzas en el curso:
 
-1. **Comprensión Profesional:** ¿Cómo ha evolucionado tu comprensión de la traducción comercial y publicitaria como especialidades profesionales?
-2. **Análisis Estratégico:** ¿Qué aspectos del análisis de voz de marca consideras más desafiantes?
-3. **Audiencia y Cultura:** ¿Cómo influyen los perfiles de audiencia hispanohablante en tus decisiones de traducción?
-4. **Propósito Comunicativo:** ¿Qué conexiones has identificado entre propósito comunicativo y estrategias de traducción?
+1. **Comprensión Profesional:** ¿cómo ha evolucionado tu comprensión de la traducción comercial y publicitaria como especialidades profesionales?
+2. **Análisis Estratégico:** ¿qué aspectos del análisis de voz de marca consideras más desafiantes?
+3. **Audiencia y Cultura:** ¿cómo influyen los perfiles de audiencia hispanohablante en tus decisiones de traducción?
+4. **Propósito Comunicativo:** ¿qué conexiones has identificado entre propósito comunicativo y estrategias de traducción?
 
-## Mirando Hacia Adelante
+## Mirando hacia adelante
 
 Tu sólida base conceptual en traducción comercial y publicitaria te prepara para la Unidad 2, donde aplicaremos estos conocimientos a comunicaciones informativas empresariales. Los conceptos de voz de marca, perfiles de audiencia y propósito comunicativo que has desarrollado serán esenciales al trabajar con documentación comercial, contratos, correspondencia con proveedores y materiales técnicos.
-
 
 ---
 
@@ -97,4 +65,4 @@ Copia la conclusión descargada y prueba estos prompts:
 
 ---
 
-**¿Todo listo para el siguiente desafío?** Continúa con la [Unidad 2: Comunicaciones Informativas](../unidad2/unidad2-resumen.md) para aplicar estos conceptos fundamentales a la traducción de documentos empresariales, contratos comerciales y comunicaciones corporativas.
+**¿Todo listo para el siguiente desafío?** Continúa con la [Unidad 2: Comunicaciones informativas](../unidad2/unidad2-resumen.md) para aplicar estos conceptos fundamentales a la traducción de documentos empresariales, contratos comerciales y comunicaciones corporativas.
