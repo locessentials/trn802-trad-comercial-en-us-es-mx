@@ -15,14 +15,14 @@ Este curso ha sido diseñado para minimizar las barreras educativas y promover e
 
 Todo el contenido instruccional está escrito en [**formato Markdown**](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) y está disponible gratuitamente por varias razones clave:
 
-- **Realidad de integración con IAG**: Los estudiantes copiarán el contenido del curso en sistemas de IAG independientemente de las restricciones de formato
+- **Realidad de integración con IAG**: lxs estudiantes copiarán el contenido del curso en sistemas de IAG independientemente de las restricciones de formato
 - **Accesibilidad**: La información debe ser fácilmente accesible tanto para humanos que leen en la web como para sistemas de IAG que procesan el contenido
 - **Formato a prueba del futuro**: Markdown asegura que el contenido permanezca legible y portable a través de plataformas y tiempo
 - **Aprendizaje sin fricciones**: Al proporcionar contenido en formatos compatibles con IAG, eliminamos la fricción del proceso de aprendizaje
 
 Como señaló Andrej Karpathy en su charla de [Y Combinator 2025](https://youtu.be/LCEmiRjPEtQ?si=mF66ukvERR6BPUc7), escribir contenido instruccional en Markdown se está convirtiendo en una mejor práctica. En lugar de hacer que la información sea difícil de acceder a través de PDFs o sistemas de visualización complejos, este enfoque proporciona contenido optimizado para interpretación tanto por humanos como por máquinas.
 
-Este proyecto refleja la creencia de que las barreras educativas deben ser minimizadas. Los estudiantes encontrarán maneras de acceder y usar contenido con asistencia de IAG de todos modos—mejor diseñemos la experiencia para que sea excelente para todos y cada sistema involucrado.
+Este proyecto refleja la creencia de que las barreras educativas deben ser minimizadas. Lxs estudiantes encontrarán maneras de acceder y usar contenido con asistencia de IAG de todos modos—mejor diseñemos la experiencia para que sea excelente para todos y cada sistema involucrado.
 
 ---
 

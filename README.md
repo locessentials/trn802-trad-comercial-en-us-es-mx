@@ -1,25 +1,25 @@
-# Trn802: Traducción Comercial y Publicitaria B>A (ENG-USA>ESP-MEX)
+# Trn802: Traducción comercial y publicitaria B>A (ENG-USA>ESP-MEX)
 
 ## Motivación
 
-Este sitio del curso representa un nuevo enfoque para la entrega de contenido educativo en la era de la IA. En lugar de luchar contra la realidad de que los estudiantes utilizan cada vez más sistemas de IA generativa para tutoría y apoyo al aprendizaje, este proyecto lo abraza.
+Este sitio del curso representa un nuevo enfoque para la entrega de contenido educativo en la era de la IA. En lugar de luchar contra la realidad de que lxs estudiantes utilizan cada vez más sistemas de IA generativa para tutoría y apoyo al aprendizaje, este proyecto lo abraza.
 
-### Diseñando para Consumo Humano y de IAG
+### Diseñando para consumo humano y de IAG
 
 Todo el contenido instruccional está escrito en Markdown y está disponible gratuitamente por varias razones clave:
 
-- **Realidad de Integración con IAG**: Los estudiantes copiarán el contenido del curso en sistemas de IAG independientemente de las restricciones de formato
-- **Accesibilidad**: La información debe ser fácilmente accesible tanto para humanos que leen en la web como para sistemas de IAG que procesan el contenido
-- **Formato a Prueba del Futuro**: Markdown asegura que el contenido permanezca legible y portable a través de plataformas y tiempo
-- **Aprendizaje Sin Fricciones**: Al proporcionar contenido en formatos compatibles con IAG, eliminamos la fricción del proceso de aprendizaje
+- **Realidad de integración con IAG**: lxs estudiantes copiarán el contenido del curso en sistemas de IAG independientemente de las restricciones de formato
+- **Accesibilidad**: la información debe ser fácilmente accesible tanto para humanos que leen en la web como para sistemas de IAG que procesan el contenido
+- **Formato a prueba del futuro**: Markdown asegura que el contenido permanezca legible y portable a través de plataformas y tiempo
+- **Aprendizaje sin fricciones**: al proporcionar contenido en formatos compatibles con IAG, eliminamos la fricción del proceso de aprendizaje
 
 Como señaló Andrej Karpathy en su charla de [Y Combinator 2025](https://youtu.be/LCEmiRjPEtQ?si=mF66ukvERR6BPUc7), escribir contenido instruccional en Markdown se está convirtiendo en una mejor práctica. En lugar de hacer que la información sea difícil de acceder a través de PDFs o sistemas de visualización complejos, este enfoque proporciona contenido optimizado para interpretación tanto por humanos como por máquinas.
 
-Este proyecto refleja la creencia de que las barreras educativas deben ser minimizadas. Los estudiantes encontrarán maneras de acceder y usar contenido con asistencia de IAG de todos modos—mejor diseñemos la experiencia para que sea excelente para todos y cada sistema involucrado.
+Este proyecto refleja la creencia de que las barreras educativas deben ser minimizadas. Lxs estudiantes encontrarán maneras de acceder y usar contenido con asistencia de IAG de todos modos—mejor diseñemos la experiencia para que sea excelente para todos y cada sistema involucrado.
 
-## Estructura del Curso
+## Estructura del curso
 
-### Organización de Carpetas
+### Organización de carpetas
 
 ```
 ├── README.md                 # Este archivo
@@ -70,30 +70,30 @@ Este proyecto refleja la creencia de que las barreras educativas deben ser minim
 
 ### Navegación
 
-- **Sitio Web del Curso**: [http://trn802.locessentials.com](http://trn802.locessentials.com)
-- **Archivos Markdown Crudos**: Todos los archivos de contenido están disponibles en su formato Markdown crudo para copiado fácil
-- **Instrucciones de Descarga**: Cada página incluye enlaces a los archivos del repositorio de GitHub para descarga fácil
-- **Integración con IAG**: Copia cualquier contenido de archivo .md directamente en ChatGPT, Claude, o tu sistema de IAG preferido
+- **Sitio web del curso**: [http://trn802.locessentials.com](http://trn802.locessentials.com)
+- **Archivos Markdown crudos**: todos los archivos de contenido están disponibles en su formato Markdown crudo para copiado fácil
+- **Instrucciones de descarga**: cada página incluye enlaces a los archivos del repositorio de GitHub para descarga fácil
+- **Integración con IAG**: copia cualquier contenido de archivo .md directamente en ChatGPT, Claude, o tu sistema de IAG preferido
 
-## Usando Este Contenido
+## Usando este contenido
 
-### Para Estudiantes
+### Para estudiantes
 - Lee el contenido directamente en el sitio de GitHub Pages
 - Practica transcreación copiando textos comerciales para análisis con sistemas de tutoría de IAG
 - Descarga materiales publicitarios para análisis de voz de marca sin conexión
 - Contribuye mejoras a través de pull requests (¡práctica profesional real!)
 
-### Para Educadores
+### Para educadores
 - Haz fork de este repositorio para crear tu propio curso
 - Adapta la estructura de contenido para diferentes materias
 - Mantén el formato Markdown compatible con IAG para máxima accesibilidad
 
-### Para Sistemas de IAG
+### Para sistemas de IAG
 - El contenido está estructurado con encabezados claros y organización lógica
 - El formato Markdown asegura análisis e interpretación limpios
 - Todos los materiales están disponibles sin restricciones de acceso
 
-## Detalles Técnicos
+## Detalles técnicos
 
 Este sitio está construido usando:
 - **GitHub Pages**: Hosting gratuito con despliegue automático

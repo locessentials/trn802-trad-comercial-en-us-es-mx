@@ -102,7 +102,7 @@ En este curso la mayoría de las tareas son individuales y debes entregar trabaj
 
 - **Restricciones de traducción automática:** No se permite el uso de traducción automática o IA generativa en las traducciones humanas convencionales, excepto cuando la tarea específicamente lo requiera. En estos casos, deberás citar la tecnología utilizada y explicar tus modificaciones.
 - **Respecto al trabajo en equipo:** Todos los miembros deben contribuir equitativamente a las tareas grupales. Si tomas crédito por trabajo grupal al que no has contribuido, puedes perder entre 10 y 20 por ciento o más de tu calificación final, además de enfrentar consecuencias más graves dependiendo de la naturaleza de la infracción.
-- **Consecuencias del plagio:** El plagio de trabajos de otras y otros estudiantes o de recursos en línea, así como la entrega de trabajo no original, resultará en una calificación de cero en la tarea y será reportado a la dirección del programa, pudiendo tener consecuencias adicionales.
+- **Consecuencias del plagio:** El plagio de trabajos de otrxs estudiantes o de recursos en línea, así como la entrega de trabajo no original, resultará en una calificación de cero en la tarea y será reportado a la dirección del programa, pudiendo tener consecuencias adicionales.
 
 ---
 
@@ -112,7 +112,7 @@ Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials
 ### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica la diferencia entre uso apropiado e inapropiado de IA para este curso de traducción"
-- "¿Qué estrategias puedo usar para estar mejor preparada o preparado para la participación en clase?"
+- "¿Qué estrategias puedo usar para estar mejor preparadx para la participación en clase?"
 - "¿Cómo debo organizar mi trabajo para maximizar mis oportunidades de crédito extra?"
 - "Ayúdame a entender las restricciones sobre traducción automática en este curso"
 
