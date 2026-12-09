@@ -202,7 +202,7 @@ Como traductoras y traductores especializados, deben recordar:
 ---
 
 ## 📥 Descarga este Archivo
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr14-comercial-publicitaria/blob/main/unidad3/semana9/recorrido-del-comprador.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana9/recorrido-del-comprador.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
