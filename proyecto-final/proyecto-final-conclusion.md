@@ -7,33 +7,31 @@ nav_order: 3
 
 # Proyectos finales - conclusiones
 
-## Lo Que Has Logrado
-
 Durante esta unidad final, has completado una fase significativa de tu formación en traducción comercial y publicitaria. Has integrado los conocimientos adquiridos durante el curso en un proyecto profesional de traducción, demostrando tu capacidad para aplicar conceptos teóricos a situaciones reales del ámbito empresarial. Además, has desarrollado competencias críticas fundamentales a través del proceso de evaluación de otros proyectos, una habilidad esencial para el crecimiento profesional continuo en el campo de la traducción especializada.
 
 Esta experiencia culminante no solo demuestra tu dominio técnico de la traducción comercial y publicitaria, sino que también evidencia tu capacidad para analizar críticamente el trabajo de otras personas profesionales y contribuir constructivamente a su desarrollo, competencias altamente valoradas en el mercado laboral actual.
 
-## Competencias Clave Desarrolladas
+## Competencias clave desarrolladas
 
-### Integración de Conocimientos Especializados
+### Integración de conocimientos especializados
 - **Aplicación práctica** de conceptos de voz de marca, perfiles de audiencia y propósito comunicativo
 - **Desarrollo de proyectos profesionales** de traducción comercial informativa o transcreación publicitaria
 - **Metodología de trabajo** estructurada para proyectos de traducción especializada
 - **Análisis crítico** de textos fuente y justificación de decisiones traductológicas
 
-### Competencias de Evaluación Profesional
+### Competencias de evaluación profesional
 - **Evaluación crítica** de traducciones especializadas utilizando criterios profesionales
 - **Identificación de fortalezas y áreas de mejora** en el trabajo de colegas traductores
 - **Retroalimentación constructiva** específica y útil para el desarrollo profesional
 - **Reconocimiento de diferentes enfoques** y estrategias para resolver problemas de traducción
 
-### Desarrollo de Pensamiento Crítico
+### Desarrollo de pensamiento crítico
 - **Análisis comparativo** de diferentes metodologías y soluciones traductológicas
 - **Reflexión sobre el proceso de aprendizaje** y crecimiento profesional personal
 - **Comprensión profunda** de la calidad en traducción especializada
 - **Capacidad de síntesis** para integrar conocimientos de múltiples unidades del curso
 
-## Conclusiones Principales
+## Conclusiones principales
 
 - **La integración exitosa** de conceptos teóricos en proyectos prácticos demuestra tu preparación para enfrentar desafíos reales en el campo de la traducción comercial y publicitaria, posicionándote favorablemente para oportunidades profesionales en empresas multinacionales, agencias especializadas y proyectos independientes.
 
@@ -41,16 +39,16 @@ Esta experiencia culminante no solo demuestra tu dominio técnico de la traducci
 
 - **La experiencia de evaluación** te ha proporcionado una perspectiva única sobre diferentes enfoques y soluciones traductológicas, ampliando tu repertorio de estrategias y enriqueciendo tu comprensión de la diversidad de métodos efectivos en traducción especializada.
 
-## Preguntas de Reflexión
+## Preguntas de reflexión
 
 Considera estas preguntas finales mientras concluyes el curso:
 
-1. **Integración Profesional:** ¿Cómo han evolucionado tus competencias desde la Unidad 1 hasta este proyecto final integrador?
-2. **Competencias Críticas:** ¿Qué aspectos del proceso de evaluación consideras más valiosos para tu desarrollo profesional?
-3. **Perspectiva Comparativa:** ¿Qué enfoques observados en los proyectos de tus compañeras y compañeros incorporarás en tu práctica futura?
-4. **Crecimiento Profesional:** ¿Cómo te han preparado estas experiencias para colaborar efectivamente en equipos de traducción profesionales?
+1. **Integración profesional:** ¿cómo han evolucionado tus competencias desde la Unidad 1 hasta este proyecto final integrador?
+2. **Competencias críticas:** ¿qué aspectos del proceso de evaluación consideras más valiosos para tu desarrollo profesional?
+3. **Perspectiva comparativa:** ¿qué enfoques observados en los proyectos de tus compañeras y compañeros incorporarás en tu práctica futura?
+4. **Crecimiento Profesional:** ¿cómo te han preparado estas experiencias para colaborar efectivamente en equipos de traducción profesionales?
 
-## Mirando Hacia el Futuro Profesional
+## Mirando hacia adelante
 
 Al concluir esta proyecto y el curso completo de Traducción Comercial y Publicitaria, has desarrollado una especialización valiosa que te posiciona favorablemente en el mercado laboral global. Las competencias técnicas en traducción comercial informativa y transcreación publicitaria, combinadas con tus habilidades de evaluación crítica y colaboración profesional, representan un perfil altamente demandado por empresas multinacionales, agencias de traducción especializadas y departamentos de marketing internacional.
 
@@ -72,4 +70,4 @@ Copia la conclusión descargada y prueba estos prompts:
 
 ---
 
-**¡Felicitaciones por completar el proyecto final y el curso completo!** Al completar tu proyecto final, continúa con la [Conclusión del Curso](../conclusion/trad-comercial-conclusion.md) para reflexionar sobre tu desarrollo profesional completo.
+**¡Felicitaciones por completar el proyecto final y el curso completo!** Al completar tu proyecto final, continúa con la [Conclusión del curso](../conclusion/trad-comercial-conclusion.md) para reflexionar sobre tu desarrollo profesional completo.
