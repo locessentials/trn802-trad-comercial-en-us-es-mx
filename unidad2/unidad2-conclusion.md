@@ -107,4 +107,4 @@ Copia la conclusión descargada y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para un desafío aún más creativo?** Continúa con la [Unidad 3: Comunicaciones Publicitarias](../unidad3/unidad3-resumen.md) para aplicar tu base técnica sólida en la transcreación de materiales promocionales, campañas publicitarias y contenido de marketing que requiere adaptación cultural profunda.
+**¿Todo listo para un desafío aún más creativo?** Continúa con la [Unidad 3: Comunicaciones Publicitarias](../unidad3/unidad3-resumen.md) para aplicar tu base técnica sólida en la transcreación de materiales promocionales, campañas publicitarias y contenido de marketing que requiere adaptación cultural profunda.

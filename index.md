@@ -66,5 +66,5 @@ Todo el contenido del curso está escrito en [**formato Markdown**](https://docs
 
 ---
 
-## 🚀 ¿Listas y listos para aprender más sobre el curso?
+## 🚀 ¿Todo listo para aprender más sobre el curso?
 Revisa la [Descripción General del Curso](overview/overview.md) incluyendo políticas y bibliografía, o comienza directamente con la [Unidad 1: Introducción a la Traducción Comercial y Publicitaria](unidad1/unidad1-resumen.md).

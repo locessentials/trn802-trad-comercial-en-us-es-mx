@@ -97,4 +97,4 @@ Copia la conclusión descargada y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para el siguiente desafío?** Continúa con la [Unidad 2: Comunicaciones Informativas](../unidad2/unidad2-resumen.md) para aplicar estos conceptos fundamentales a la traducción de documentos empresariales, contratos comerciales y comunicaciones corporativas.
+**¿Todo listo para el siguiente desafío?** Continúa con la [Unidad 2: Comunicaciones Informativas](../unidad2/unidad2-resumen.md) para aplicar estos conceptos fundamentales a la traducción de documentos empresariales, contratos comerciales y comunicaciones corporativas.

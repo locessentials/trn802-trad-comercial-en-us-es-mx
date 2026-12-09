@@ -109,4 +109,4 @@ Copia la conclusión descargada y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para la integración final?** Continúa con la [Unidad 4: Conclusiones y Proyectos Finales](../unidad4/unidad4-resumen.md) para demostrar el dominio completo de todas las competencias del curso en proyectos profesionales integradores.
+**¿Todo listo para la integración final?** Continúa con la [Unidad 4: Conclusiones y Proyectos Finales](../unidad4/unidad4-resumen.md) para demostrar el dominio completo de todas las competencias del curso en proyectos profesionales integradores.

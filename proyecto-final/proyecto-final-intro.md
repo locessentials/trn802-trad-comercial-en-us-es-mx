@@ -79,4 +79,4 @@ Copia el resumen descargado de la unidad y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para profundizar?** Explora las actividades específicas y recursos para este proyecto.
+**¿Todo listo para profundizar?** Explora las actividades específicas y recursos para este proyecto.

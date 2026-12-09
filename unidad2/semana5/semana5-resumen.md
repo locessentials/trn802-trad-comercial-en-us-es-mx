@@ -54,4 +54,4 @@ Copia el contenido descargado de la semana y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para profundizar?** Explora las actividades específicas y recursos para esta semana.
+**¿Todo listo para profundizar?** Explora las actividades específicas y recursos para esta semana.

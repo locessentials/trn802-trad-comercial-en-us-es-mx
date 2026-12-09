@@ -89,4 +89,4 @@ Copia el resumen descargado de la unidad y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para comenzar?** Inicia con la [Semana 9: Fundamentos teóricos de la publicidad y el marketing](semana9/semana9-resumen.md) para construir una base sólida en principios publicitarios y marketing estratégico.
+**¿Todo listo para comenzar?** Inicia con la [Semana 9: Fundamentos teóricos de la publicidad y el marketing](semana9/semana9-resumen.md) para construir una base sólida en principios publicitarios y marketing estratégico.

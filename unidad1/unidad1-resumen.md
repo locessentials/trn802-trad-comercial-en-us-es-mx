@@ -75,4 +75,4 @@ Copia el resumen descargado de la unidad y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para comenzar?** Inicia con la [Semana 1: Introducción a la Traducción Comercial y Publicitaria](semana1/semana1-resumen.md) para construir una base sólida en terminología y conceptos empresariales.
+**¿Todo listo para comenzar?** Inicia con la [Semana 1: Introducción a la Traducción Comercial y Publicitaria](semana1/semana1-resumen.md) para construir una base sólida en terminología y conceptos empresariales.

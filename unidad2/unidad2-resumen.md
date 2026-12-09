@@ -89,4 +89,4 @@ Copia el resumen descargado de la unidad y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para comenzar?** Inicia con la [Semana 3: Fundamentos del Comercio Internacional](semana3/semana3-resumen.md) para construir una base sólida en conceptos que tienen que ver con las operaciones de empresas.
+**¿Todo listo para comenzar?** Inicia con la [Semana 3: Fundamentos del Comercio Internacional](semana3/semana3-resumen.md) para construir una base sólida en conceptos que tienen que ver con las operaciones de empresas.
