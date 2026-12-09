@@ -99,7 +99,7 @@ Después de completar las 3 evaluaciones, completa la **hoja de trabajo "Evaluac
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-La **hoja de trabajo Evaluaciones de compañeros** es una plantilla con la que tienes que trabajar para esta tarea. Asegúrate de rellenar todo en la plantilla, ya que entregar un documento completo vale en tu nota para esta tarea.
+La **hoja de trabajo "Evaluaciones de compañeros"** es una plantilla con la que tienes que trabajar para esta tarea. Asegúrate de rellenar todo en la plantilla, ya que entregar un documento completo vale en tu nota para esta tarea.
 
 **[Accede la plantilla para tu tarea](Plantilla_EvaluacionesDeCompañeros.zip)**
 
@@ -107,7 +107,7 @@ La **hoja de trabajo Evaluaciones de compañeros** es una plantilla con la que t
 
 #### Estructura de la hoja de trabajo
 
-Para cada una de las 3 evaluaciones:
+Para cada una de las 3 evaluaciones, hay que responder con la siguiente información.
 
 **Información básica:**
 - Nombre(s) de quienes tradujeron
@@ -115,17 +115,17 @@ Para cada una de las 3 evaluaciones:
 
 **Reflexión sobre los comentarios** (párrafo de no más que 7 oraciones que aborde):
 
-1. **Patrones observados:** ¿Qué aspectos específicos llamaron tu atención repetidamente en este proyecto? ¿Por qué decidiste enfocarte en esos elementos?
-2. **Criterios de evaluación:** ¿Qué criterios utilizaste para evaluar la calidad del proyecto? ¿Cómo determinaste qué aspectos eran fortalezas y cuáles eran áreas de oportunidad?
-3. **Fortalezas identificadas:** ¿Cuáles fueron los logros más significativos de este proyecto? ¿Qué aspectos funcionaron especialmente bien?
-4. **Áreas de oportunidad:** ¿Qué aspectos podrían mejorarse? ¿Por qué identificaste esos elementos específicamente?
-5. **Impacto de tu retroalimentación:** ¿Cómo podrían tus observaciones ayudar a quienes tradujeron a mejorar su práctica profesional?
-6. **Tu aprendizaje:** ¿Qué aprendiste al analizar este proyecto que puedes aplicar a tu propio trabajo de traducción?
+1. **Patrones observados:** ¿qué aspectos específicos llamaron tu atención repetidamente en este proyecto? ¿por qué decidiste enfocarte en esos elementos?
+2. **Criterios de evaluación:** ¿qué criterios utilizaste para evaluar la calidad del proyecto? ¿cómo determinaste qué aspectos eran fortalezas y cuáles eran áreas de oportunidad?
+3. **Fortalezas identificadas:** ¿cuáles fueron los logros más significativos de este proyecto? ¿qué aspectos funcionaron especialmente bien?
+4. **Áreas de oportunidad:** ¿qué aspectos podrían mejorarse? ¿por qué identificaste esos elementos específicamente?
+5. **Impacto de tu retroalimentación:** ¿cómo podrían tus observaciones ayudar a quienes tradujeron a mejorar su práctica profesional?
+6. **Tu aprendizaje:** ¿qué aprendiste al analizar este proyecto que puedes aplicar a tu propio trabajo de traducción?
 
 #### Preguntas generales (al final de la hoja)
 
-**Pregunta 1:** ¿Cuáles fueron los desafíos más comunes que observaste en los proyectos que evaluaste? ¿Cómo se relacionan estos desafíos con los conceptos del curso?
-**Pregunta 2:** ¿Qué aprendiste al evaluar los proyectos de tus compañeras y compañeros que te será útil para tus propios proyectos de traducción futuros?
+**Pregunta 1:** ¿cuáles fueron los desafíos más comunes que observaste en los proyectos que evaluaste? ¿cómo se relacionan estos desafíos con los conceptos del curso?
+**Pregunta 2:** ¿qué aprendiste al evaluar los proyectos de tus compañeras y compañeros que te será útil para tus propios proyectos de traducción futuros?
 
 ### Entrega de la hoja de trabajo
 
@@ -214,15 +214,15 @@ Tu comentario final debe ofrecer una evaluación holística:
 
 ### Ejemplos de comentarios generales efectivos
 
-**Ejemplo 1 - Proyecto Informativo:**
+**Ejemplo 1 - proyecto informativo:**
 > "Este proyecto de traducción de documentación técnica demuestra comprensión sólida de las convenciones empresariales mexicanas. La terminología es consistentemente precisa—se nota la investigación en recursos especializados del sector. El análisis de audiencia en el reporte contextualiza bien las decisiones sobre nivel técnico y tono formal. Las mayores fortalezas son la claridad estructural y coherencia terminológica. Un área de oportunidad sería revisar algunas convenciones de formato (fechas, unidades de medida) para asegurar alineación completa con estándares mexicanos. En conjunto, un proyecto profesional que cumpliría bien su propósito comunicativo con la audiencia corporativa identificada." - [Tu nombre]
 
-**Ejemplo 2 - Proyecto Persuasivo:**
+**Ejemplo 2 - proyecto persuasivo:**
 > "Esta transcreación de campaña de marketing captura efectivamente el espíritu aspiracional del original mientras lo hace resonar culturalmente para audiencia mexicana. Particularmente impresionante es el manejo de la voz de marca juvenil e innovadora—las adaptaciones creativas de juegos de palabras muestran verdadera destreza. El análisis de buyer persona es detallado y fundamenta bien las decisiones de tono y registro. El proyecto mantiene impacto emocional equivalente al original. Como oportunidad de mejora, algunas referencias específicas de producto podrían beneficiarse de mayor localización. El reporte demuestra proceso profesional sólido desde análisis inicial hasta justificación de decisiones finales. Un proyecto que inspira confianza profesional." - [Tu nombre]
 
 ---
 
-## Criterios de evaluación de TU trabajo como evaluador
+## Criterios de evaluación de TU trabajo en el rol de evaluador
 
 ### Puntuación total: 10 puntos
 
@@ -308,4 +308,4 @@ Copia las instrucciones descargadas y prueba estos prompts:
 
 ---
 
-**¡Proyecto Final Completo!** Repasa lo que has logrado en las [Conclusiones del Proyecto Final](proyecto-final-conclusion.md).
+**¡Proyecto final completo!** Repasa lo que has logrado en las [Conclusiones del proyecto final](proyecto-final-conclusion.md).
