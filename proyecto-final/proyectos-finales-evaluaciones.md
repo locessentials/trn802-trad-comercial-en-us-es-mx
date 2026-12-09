@@ -11,11 +11,9 @@ nav_order: 2
 
 **Modalidad**: Trabajo individual evaluando proyectos colaborativos
 
-## Descripción del Proyecto
-
 La evaluación de los proyectos finales de tus compañeras y compañeros del curso te dará la oportunidad de desarrollar habilidades críticas fundamentales para tu crecimiento profesional como traductora o traductor. A través de la revisión y análisis de una variedad de proyectos, podrás identificar diferentes enfoques para resolver problemas de traducción, reconocer buenas prácticas y áreas de mejora, y proporcionar retroalimentación constructiva que contribuya al desarrollo de tus colegas.
 
-## Objetivos de Aprendizaje
+**Objetivos de aprendizaje**
 
 Al finalizar este proyecto, podrás:
 
@@ -27,7 +25,7 @@ Al finalizar este proyecto, podrás:
 
 ---
 
-## Parte 1: Selección de proyectos para evaluar
+## Parte 1: selección de proyectos para evaluar
 
 ### Instrucciones para seleccionar proyectos
 
@@ -35,25 +33,25 @@ Selecciona **3 proyectos**  para evaluar.
 
 #### Reglas para la selección
 
-1. Revisa todas las publicaciones en el canal **Proyectos Finales** para ver qué proyectos están disponibles
-2. Indica tu interés en evaluar un texto comentando en la publicación correspondiente
-4. **MUY IMPORTANTE - Distribución equitativa:** Si ves que una publicación ya tiene varios comentarios y otra no tiene ninguno, debes elegir la que no tiene comentarios para asegurar distribución equitativa
+1. Revisa todas las publicaciones en el canal **Proyectos finales** para ver qué proyectos están disponibles.
+2. Indica tu interés en evaluar un texto comentando en la publicación correspondiente.
+4. **MUY IMPORTANTE - Distribución equitativa:** si ves que una publicación ya tiene varios comentarios y otra no tiene ninguno, debes elegir la que no tiene comentarios para asegurar distribución equitativa.
 
-**Objetivo:** Cada proyecto debe tener aproximadamente el mismo número de evaluadores. Tu responsabilidad es contribuir a esta distribución justa.
+**Objetivo:** cada proyecto debe tener aproximadamente el mismo número de evaluadores. Tu responsabilidad es contribuir a esta distribución justa.
 
 #### Criterios para la selección
 
 Al elegir qué traducciones evaluar, también considera:
 
-- **Equidad primero:** Prioriza textos con menos evaluadores registrados
-- **Diversidad de tipos:** Intenta evaluar tanto proyectos informativos como persuasivos
-- **Variedad de industrias:** Exponte a diferentes sectores empresariales
-- **Interés personal:** Selecciona proyectos que te intriguen o desafíen
-- **Aprendizaje:** Elige proyectos que te ofrezcan oportunidades de aprendizaje sobre enfoques distintos al tuyo
+- **Equidad primero:** prioriza textos con menos evaluadores registrados
+- **Diversidad de tipos:** intenta evaluar tanto proyectos informativos como persuasivos
+- **Variedad de industrias:** exponte a diferentes sectores empresariales
+- **Interés personal:** selecciona proyectos que te intriguen o desafíen
+- **Aprendizaje:** elige proyectos que te ofrezcan oportunidades de aprendizaje sobre enfoques distintos al tuyo
 
 ---
 
-## Parte 2: Evaluación de los proyectos
+## Parte 2: evaluación de los proyectos
 
 ### Proceso de evaluación para cada proyecto
 
@@ -93,11 +91,11 @@ Este comentario debe abordar:
 
 ---
 
-## Parte 3: Documentación de tu trabajo
+## Parte 3: documentación de tu trabajo
 
 ### Hoja de trabajo de reflexión
 
-Después de completar las 3 evaluaciones, completa la **hoja de trabajo "Proyectos Finales - Evaluaciones"** disponible en Teams.
+Después de completar las 3 evaluaciones, completa la **hoja de trabajo "[Evaluaciones de compañeros](Plantilla_EvaluacionesDeCompañeros.zip)"**.
 
 #### Estructura de la hoja de trabajo
 

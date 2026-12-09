@@ -11,10 +11,6 @@ nav_order: 1
 
 **Modalidad**: Trabajo individual o en equipo
 
----
-
-## Descripción del droyecto
-
 Este proyecto integra todo lo que has aprendido en el curso sobre traducción comercial informativa y transcreación publicitaria. Trabajarás en equipo para seleccionar, traducir y documentar un proyecto profesional de tu elección, aplicando las metodologías y mejores prácticas que has desarrollado a lo largo del semestre.
 
 Presentarás tu proyecto brevemente en clase durante la Semana 16, y luego será evaluado por tus compañeras y compañeros en la Semana 17 como el examen final del curso.
