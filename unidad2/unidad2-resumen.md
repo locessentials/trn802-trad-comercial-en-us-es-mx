@@ -5,19 +5,17 @@ nav_order: 4
 has_children: true
 ---
 
-# Unidad 2: Comunicaciones Informativas y la Traducción
+# Unidad 2: comunicaciones informativas y la traducción
 
 ## Bienvenida
 
-Te damos la más cordial bienvenida a la segunda unidad de la materia, en la que revisaremos los diversos tipos de comunicaciones informativas empresariales, desde documentos internos hasta contratos comerciales y comunicaciones con proveedores y clientes. Esta información te será de gran utilidad para desarrollar competencias específicas en la traducción de textos comerciales, entendiendo sus contextos y adaptándolos adecuadamente a las necesidades de la audiencia meta.
-
-## Introducción
+Te damos la más cordial bienvenida a la segunda unidad de la materia, en la que revisaremos los diversos tipos de comunicaciones informativas empresariales, desde documentos internos hasta contratos comerciales y comunicaciones con proveedores y clientes. Esta unidad te proporciona las competencias técnicas y terminológicas fundamentales para la traducción comercial informativa, que es un buen contraste con la fase creativa de transcreación publicitaria que abordaremos en la Unidad 3.
 
 A lo largo de esta unidad exploraremos las comunicaciones informativas empresariales, centrándonos en textos dirigidos a empleados internos, proveedores externos y clientes. Analizaremos los principios del comercio internacional, las tipologías textuales comerciales y los desafíos específicos de traducción que presentan estos documentos.
 
 Asimismo, aprenderás a identificar y resolver problemas terminológicos, morfosintácticos y pragmáticos típicos de estos textos, aplicando estrategias de traducción apropiadas según el propósito comunicativo y la audiencia. Estos conocimientos constituyen la base fundamental para la traducción comercial profesional y te preparan para el ámbito publicitario que exploraremos en la Unidad 3.
 
-## Temario de la Unidad
+## Temario de la unidad
 
 Durante esta unidad, cubriremos estos temas:
 
@@ -30,7 +28,7 @@ Durante esta unidad, cubriremos estos temas:
 - **Terminología especializada** del ámbito comercial
 - **Aspectos morfosintácticos y estilísticos** en la traducción comercial
 
-## Objetivos de Aprendizaje
+## Objetivos de aprendizaje
 
 Al finalizar esta unidad, podrás:
 
@@ -42,37 +40,25 @@ Al finalizar esta unidad, podrás:
 - **Adaptar la terminología y el estilo** según el tipo de documento y su audiencia
 - **Resolver problemas morfosintácticos específicos** de la traducción comercial inglés-español
 
-## Cronograma Semanal
+## Cronograma semanal
 
-### [Semana 3: Fundamentos del Comercio Internacional](semana3/semana3-resumen.md)
+### Semana 3: Fundamentos del comercio internacional
 Principios empresariales y comerciales, actividades económicas, tipos de mercado, comercio internacional, exportación e importación, regulación del comercio internacional.
 
-### [Semana 4: Correspondencia con Proveedores](semana4/semana4-resumen.md)
+### Semana 4: Correspondencia con proveedores
 Registro e incorporación de proveedores, cotizaciones, pedidos, órdenes de compra, facturas, certificados y documentos de seguro.
 
-### [Semana 5: Contratos Comerciales + Examen Parcial 1](semana5/semana5-resumen.md)
+### Semana 5: Contratos comerciales + Examen parcial 1
 Documentación negociable y no negociable, estructura de contratos comerciales, terminología jurídica bilingüe, convenciones textuales y aspectos legales relevantes para la traducción.
 
-### [Semana 6: Documentación Técnica y Servicio al Cliente](semana6/semana6-resumen.md)
+### Semana 6: Documentación técnica y servicio al cliente
 Manuales de usuario, guías técnicas, especificaciones de productos, comunicaciones con clientes, adaptación cultural y características lingüísticas de la documentación técnica.
 
-### [Semana 7: Comunicaciones Internas](semana7/semana7-resumen.md)
+### Semana 7: Comunicaciones internas
 Características de textos informativos empresariales, tipología de comunicaciones internas, políticas empresariales, correos electrónicos, memorandos, informes y presentaciones corporativas.
 
-### [Semana 8: Resumen y Proyecto Comercial Informativo](semana8/semana8-resumen.md)
+### Semana 8: Resumen y proyecto comercial informativo
 Terminología especializada, morfosintaxis en textos comerciales, léxico especializado, construcciones verbales comunes y estrategias para resolver desafíos de la comunicación informativa comercial.
-
-## Comenzando
-
-Recuerda participar en las clases presenciales, realizar los ejercicios y entregar las actividades en plataforma. Todo esto te ayudará a contar con suficiente información para realizar el producto final de la materia.
-
-Esta unidad te proporciona las competencias técnicas y terminológicas fundamentales para la traducción comercial informativa, preparándote para la fase creativa de transcreación publicitaria que abordaremos en la Unidad 3.
-
-### Recursos Clave de la Unidad
-- **Presentaciones sobre comercio internacional** y traducción especializada
-- **Ejemplos de documentos comerciales** auténticos para análisis
-- **Glosarios terminológicos especializados** en comercio internacional
-- **Plantillas y guías de estilo** para comunicaciones corporativas
 
 ---
 
@@ -89,4 +75,4 @@ Copia el resumen descargado de la unidad y prueba estos prompts:
 
 ---
 
-**¿Todo listo para comenzar?** Inicia con la [Semana 3: Fundamentos del Comercio Internacional](semana3/semana3-resumen.md) para construir una base sólida en conceptos que tienen que ver con las operaciones de empresas.
+**¿Todo listo para comenzar?** Inicia con la [Semana 3: Fundamentos del comercio internacional](semana3/semana3-resumen.md) para construir una base sólida en conceptos que tienen que ver con las operaciones de empresas.

@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Proyecto Final - Traducción
-parent: Proyecto Final
+title: Traducción o transcreación
+parent: Proyecto final
 nav_order: 1
 ---
 
-# Proyecto Final: Traducción Profesional (Examen Parcial 3)
+# Proyecto final: traducción o transcreación profesional (Examen parcial 3)
 
 **Valor**: 10 puntos
 

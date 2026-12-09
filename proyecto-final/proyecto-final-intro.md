@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Proyecto Final
+title: Proyecto final
 nav_order: 6
 has_children: true
 ---
 
-# Proyecto Final: Traducción y Evaluación Profesionales - Ciclo Completo
+# Proyecto final: traducción y evaluación profesionales - ciclo completo
 
 ## Bienvenida
 
@@ -15,9 +15,9 @@ Te damos la más cordial bienvenida al proyecto final del curso, donde aplicará
 
 A lo largo de esta unidad final, presentarás un proyecto integrador (tercer examen parcial) donde elegirás entre desarrollar un proyecto de traducción informativa comercial o de traducción publicitaria. Posteriormente, como examen final, participarás en un proceso de evaluación de los proyectos completados como parte de la clase, analizando los trabajos de tus compañeras y compañeros y proporcionando retroalimentación constructiva. Este enfoque dual te permitirá no solo demostrar tus propias habilidades, sino también desarrollar tu capacidad crítica al evaluar el trabajo de otras personas. Esta fase final será una oportunidad valiosa para consolidar tu aprendizaje y recibir retroalimentación amplia sobre tu proyecto.
 
-## Descripción General
+## Descripción general
 
-### Componentes del Proyecto
+### Componentes del proyecto
 
 | **Componentes** | **Entregables** | **Modo de trabajo** |
 | --------------- | ----------------- | ----------------- |
@@ -30,7 +30,7 @@ Durante esta unidad, cubrirás estos temas:
 - **Criterios de evaluación y calidad** en traducción especializada
 - **Técnicas de revisión y evaluación** y retroalimentación constructiva en contextos profesionales
 
-## Objetivos de Aprendizaje
+## Objetivos de aprendizaje
 
 Al finalizar esta unidad, podrás:
 
@@ -40,12 +40,12 @@ Al finalizar esta unidad, podrás:
 - **Proporcionar retroalimentación constructiva y útil** a otras personas traductoras
 - **Reflexionar sobre tu propio proceso de aprendizaje** a partir de la experiencia de evaluación
 
-## Cronograma del Proyecto
+## Cronograma del proyecto
 
-### [Proyecto Final: Traducción (Semanas 15-16)](proyecto-final-traducción.md)
+### Proyecto final: traducción o transcreación (Semanas 15-16)  
 Explicación de los proyectos finales y sus metodologías, selección y traducción de contenido comercial, discusión en clase sobre la metodologías aplicadas y decisiones de traducción, criterios de evaluación para proyectos de traducción profesionales.
 
-### [Proyecto Final: Evaluaciones (Semanas 16-17)](proyecto-final-evaluación.md)  
+### Proyecto final: evaluaciones (Semanas 16-17)  
 Evaluación crítica de traducciones especializadas, criterios de calidad en traducción comercial y publicitaria, técnicas de retroalimentación constructiva, reflexión sobre el proceso de aprendizaje.
 
 ## Calificaciones
@@ -53,16 +53,10 @@ Esta unidad representa la culminación de tu aprendizaje en traducción comercia
 
 | **Componentes** | **Instrumento** | **Puntuación** |
 | ------------ | ----------------- | ----------------- | 
-| **La traducción** | Tercer examen parcial | 10 |
+| **La traducción/transcreación** | Tercer examen parcial | 10 |
 | **La evaluación** | Examen final del curso | 10 |
 
 Es decir, el proyecto final constituye 20 puntos, 20 por ciento de tu nota final en la clase. Para entender cómo se te evaluará en cada uno de los componentes de este proyecto, puedes consultar los criterios de calificación detallados en cada una de las páginas de instrucciones.
-
-## Recursos Clave de la Unidad
-- **Instrucciones detalladas** para cada componente del proyecto
-- **Proyectos del Tercer Parcial** como material de evaluación
-- **Guía sobre cómo realizar una evaluación efectiva** para el proyecto final
-- **Rúbricas de evaluación** para proyectos de traducción profesionales
 
 ---
 

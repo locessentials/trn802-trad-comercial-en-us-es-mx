@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Proyectos Finales - Conclusiones
-parent: Proyecto Final
+title: Proyectos finales - conclusiones
+parent: Proyecto final
 nav_order: 3
 ---
 
-# Proyectos Finales - Conclusiones
+# Proyectos finales - conclusiones
 
 ## Lo Que Has Logrado
 
@@ -40,34 +40,6 @@ Esta experiencia culminante no solo demuestra tu dominio técnico de la traducci
 - **El desarrollo de competencias de evaluación crítica** te distingue como profesional capaz no solo de producir traducciones de calidad, sino también de contribuir al mejoramiento del campo a través de revisión constructiva y mentoría de colegas, habilidades altamente valoradas en equipos de trabajo colaborativos.
 
 - **La experiencia de evaluación** te ha proporcionado una perspectiva única sobre diferentes enfoques y soluciones traductológicas, ampliando tu repertorio de estrategias y enriqueciendo tu comprensión de la diversidad de métodos efectivos en traducción especializada.
-
-## Lista de Autoevaluación
-
-Califica tu confianza (escala 1-5) en estas competencias culminantes del proyecto final:
-
-### Integración de Conocimientos
-- [ ] Aplicar conceptos de voz de marca en proyectos reales de traducción
-- [ ] Desarrollar traducciones considerando perfiles de audiencia específicos
-- [ ] Justificar decisiones traductológicas basándome en propósito comunicativo
-- [ ] Completar proyectos profesionales con metodología estructurada
-
-### Competencias de Evaluación
-- [ ] Evaluar críticamente traducciones utilizando criterios profesionales
-- [ ] Identificar fortalezas y áreas de mejora en trabajos de traducción
-- [ ] Proporcionar retroalimentación constructiva y específica
-- [ ] Reconocer diferentes enfoques para resolver problemas traductológicos
-
-### Desarrollo Profesional
-- [ ] Reflexionar sobre mi proceso de aprendizaje de manera productiva
-- [ ] Documentar aprendizajes obtenidos de la evaluación de otros trabajos
-- [ ] Aplicar observaciones de otros proyectos a mi desarrollo personal
-- [ ] Integrar competencias críticas en mi práctica profesional futura
-
-### Preparación para el Mercado Laboral
-- [ ] Demostrar competencias especializadas en traducción comercial y publicitaria
-- [ ] Comunicar efectivamente mi metodología de trabajo
-- [ ] Colaborar constructivamente con colegas profesionales
-- [ ] Contribuir al desarrollo de otros traductores a través de evaluación
 
 ## Preguntas de Reflexión
 

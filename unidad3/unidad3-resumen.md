@@ -5,17 +5,15 @@ nav_order: 5
 has_children: true
 ---
 
-# Unidad 3: Comunicaciones Persuasivas y la Transcreación
+# Unidad 3: comunicaciones persuasivas y la transcreación
 
 ## Bienvenida
 
-Te damos la más cordial bienvenida a la tercera unidad de la materia, en la que revisaremos las comunicaciones publicitarias diseñadas para guiar a las y los compradores a través del recorrido del comprador (buyer's journey), desde el desconocimiento inicial de una empresa hasta la decisión final de compra. Esta información te será de gran utilidad para desarrollar habilidades especializadas en transcreación y adaptación de mensajes publicitarios para diferentes mercados y culturas.
-
-## Introducción
+Te damos la más cordial bienvenida a la tercera unidad de la materia, en la que revisaremos las comunicaciones publicitarias diseñadas para guiar a las y los compradores a través del recorrido del comprador (buyer's journey), desde el desconocimiento inicial de una empresa hasta la decisión final de compra. Esta unidad te llevará desde la comprensión teórica de la publicidad hasta la aplicación práctica de la transcreación, proporcionándote las herramientas necesarias para crear comunicaciones publicitarias que conecten genuinamente con las audiencias hispanohablantes manteniendo la esencia y el propósito de la marca.
 
 A lo largo de esta unidad exploraremos el fascinante mundo de la traducción publicitaria, donde el concepto de transcreación juega un papel fundamental. La transcreación va más allá de la traducción convencional, pues implica recrear el mensaje original considerando aspectos culturales, emocionales y persuasivos para que funcione eficazmente en el mercado meta. Analizaremos diversos tipos de contenido publicitario, desde anuncios impresos hasta campañas en redes sociales, y desarrollarás habilidades para adaptar mensajes que mantengan el impacto persuasivo del original mientras resultan culturalmente relevantes para la audiencia hispanohablante.
 
-## Temario de la Unidad
+## Temario de la unidad
 
 Durante esta unidad, cubriremos estos temas:
 
@@ -29,7 +27,7 @@ Durante esta unidad, cubriremos estos temas:
 - **Recursos retóricos y creativos** en la traducción publicitaria
 - **Aspectos morfosintácticos y estilísticos** específicos de los textos publicitarios
 
-## Objetivos de Aprendizaje
+## Objetivos de aprendizaje
 
 Al finalizar esta unidad, podrás:
 
@@ -42,37 +40,25 @@ Al finalizar esta unidad, podrás:
 - **Manejar adecuadamente** los recursos retóricos y persuasivos en español
 - **Evaluar la efectividad** de una traducción publicitaria según su propósito comunicativo
 
-## Cronograma Semanal
+## Cronograma semanal
 
-### [Semana 9: Fundamentos teóricos de la publicidad y el marketing](semana9/semana9-resumen.md)
+### Semana 9: Fundamentos teóricos de la publicidad y el marketing  
 Definición y evolución histórica de la publicidad, principios fundamentales, tipos de publicidad, el recorrido del comprador, diferencias entre comunicación B2C y B2B, introducción a la transcreación.
 
-### [Semana 10: Publicidad impresa y marketing digital](semana10/semana10-resumen.md)  
+### Semana 10: Publicidad impresa y marketing digital  
 Publicidad impresa y marketing digital: características y formatos, tipología de textos para medios impresos y digitales, estrategias de adaptación para diferentes medios.
 
-### [Semana 11: SEO, blogs y redes sociales + Examen Parcial 2](semana11/semana11-resumen.md)
+### Semana 11: SEO, blogs y redes sociales + Examen parcial 2
 Características del contenido para redes sociales y sitios web, campañas en redes sociales, medios en sitios web, optimización para motores de búsqueda (SEO), restricciones de espacio y formato.
 
-### [Semana 12: Boletines informativos y correos electrónicos promocionales](semana12/semana12-resumen.md)
+### Semana 12: Boletines informativos y correos electrónicos promocionales
 Características de boletines digitales (newsletters), estructura y elementos persuasivos en correos electrónicos promocionales, técnicas de marketing directo, lenguaje claro y persuasivo, aspectos legales.
 
-### [Semana 13: Eslóganes, lemas y textos creativos](semana13/semana13-resumen.md)
+### Semana 13: Eslóganes, lemas y textos creativos
 Definición y características de eslóganes, logotipos e imagotipos, adaptación cultural de eslóganes y lemas, recursos retóricos, metáforas lexicalizadas y transcreación, restricciones de espacio.
 
-### [Semana 14: Resumen y Proyecto de Transcreación Persuasiva](semana14/semana14-resumen.md)
+### Semana 14: Resumen y proyecto de transcreación persuasiva
 Aspectos morfosintácticos en textos publicitarios, construcciones verbales y efectividad persuasiva, análisis del discurso persuasivo, giro cultural, anglicismos de frecuencia, traducción de realias.
-
-## Comenzando
-
-Recuerda participar en las clases presenciales, realizar los ejercicios y entregar las actividades en plataforma. Todo esto te ayudará a contar con suficiente información para realizar el producto final de la materia.
-
-Esta unidad te llevará desde la comprensión teórica de la publicidad hasta la aplicación práctica de la transcreación, proporcionándote las herramientas necesarias para crear comunicaciones publicitarias que conecten genuinamente con las audiencias hispanohablantes manteniendo la esencia y el propósito de la marca.
-
-### Recursos Clave de la Unidad
-- **Presentaciones sobre fundamentos** de la publicidad y transcreación
-- **Ejemplos de campañas publicitarias** internacionales y sus adaptaciones
-- **Guías de marketing digital** y optimización para redes sociales
-- **Colección de eslóganes internacionales** y sus adaptaciones culturales
 
 ---
 

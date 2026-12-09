@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Proyectos Finales - Evaluaciones
-parent: Proyecto Final
+title: Evaluaciones
+parent: Proyecto final
 nav_order: 2
 ---
 
-# Proyectos Finales: Evaluaciones de Traducciones Comerciales (Examen Final)
+# Proyectos finales: evaluaciones de traducciones comerciales (Examen final)
 
 **Valor:** 10 puntos 
 
