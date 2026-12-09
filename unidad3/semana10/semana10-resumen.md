@@ -8,32 +8,29 @@ has_children: true
 
 # Semana 10: Publicidad impresa y marketing digital
 
-## Resumen
-
 Esta semana nos enfocamos en las características distintivas de la publicidad impresa y el marketing digital, explorando sus formatos específicos y las estrategias de adaptación diferenciadas que requiere cada medio. Analizaremos la tipología de textos para cada formato y desarrollaremos competencias para la transcreación efectiva según las limitaciones y oportunidades de cada medio.
 
-## Temas de la Semana
+## Temas de la semana
 - **Publicidad impresa**: características y formatos
 - **Marketing digital**: características y formatos
 - **Tipología de textos** para medios impresos y marketing digital
 - **Estrategias de adaptación** para medios impresos vs. digitales
 
-## Actividades en Clase
+## Actividades en clase
 - Introducción a textos publicitarios impresos y digitales
-- Análisis grupal: Contrastivo de publicidad impresa y marketing digital en inglés y español
+- Análisis grupal: contrastivo de publicidad impresa y marketing digital en inglés y español
 - Taller colaborativo: adaptación de mensajes para diferentes formatos
-- Presentación del trabajo: Transcreación de Material Publicitario
+- Presentación del trabajo: transcreación de material publicitario
 
-## Tareas Asignadas y Evaluaciones
-- **Transcreación de Material Publicitario** (3 puntos)
+## Tareas asignadas y evaluaciones
+- **Transcreación de material publicitario** (3 puntos)
   - Realizar la transcreación de un folleto del inglés al español
   - Adaptar elementos creativos considerando aspectos culturales
   - Redactar un comentario justificando las adaptaciones realizadas
-  - **Fecha de entrega**: Martes, 21 de octubre
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
-- [Plantilla de Reporte de Transcreación Profesional](../unidad3/semana10/plantilla-reporte-transcreacion.md) adaptado de una plantilla en inglés por Ben Karl
+## Recursos para el aprendizaje
+- [Plantilla de reporte de transcreación profesional](../unidad3/semana10/plantilla-reporte-transcreacion.md) adaptado de una plantilla en inglés por Ben Karl
 - [Campaigns of the World](https://campaignsoftheworld.com/) website
 - Varios artículos sobre la publicidad en el web
 

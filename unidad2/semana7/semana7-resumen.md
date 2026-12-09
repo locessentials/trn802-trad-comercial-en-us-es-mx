@@ -6,13 +6,11 @@ nav_order: 5
 has_children: true
 ---
 
-# Semana 7: Comunicaciones Internas
-
-## Resumen
+# Semana 7: Comunicaciones internas
 
 Esta semana nos enfocamos en la traducción de comunicaciones internas empresariales, explorando las características distintivas de políticas, correos electrónicos, memorandos, informes y presentaciones corporativas. Aprenderemos a identificar las convenciones textuales específicas de cada tipo de comunicación interna y a aplicar estrategias de traducción que mantengan su función comunicativa y registro apropiado.
 
-## Temas de la Semana
+## Temas de la semana
 - **Características de los textos informativos empresariales** y sus funciones específicas
 - **Tipología de comunicaciones internas** según audiencia y propósito
 - **Estructura y elementos** de políticas empresariales
@@ -20,20 +18,19 @@ Esta semana nos enfocamos en la traducción de comunicaciones internas empresari
 - **Elaboración y traducción de informes** empresariales
 - **Presentaciones corporativas**: Características y desafíos específicos de traducción
 
-## Actividades en Clase
+## Actividades en clase
 - Introducción a comunicaciones internas empresariales
-- Análisis contrastivo: Comunicaciones internas en inglés y español
-- Ejercicios prácticos: La traducción de políticas, memorandos y correos electrónicos corporativos
-- Presentación del trabajo: Traducción de Comunicación Interna
+- Análisis contrastivo: comunicaciones internas en inglés y español
+- Ejercicios prácticos: la traducción de políticas, memorandos y correos electrónicos corporativos
+- Presentación del trabajo: traducción de comunicación interna
 
-## Tareas Asignadas y Evaluaciones
-- **Traducción de Comunicación Interna** (3 puntos)
+## Tareas asignadas y evaluaciones
+- **Traducción de comunicación interna** (3 puntos)
   - Traducir un texto de comunicación interna del inglés al español
   - Elaborar un comentario con un análisis del texto fuente y las soluciones adoptadas en la traducción
-  - **Fecha de entrega**: Martes, 9 de septiembre
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - Varios artículos sobre "employer branding"
 
 ---

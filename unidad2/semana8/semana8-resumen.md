@@ -6,13 +6,11 @@ nav_order: 6
 has_children: true
 ---
 
-# Semana 8: Resumen y Proyecto Comercial Informativo
-
-## Resumen
+# Semana 8: Resumen y proyecto comercial informativo
 
 Esta semana integramos todos los conocimientos adquiridos durante la Unidad 2, realizando un repaso de los contenidos clave y enfocándonos en la terminología especializada y los aspectos morfosintácticos de los textos comerciales. Desarrollaremos estrategias consolidadas para resolver los desafíos de la comunicación informativa comercial y completaremos un proyecto integral que demuestre el dominio de las competencias desarrolladas a lo largo de la unidad.
 
-## Temas de la Semana
+## Temas de la semana
 - **Terminología especializada** del ámbito comercial y su gestión efectiva
 - **Peinado terminológico y elaboración** de fichas terminológicas especializadas
 - **Morfosintaxis** en textos comerciales inglés-español
@@ -20,21 +18,20 @@ Esta semana integramos todos los conocimientos adquiridos durante la Unidad 2, r
 - **Construcciones verbales comunes** en textos comerciales y su traducción
 - **Estrategias para resolver desafíos** de la comunicación informativa comercial
 
-## Actividades en Clase
-- Repaso de contenidos clave de la unidad
-- Discusión grupal: Problemas recurrentes y estrategias efectivas en traducción comercial
-- Taller colaborativo: Guía sobre cómo resolver los desafíos de la comunicación informativa comercial
-- Presentación del trabajo: Proyecto de Traducción Comercial
+## Actividades en clase
+- Repaso de conceptos clave de la unidad
+- Discusión grupal: problemas recurrentes y estrategias efectivas en traducción comercial informativa
+- Taller colaborativo: guía sobre cómo resolver los desafíos de la comunicación informativa comercial
+- Presentación del trabajo: proyecto de traducción comercial
 
-## Tareas Asignadas y Evaluaciones
-- **Proyecto de Traducción Comercial** (3 puntos)
+## Tareas asignadas y evaluaciones
+- **Proyecto de traducción comercial** (3 puntos)
   - Traducir un texto comercial completo del inglés al español
   - Elaborar un informe de traducción que incluya: análisis del texto original, justificación de decisiones de traducción, glosario específico y comentario sobre problemas resueltos
   - El proyecto integra las habilidades desarrolladas a lo largo de la unidad
-  - **Fecha de entrega**: Martes, 7 de octubre
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - Compilación de los recursos de la unidad
 - Ejemplos de informes de traducción profesionales
 

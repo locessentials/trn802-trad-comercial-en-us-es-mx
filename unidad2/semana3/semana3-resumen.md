@@ -6,13 +6,11 @@ nav_order: 1
 has_children: true
 ---
 
-# Semana 3: Fundamentos del Comercio Internacional
-
-## Resumen
+# Semana 3: Fundamentos del comercio internacional
 
 Esta semana nos enfocamos en los fundamentos teóricos del comercio internacional que son esenciales para la traducción comercial especializada. Exploraremos los principios empresariales, actividades económicas, tipos de mercado y la regulación del comercio internacional, estableciendo la base terminológica y conceptual necesaria para traducir documentos comerciales con precisión y coherencia.
 
-## Temas de la Semana
+## Temas de la semana
 - **Principios empresariales y comerciales** fundamentales
 - **Actividades económicas y sectores de ocupación** en el contexto global
 - **Bienes y servicios** como elementos centrales del comercio
@@ -23,21 +21,21 @@ Esta semana nos enfocamos en los fundamentos teóricos del comercio internaciona
 - **Regulación del comercio internacional** y marcos normativos
 - **Sistema armonizado e incoterms** como herramientas de estandarización
 
-## Actividades en Clase
+## Actividades en clase
 - Presentación sobre fundamentos del comercio internacional
-- Discusión grupal: Análisis de la relación entre comercio internacional y traducción
-- Taller colaborativo: Análisis de ejemplos reales de textos comerciales y construcción de una tipología de textos comerciales
-- Presentación del trabajo: Glosario de Términos Comerciales
+- Discusión grupal: análisis de la relación entre comercio internacional y traducción
+- Taller colaborativo: análisis de ejemplos reales de textos comerciales y construcción de una tipología de textos comerciales
+- Presentación del trabajo: glosario de términos comerciales
 
-## Tareas Asignadas y Evaluaciones
-- **Glosario de Términos Comerciales** (3 puntos)
+## Tareas asignadas y evaluaciones
+- **Glosario de términos comerciales** (3 puntos)
   - Elaborar un glosario bilingüe o trilingüe (inglés-español-francés) de 10 términos especializados del comercio internacional
   - Incluir definición, contexto de uso y fuente de referencia para cada término en cada lengua
   - Identificar posibles dificultades de traducción
-  - **Fecha de entrega**: Martes, 2 de septiembre
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el a
+prendizaje
 - "[Caveat Translator: Understanding the Legal Consequences of Errors in Professional Translation](https://www.jostrans.org/article/view/7291/6601)" por Jody Byrne
 - [Bilateral Trade Statistics for Mexico/United States](https://oec.world/en/profile/bilateral-country/mex/partner/usa) por OEC
 

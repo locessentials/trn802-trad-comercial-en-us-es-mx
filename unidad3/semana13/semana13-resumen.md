@@ -8,11 +8,9 @@ has_children: true
 
 # Semana 13: Eslóganes, lemas y textos creativos
 
-## Resumen
-
 Esta semana nos enfocamos en la transcreación de eslóganes, lemas y textos creativos, explorando las técnicas más especializadas de adaptación cultural y creativa. Analizaremos los recursos retóricos específicos para la creación de eslóganes efectivos y las estrategias para manejar metáforas lexicalizadas y restricciones de espacio en contextos publicitarios altamente creativos.
 
-## Temas de la Semana
+## Temas de la semana
 - **Definición y características** de eslóganes
 - **Logotipos, imagotipos, isotipos** e isologo
 - **Adaptación cultural** de eslóganes y lemas
@@ -20,23 +18,22 @@ Esta semana nos enfocamos en la transcreación de eslóganes, lemas y textos cre
 - **Metáforas lexicalizadas** y su transcreación
 - **Restricciones de espacio** y concisión
 
-## Actividades en Clase
+## Actividades en clase
 
 ### Actividades bajo Conducción Docente (Jueves 9-11am)
 - Introducción a los eslóganes, lemas y textos creativos
-- Análisis grupal: Eslóganes internacionales y sus adaptaciones
+- Análisis grupal: eslóganes internacionales y sus adaptaciones
 - Taller creativo: creación de propuestas alternativas para eslóganes
-- Presentación del trabajo: Transcreación de Eslóganes
+- Presentación del trabajo: transcreación de eslóganes
 
-## Tareas Asignadas y Evaluaciones
-- **Transcreación de Eslóganes** (3 puntos)
+## Tareas asignadas y evaluaciones
+- **Transcreación de eslóganes** (3 puntos)
   - Seleccionar un eslógan en inglés de una nueva marca y proponer alternativas de transcreación para ello
   - Justificar las propuestas analizando aspectos lingüísticos, culturales y persuasivos
   - Evaluar la efectividad de las transcreaciones versus las traducciones literales
-  - **Fecha de entrega**: Martes, 11 de noviembre
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - Ejemplos de eslóganes
 
 ---

@@ -14,7 +14,7 @@ nav_order: 4
 
 ## Descripción del Proyecto
 
-Basándote en el trabajo realizado durante las actividades en clase, desarrollarás con tu grupo un **reporte profesional de perfil corporativo** que integre análisis de voz de marca y buyer personas. Este documento debe tener la calidad y formato profesional adecuado para presentar a la Dirección de Localización de la empresa que analizaste.
+Basándote en el trabajo realizado durante las Actividades en clase, desarrollarás con tu grupo un **reporte profesional de perfil corporativo** que integre análisis de voz de marca y buyer personas. Este documento debe tener la calidad y formato profesional adecuado para presentar a la Dirección de Localización de la empresa que analizaste.
 
 **Contexto Profesional**
 
@@ -137,8 +137,8 @@ Referencias en formato profesional:
 
 ## Preguntas Frecuentes
 
-- **¿Puedo usar la misma empresa de las actividades en clase?** Sí, de hecho es un requisito para que puedas desarrollar un análisis más profundo.
-- **¿Qué pasa si no terminé las actividades en clase?** Puedes completarlas como parte de esta tarea, pero asegúrate de que el análisis sea comprehensivo.
+- **¿Puedo usar la misma empresa de las Actividades en clase?** Sí, de hecho es un requisito para que puedas desarrollar un análisis más profundo.
+- **¿Qué pasa si no terminé las Actividades en clase?** Puedes completarlas como parte de esta tarea, pero asegúrate de que el análisis sea comprehensivo.
 - **¿Puedo incluir información adicional que no cubrimos en clase?** Sí, siempre que sea relevante y agregue valor al análisis.
 - **¿Cómo debo citar las actividades del curso?** Puedes referenciar las actividades como parte del curso TR en tu sección de obras consultadas.
 

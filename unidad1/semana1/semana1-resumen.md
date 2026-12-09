@@ -6,31 +6,29 @@ nav_order: 1
 has_children: true
 ---
 
-# Semana 1: Introducción a la Traducción Comercial y Publicitaria
-
-## Resumen
+# Semana 1: Introducción a la traducción comercial y publicitaria
 
 Esta semana nos enfocamos en los fundamentos de la traducción comercial y publicitaria, explorando sus características distintivas, competencias necesarias y oportunidades en el mercado laboral. También establecemos la metodología del curso y comprendemos el perfil profesional del traductor especializado en estos ámbitos.
 
-## Temas de la Semana
+## Temas de la semana
 - **Definición y características** de la traducción comercial y publicitaria
 - **Tipos de textos** en la traducción comercial y publicitaria
 - **Competencias del traductor** comercial y publicitario
 - **Mercado laboral y oportunidades profesionales** en el sector empresarial
 
-## Actividades en Clase
+## Actividades en clase
 - Presentación de la guía de aprendizaje y políticas del curso
 - Exposición introductoria: La traducción comercial y publicitaria como especialización profesional
 - Dinámica de presentación: lxs estudiantes compartirán su experiencia previa y expectativas en el campo
-- Discusión grupal: Los desafíos y oportunidades en este campo especializado
+- Discusión grupal: los desafíos y oportunidades en este campo especializado
 
-## Tareas Asignadas y Evaluaciones
+## Tareas asignadas y evaluaciones
 - **Revisión detallada de la guía de aprendizaje** (0 puntos - preparación)
 - **Familiarización con las políticas del curso** y criterios de evaluación
 - **Preparación conceptual** para la Semana 2 sobre voz de marca y perfiles de audiencia
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - [Standards-Based Structured Translation Specifications](https://www.tranquality.info/specs/) por Tranquality
 - [ASTM F2575: Standard Practice for Language Translation](https://store.astm.org/f2575-23e02.html) por ASTM International
 

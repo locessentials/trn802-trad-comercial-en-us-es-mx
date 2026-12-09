@@ -6,34 +6,31 @@ nav_order: 3
 has_children: true
 ---
 
-# Semana 11: SEO, blogs y redes sociales + Examen Parcial 2
-
-## Resumen
+# Semana 11: SEO, blogs y redes sociales + Examen parcial 2
 
 Esta semana nos enfocamos en las características específicas del contenido para redes sociales y sitios web, explorando las campañas digitales y los elementos técnicos como SEO que influyen en la transcreación. También abordaremos las restricciones únicas de espacio y formato que presentan los medios digitales y realizaremos el segundo examen parcial del curso.
 
-## Temas de la Semana
+## Temas de la semana
 - **Características del contenido** para redes sociales y sitios web
 - **Campañas en las redes sociales**
 - **Medios en sitios web** (blogs, ads y pop-ups)
 - **Optimización para motores de búsqueda** (SEO)
 - **Restricciones de espacio y formato** en medios digitales
 
-## Actividades en Clase
+## Actividades en clase
 - Introducción a contenido para redes sociales y web
-- Análisis grupal: Campañas publicitarias en sitios web y redes sociales y su adaptación cultural
+- Análisis grupal: campañas publicitarias en sitios web y redes sociales y su adaptación cultural
 - Ejercicios prácticos: SEO, hashtags y transcreación de publicaciones para sitios web y redes sociales
-- Presentación del segundo examen parcial: Adaptación de una Campaña Digital con SEO
+- Presentación del segundo examen parcial: adaptación de una campaña digital con SEO
 
-## Tareas Asignadas y Evaluaciones
-- **Examen Parcial: Adaptación de una Campaña Digital con SEO** (10 puntos)
+## Tareas asignadas y evaluaciones
+- **Examen Parcial: adaptación de una campaña digital con SEO** (10 puntos)
   - Investigar los hashtags y los términos con los que se puede lograr SEO de contenidos publicitarios
   - Adaptar una serie de publicaciones para un sitio web y redes sociales
   - Mantener la coherencia con la voz de marca
-  - **Fecha de entrega**: Martes, 28 de octubre
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - [Predictions for how the language industry might evolve in the next 5 to 10 years](https://locessentials.com/blog/2024/09/19/predictions-for-how-the-language-industry-might-evolve-in-the-next-5-to-10-years) por Alaina Brandt
 - [Free SEO training: SEO for beginners by Yoast](https://yoast.com/academy/free-seo-training-seo-for-beginners/)
 

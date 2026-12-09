@@ -6,37 +6,34 @@ nav_order: 2
 has_children: true
 ---
 
-# Semana 2: Voz de Marca, Perfiles de Audiencia y Propósito Comunicativo
-
-## Resumen
+# Semana 2: Voz de marca, perfiles de audiencia y propósito comunicativo
 
 Esta semana nos enfocamos en los conceptos fundamentales que guían la traducción comercial y publicitaria: voz de marca, perfiles de audiencia y propósito comunicativo. Aprenderemos a analizar estos elementos en textos empresariales reales y a comprender su impacto crucial en las decisiones estratégicas de traducción.
 
-## Temas de la Semana
+## Temas de la semana
 - **Concepto y elementos de la voz de marca** en contextos corporativos
 - **Análisis de la voz de marca** en diferentes empresas internacionales
 - **Perfiles de audiencia**: Definición y componentes clave
 - **Buyer personas** y su aplicación estratégica en la traducción
 - **Impacto de estos elementos** en las decisiones de traducción especializada
 
-## Actividades en Clase
+## Actividades en clase
 - Presentación sobre voz de marca y perfiles de audiencia: conceptos y aplicaciones
-- Análisis grupal: Ejemplos de voz de marca en empresas internacionales con presencia hispanohablante
-- Ejercicios prácticos: Creación de buyer personas para diferentes sectores empresariales
-- Presentación del trabajo: Perfil Corporativo (proyecto de la semana)
+- Análisis grupal: ejemplos de voz de marca en empresas internacionales con presencia hispanohablante
+- Ejercicios prácticos: creación de buyer personas para diferentes sectores empresariales
+- Presentación del trabajo: perfil corporativo (proyecto de la semana)
 
-## Tareas Asignadas y Evaluaciones
-- **Perfil Corporativo** (3 puntos)
+## Tareas asignadas y evaluaciones
+- **Perfil corporativo** (3 puntos)
   - Seleccionar una empresa internacional con presencia en mercados hispanohablantes
   - Analizar su voz de marca identificando características distintivas
   - Crear un perfil de audiencia específico para uno de sus segmentos
   - Identificar el propósito comunicativo de un texto específico dirigido a esa audiencia
   - Analizar cómo estas características influyen en las decisiones de traducción
   - Extensión: 2-3 páginas
-  - **Fecha de entrega**: Martes, 26 de agosto
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - [Generador de buyer personas](https://www.hubspot.es/make-my-persona) de HubSpot
 
 ---

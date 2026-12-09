@@ -5,7 +5,7 @@ nav_order: 6
 has_children: true
 ---
 
-# Proyecto final: traducción y evaluación profesionales - ciclo completo
+# Proyecto final: traducción y evaluación profesionales - ciclo completo (Examen parcial 3 y examen final)
 
 ## Bienvenida
 
@@ -21,7 +21,7 @@ A lo largo de esta unidad final, presentarás un proyecto integrador (tercer exa
 
 | **Componentes** | **Entregables** | **Modo de trabajo** |
 | --------------- | ----------------- | ----------------- |
-| **La traducción** | - Texto fuente<br>- Texto meta<br>- Reporte | Grupos pequeños (no más de 3 personas) |
+| **La traducción/transcreación** | - Texto fuente<br>- Texto meta<br>- Reporte | Grupos pequeños (no más de 3 personas) |
 | **La evaluación** | - Tres evaluaciones<br>- Una reflexión | Individualmente | 
 
 ### Temas

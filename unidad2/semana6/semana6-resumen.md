@@ -6,39 +6,36 @@ nav_order: 4
 has_children: true
 ---
 
-# Semana 6: Documentación Técnica y Servicio al Cliente
-
-## Resumen
+# Semana 6: Documentación técnica y servicio al cliente
 
 Esta semana nos enfocamos en la traducción de documentación técnica y comunicaciones de servicio al cliente, explorando manuales de usuario, guías técnicas y especificaciones de productos. Aprenderemos a aplicar principios de lenguaje claro, a considerar las diferencias culturales en las expectativas de los usuarios y a adaptar comunicaciones técnicas para diferentes mercados hispanohablantes manteniendo precisión y usabilidad.
 
-## Temas de la Semana
+## Temas de la semana
 - **Manuales de usuario y guías técnicas** y sus características distintivas
 - **Especificaciones técnicas de productos** y documentación especializada
 - **Comunicaciones con clientes**: Respuestas a consultas y reclamaciones
 - **Adaptación cultural** en la comunicación con clientes de diferentes mercados
 - **Características lingüísticas** específicas de la documentación técnica
 
-## Actividades en Clase
+## Actividades en clase
 - Introducción a la documentación técnica y servicio al cliente
-- Análisis grupal: Guías de usuario y manuales técnicos en diferentes sectores
-- Ejercicios prácticos: Lenguaje claro y guías de estilo para documentación técnica
-- Presentación del trabajo: Traducción de Manual de Usuario
+- Análisis grupal: guías de usuario y manuales técnicos en diferentes sectores
+- Ejercicios prácticos: lenguaje claro y guías de estilo para documentación técnica
+- Presentación del trabajo: traducción de manual de usuario
 
-## Tareas Asignadas y Evaluaciones
-- **Traducción de Manual de Usuario** (3 puntos)
+## Tareas asignadas y evaluaciones
+- **Traducción de manual de usuario** (3 puntos)
   - Traducir un fragmento de manual de usuario o guía técnica del inglés al español
   - Adaptar el texto considerando las diferencias culturales y expectativas del usuario
   - Comentar los principales desafíos encontrados y soluciones aplicadas
-  - **Fecha de entrega**: Martes, 30 de septiembre
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - [Resumen de "Successful Terminology Management in Companies" por TEKOM](https://www.youtube.com/watch?v=hlf4MRD_tjE&list=PLwdpu8genXZanCIWP2mY6p-G8lk7KodIY&index=10&t=8s)
 - [Interview with Monika Aeschbacher, "She Who Names All Things NetApp"](https://soundcloud.com/locessentials/industry-expert-qa-with-monika-aeschbacher-she-who-names-all-things-netapp-june-28-2018) [podcast]
 - [Translation and localization project and process managers](https://www.degruyterbrill.com/document/doi/10.1515/9783110716047-008/html) por Alaina Brandt
 - Software Lilt: Style Guide Template y contenido de su Knowledge Base
-- ISO 24495 on Plain Language
+- ISO 24495 - Plain Language
 
 ---
 

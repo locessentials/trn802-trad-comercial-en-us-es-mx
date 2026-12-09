@@ -6,13 +6,11 @@ nav_order: 6
 has_children: true
 ---
 
-# Semana 14: Resumen y Proyecto de Transcreación Persuasiva
-
-## Resumen
+# Semana 14: Resumen y proyecto de transcreación persuasiva
 
 Esta semana consolidamos los conocimientos de toda la unidad, enfocándonos en los aspectos morfosintácticos específicos de los textos publicitarios y el análisis del discurso persuasivo. Revisaremos conceptos clave como el giro cultural, el manejo de anglicismos y la traducción de realias, culminando con el proyecto integrador de transcreación publicitaria que demuestra el dominio de las competencias desarrolladas.
 
-## Temas de la Semana
+## Temas de la semana
 - **Aspectos morfosintácticos** en textos publicitarios
 - **Construcciones verbales** y su efectividad persuasiva
 - **Análisis del discurso persuasivo** (funciones expresiva y apelativa)
@@ -21,21 +19,20 @@ Esta semana consolidamos los conocimientos de toda la unidad, enfocándonos en l
 - **Traducción de realias** (referencias culturales)
 - **Restricciones de espacio y formato**
 
-## Actividades en Clase
-- Revisión de conceptos clave de la unidad
-- Discusión grupal: Problemas recurrentes y estrategias efectivas
+## Actividades en clase
+- Repaso de conceptos clave de la unidad
+- Discusión grupal: problemas recurrentes y estrategias efectivas en traducción comercial persuasiva
 - Taller colaborativo: guía sobre cómo resolver los desafíos de la traducción de textos publicitarios
-- Presentación del trabajo: Proyecto de Transcreación Publicitaria
+- Presentación del trabajo: proyecto de transcreación publicitaria
 
-## Tareas Asignadas y Evaluaciones
-- **Proyecto de Transcreación Publicitaria** (3 puntos)
+## Tareas asignadas y evaluaciones
+- **Proyecto de transcreación publicitaria** (3 puntos)
   - Realizar la transcreación completa de una campaña publicitaria breve
   - Elaborar un informe que incluya: análisis del texto original y justificación de decisiones creativas
   - El proyecto integra las habilidades desarrolladas a lo largo de la unidad
-  - **Fecha de entrega**: Martes, 18 de noviembre
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - Compilación de los recursos de la unidad
 
 ---
