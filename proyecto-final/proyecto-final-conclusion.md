@@ -87,7 +87,7 @@ Tu capacidad demostrada para integrar análisis de voz de marca, perfiles de aud
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/proyecto-final/proyecto-final-conclusion.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/proyecto-final/proyecto-final-conclusion.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia la conclusión descargada y prueba estos prompts:

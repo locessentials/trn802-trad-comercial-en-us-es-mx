@@ -50,7 +50,7 @@ Los comunicados de prensa son textos comerciales informativos altamente demandad
 
 ### Archivo para traducir
 
-**Descarga el archivo** [edf-press-release.md](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana8/edf-press-release.md) para trabajar con una copia local
+**Descarga el archivo** [edf-press-release.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana8/edf-press-release.md) para trabajar con una copia local
 
 #### Instrucciones de formato
 - **Mantén el formato markdown** original

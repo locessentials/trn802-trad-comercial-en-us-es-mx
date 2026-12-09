@@ -68,7 +68,7 @@ Ahora que hemos tenido la oportunidad de aprender sobre la gestión de terminolo
 
 ### Podcast: Interview with Monika Aeschbacher, "She Who Names All Things NetApp"
 
-> **[Reproducir entrevista en SoundCloud ↗](https://soundcloud.com/locessentials/industry-expert-qa-with-monika-aeschbacher-she-who-names-all-things-netapp-june-28-2018)** | [Transcripción Completa de la Entrevista](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana6/Aeschbacher_SheWhoNamesAllThingsNetApp_Transcript.md)
+> **[Reproducir entrevista en SoundCloud ↗](https://soundcloud.com/locessentials/industry-expert-qa-with-monika-aeschbacher-she-who-names-all-things-netapp-june-28-2018)** | [Transcripción Completa de la Entrevista](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/Aeschbacher_SheWhoNamesAllThingsNetApp_Transcript.md)
 > 
 > *Duración: ~30 minutos | Entrevistadora: Alaina Brandt | Entrevistada: Monika Aeschbacher, NetApp Global Content Architect*
 

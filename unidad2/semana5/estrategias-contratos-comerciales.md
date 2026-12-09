@@ -26,7 +26,7 @@ Al completar esta actividad, podrás:
 
 ### Definición de Binomios Contractuales
 
-Los **binomios contractuales** son secuencias de dos palabras de la misma categoría gramatical, conectadas por conjunciones como "and" u "or", que constituyen una característica distintiva del lenguaje jurídico en inglés. Según [Hernández García y Rodríguez Muñoz (2024)](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana5/referencias/Hernandez_Rodriguez_TraduccionDeBinomiosContractualesEEUU_2024.pdf), estos binomios son "uno de los principales rasgos léxicos de los documentos jurídicos privados redactados en inglés" y presentan desafíos específicos de traducción debido a su función legal precisa.
+Los **binomios contractuales** son secuencias de dos palabras de la misma categoría gramatical, conectadas por conjunciones como "and" u "or", que constituyen una característica distintiva del lenguaje jurídico en inglés. Según [Hernández García y Rodríguez Muñoz (2024)](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/Hernandez_Rodriguez_TraduccionDeBinomiosContractualesEEUU_2024.pdf), estos binomios son "uno de los principales rasgos léxicos de los documentos jurídicos privados redactados en inglés" y presentan desafíos específicos de traducción debido a su función legal precisa.
 
 **Ejemplos típicos**:
 - *terms and conditions* → términos y condiciones
@@ -187,7 +187,7 @@ Después de las presentaciones, considera:
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana5/estrategias-contratos-comerciales.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/estrategias-contratos-comerciales.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

@@ -97,7 +97,7 @@ Tu dominio de la transcreación publicitaria te prepara para la Unidad 4, donde 
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad3/unidad3-conclusion.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/unidad3-conclusion.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia la conclusión descargada y prueba estos prompts:

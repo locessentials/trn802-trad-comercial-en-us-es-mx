@@ -130,12 +130,12 @@ Los conceptos teóricos utilizados en esta actividad provienen de:
 
 - **Alonso García, N., Chelminski, P., & González Hernández, E.** (2013). The effects of language on attitudes toward advertisements and brands trust in Mexico. *Journal of Current Issues & Research in Advertising*, 34(1), 77-92.
 
-📚 **Acceso completo a las investigaciones**: [semana2/referencias/](https://github.com/alainamb/uic_tr14-trad-comercial/tree/main/unidad1/semana2/referencias)
+📚 **Acceso completo a las investigaciones**: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
 
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad1/semana2/ejemplos-voz-de-marca.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana2/ejemplos-voz-de-marca.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

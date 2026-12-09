@@ -24,7 +24,7 @@ Después de haber firmado todos los acuerdos necesarios (ICAs, NDAs y sus equiva
 
 ### Archivo para traducir
 
-**Descarga el archivo** [intro-to-quality-reviews.md](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana4/intro-to-quality-reviews.md) para trabajar con una copia local
+**Descarga el archivo** [intro-to-quality-reviews.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/intro-to-quality-reviews.md) para trabajar con una copia local
 
 #### Instrucciones de formato
 

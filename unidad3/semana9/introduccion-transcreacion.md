@@ -50,7 +50,7 @@ Visita: [pollev.com/alainabrandt831](https://pollev.com/alainabrandt831)
 
 FIT presenta un diagrama fundamental que ilustra **el espectro de servicios de traducción** desde la traducción convencional hasta la transcreación completa. Este modelo nos ayuda a **situar cada tipo de texto publicitario** en el nivel de intervención apropiado.
 
-Ve el diagrama en la página 5 del documento de posición: [FIT Position Paper - Translation, Localization and Transcreation](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad3/semana9/referencias/FIT_Translation-Localisation-Transcreation_EN.pdf)
+Ve el diagrama en la página 5 del documento de posición: [FIT Position Paper - Translation, Localization and Transcreation](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana9/referencias/FIT_Translation-Localisation-Transcreation_EN.pdf)
 
 ### Analizando el Espectro
 

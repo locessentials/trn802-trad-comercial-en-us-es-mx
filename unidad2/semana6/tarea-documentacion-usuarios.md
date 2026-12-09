@@ -34,14 +34,14 @@ Adicionalmente, las limitaciones de caracteres representan un desafío significa
 
 ### Archivo para traducir
 
-**Descarga el archivo** [lilt-translate-toolbar.md](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana7/lilt-translate-toolbar.md) para trabajar con una copia local
+**Descarga el archivo** [lilt-translate-toolbar.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana7/lilt-translate-toolbar.md) para trabajar con una copia local
 
 #### Análisis del formato markdown
 
 Antes de comenzar la traducción, es esencial que comprendas cómo el formato markdown se convierte en la página web final. Realiza una comparación detallada entre:
 
 - **Página en nuestro wiki:** [https://alainamb.github.io/uic_tr14-trad-comercial/unidad2/semana6/lilt-translate-toolbar.html](https://alainamb.github.io/uic_tr14-trad-comercial/unidad2/semana6/lilt-translate-toolbar.html)
-- **Archivo markdown crudo:** [https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana6/lilt-translate-toolbar.md](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana6/lilt-translate-toolbar.md)
+- **Archivo markdown crudo:** [https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/lilt-translate-toolbar.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/lilt-translate-toolbar.md)
 
 Hay que descargar el archivo .md y abrirlo para ver el markdown crudo.
 
@@ -192,7 +192,7 @@ La traducción será evaluada usando criterios adaptados del **Marco MQM (Multid
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana6/tarea-documentacion-usuarios.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/tarea-documentacion-usuarios.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts para preparación grupal:

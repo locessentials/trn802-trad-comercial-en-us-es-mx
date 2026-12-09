@@ -34,14 +34,14 @@ Esta semana nos enfocamos en la traducción de contratos comerciales, explorando
 - **Asistencia y participación** (2 puntos)
 
 ## Recursos para el Aprendizaje
-- [Families of Law](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana5/referencias/Dammer_Albaneses_FamiliesOfLaw_2005.pdf) por Dammer y Albanese
-- [Clasificación y traducción al español de los binomios contractuales estadounidenses](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana5/referencias/Hernandez_Rodriguez_TraduccionDeBinomiosContractualesEEUU_2024.pdf) por Hernández García y Rodríguez Muñoz
+- [Families of Law](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/Dammer_Albaneses_FamiliesOfLaw_2005.pdf) por Dammer y Albanese
+- [Clasificación y traducción al español de los binomios contractuales estadounidenses](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/Hernandez_Rodriguez_TraduccionDeBinomiosContractualesEEUU_2024.pdf) por Hernández García y Rodríguez Muñoz
 - [T-MEC/USMCA](https://www.gob.mx/t-mec/acciones-y-programas/textos-finales-del-tratado-entre-mexico-estados-unidos-y-canada-t-mec-202730)
 
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana5/semana5-resumen.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/semana5-resumen.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado de la semana y prueba estos prompts:

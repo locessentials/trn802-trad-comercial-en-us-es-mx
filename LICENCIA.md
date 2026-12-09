@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Licencia
-nav_order: 8
+nav_order: 6
 ---
 
 # Licencia Creative Commons Atribución 4.0 Internacional

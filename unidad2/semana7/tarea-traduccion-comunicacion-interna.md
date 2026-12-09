@@ -24,7 +24,7 @@ Traducirás materiales dirigidos a empleadas y empleados de NetApp, una empresa 
 
 ### Archivo para traducir
 
-**Descarga el archivo** [life-at-netapp.md](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana4/life-at-netapp.md) para trabajar con una copia local
+**Descarga el archivo** [life-at-netapp.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/life-at-netapp.md) para trabajar con una copia local
 
 #### Instrucciones de formato
 

@@ -14,7 +14,7 @@ Esta presentación introduce los fundamentos de la traducción de contratos come
 
 La traducción de contratos comerciales requiere una precisión extraordinaria, ya que incluso términos aparentemente básicos presentan complejidades significativas. Como demuestra el estudio de Julia Lobato Patricio (2007) sobre la traducción jurídica de *contract*, *agreement* y *treaty*, diferentes organizaciones institucionales conceptualizan estas ideas de manera distinta en sus tesauros, creando desafíos considerables para traductores que buscan equivalencias precisas. Su análisis revela que términos que parecen intercambiables en uso cotidiano tienen implicaciones legales y comerciales específicas que varían según el contexto institucional, lo que subraya la necesidad de comprender no solo las equivalencias lingüísticas, sino también las diferencias conceptuales y legales que cada término conlleva en diferentes marcos jurídicos.
 
-**Lectura completa disponible**: [Terminología y tesauros: la traducción jurídica de contract, agreement y treaty](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana5/referencias/LobatoPatricio_TraducciónDeContract-Agreement-Treaty_2007.pdf)
+**Lectura completa disponible**: [Terminología y tesauros: la traducción jurídica de contract, agreement y treaty](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/LobatoPatricio_TraducciónDeContract-Agreement-Treaty_2007.pdf)
 
 ## Tipología de Documentos Comerciales
 
@@ -28,7 +28,7 @@ Según la investigación de Socorro Trujillo (2016), los textos comerciales pued
 | **Documentos Financieros** | • **Características**: Relacionados con requisitos bancarios y control de pagos<br>• **Ejemplos**: Cartas de crédito, declaraciones de transacciones exteriores, medios de pago<br>• **Función**: Garantizar seguridad financiera en transacciones internacionales<br>• **Desafío traductor**: Precisión en terminología financiera y bancaria |
 | **Documentos Contractuales** | • **Características**: Establecen obligaciones legales entre partes comerciales<br>• **Ejemplos**: Contratos de compraventa, acuerdos de distribución, términos de servicio<br>• **Función**: Crear marco legal vinculante para relaciones comerciales<br>• **Desafío traductor**: Equivalencia legal y coherencia jurídica entre sistemas |
 
-La investigación completa de Socorro Trujillo está disponible en español e inglés en la carpeta de [referencias](https://github.com/alainamb/uic_tr14-trad-comercial/tree/main/unidad2/semana5/referencias).
+La investigación completa de Socorro Trujillo está disponible en español e inglés en la carpeta de [referencias](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana5/referencias).
 
 ## Convenciones Textuales de Contratos Comerciales
 
@@ -87,7 +87,7 @@ Los contratos comerciales también se caracterizan por la **intertextualidad** (
 - **México**: Sistema de código civil escrito
 - **Implicación**: Conceptos legales pueden no tener equivalencias directas
 
-Lee el resumen y la introducción del capítulo "[Families of Law](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana5/referencias/Dammer_Albaneses_FamiliesOfLaw_2005.pdf)" de Dammer y Albanese (2005) para que aprendas sobre los diferentes tipos de tradiciones jurídicas que existen en el mundo y que deben interactuar cuando se realizan intercambios entre dos regiones, prestando especial atención a las diferencias entre los sistemas de derecho común y derecho civil.
+Lee el resumen y la introducción del capítulo "[Families of Law](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/Dammer_Albaneses_FamiliesOfLaw_2005.pdf)" de Dammer y Albanese (2005) para que aprendas sobre los diferentes tipos de tradiciones jurídicas que existen en el mundo y que deben interactuar cuando se realizan intercambios entre dos regiones, prestando especial atención a las diferencias entre los sistemas de derecho común y derecho civil.
 
 #### Variaciones Regionales Terminológicas
 **Terminología comercial**
@@ -113,7 +113,7 @@ Lee el resumen y la introducción del capítulo "[Families of Law](https://githu
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana5/presentacion-contratos-comerciales.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/presentacion-contratos-comerciales.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

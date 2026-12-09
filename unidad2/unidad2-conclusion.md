@@ -95,7 +95,7 @@ Tu sólida base en traducción de comunicaciones informativas te prepara para la
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/unidad2-conclusion.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/unidad2-conclusion.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia la conclusión descargada y prueba estos prompts:

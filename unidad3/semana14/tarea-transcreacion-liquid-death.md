@@ -39,7 +39,7 @@ Mientras analizas el contenido, considera estas correspondencias culturales:
 
 ### Archivo para Transcreación
 
-**Descarga el archivo**: [liquid-death.md](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad3/semana14/liquid-death.md)
+**Descarga el archivo**: [liquid-death.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana14/liquid-death.md)
 
 Este archivo contiene tres piezas de contenido:
 

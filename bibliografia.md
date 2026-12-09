@@ -1,11 +1,10 @@
 ---
 layout: default
 title: Bibliografía Selecta
-parent: Descripción General
-nav_order: 3
+nav_order: 8
 ---
 
-# Bibliografía Selecta
+# Bibliografía
 
 Esta bibliografía selecta reúne los recursos fundamentales que estructuran nuestro curso de traducción comercial y publicitaria. Cada recurso ha sido seleccionado por su capacidad para conectar teoría con práctica profesional. Encontrarás estándares internacionales, ejemplos auténticos de la industria, marcos conceptuales y herramientas prácticas que las empresas utilizan diariamente. Esta bibliografía vive y evoluciona—tus sugerencias pueden enriquecerla para futuras generaciones.
 
@@ -21,9 +20,9 @@ Esta bibliografía selecta reúne los recursos fundamentales que estructuran nue
 ### Unidad 2: Comunicaciones Informativas  
 - [Caveat Translator: Understanding the Legal Consequences of Errors in Professional Translation](https://www.jostrans.org/article/view/7291/6601) por Jody Byrne
 - [Bilateral Trade Statistics for Mexico/United States](https://oec.world/en/profile/bilateral-country/mex/partner/usa) por OEC
-- Ejemplos: [Independent Contractor Agreements](https://github.com/alainamb/uic_tr14-trad-comercial/tree/main/unidad2/semana4/referencias)
-- [Families of Law](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana5/referencias/Dammer_Albaneses_FamiliesOfLaw_2005.pdf) por Dammer y Albanese
-- [Clasificación y traducción al español de los binomios contractuales estadounidenses](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad2/semana5/referencias/Hernandez_Rodriguez_TraduccionDeBinomiosContractualesEEUU_2024.pdf) por Hernández García y Rodríguez Muñoz
+- Ejemplos: [Independent Contractor Agreements](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana4/referencias)
+- [Families of Law](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/Dammer_Albaneses_FamiliesOfLaw_2005.pdf) por Dammer y Albanese
+- [Clasificación y traducción al español de los binomios contractuales estadounidenses](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/Hernandez_Rodriguez_TraduccionDeBinomiosContractualesEEUU_2024.pdf) por Hernández García y Rodríguez Muñoz
 - [T-MEC/USMCA](https://www.gob.mx/t-mec/acciones-y-programas/textos-finales-del-tratado-entre-mexico-estados-unidos-y-canada-t-mec-202730)
 - [Resumen de "Successful Terminology Management in Companies" por TEKOM](https://www.youtube.com/watch?v=hlf4MRD_tjE&list=PLwdpu8genXZanCIWP2mY6p-G8lk7KodIY&index=10&t=8s)
 - [Interview with Monika Aeschbacher, "She Who Names All Things NetApp"](https://soundcloud.com/locessentials/industry-expert-qa-with-monika-aeschbacher-she-who-names-all-things-netapp-june-28-2018) [podcast]
@@ -69,7 +68,7 @@ Conforme trabajemos en el curso, puedes descubrir recursos excelentes que benefi
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/overview/bibliografia.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/overview/bibliografia.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

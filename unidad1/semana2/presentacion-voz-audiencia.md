@@ -68,7 +68,7 @@ Basándose en estos estudios, la voz de marca incluye:
 
 ### 📚 Referencias Académicas
 
-Las investigaciones completas están disponibles en: [semana2/referencias/](https://github.com/alainamb/uic_tr14-trad-comercial/tree/main/unidad1/semana2/referencias)
+Las investigaciones completas están disponibles en: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
 
 ## Perfiles de Audiencia: De la Teoría a la Práctica
 
@@ -133,7 +133,7 @@ Mientras avanzas en las actividades, considera:
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr14-trad-comercial/blob/main/unidad1/semana2/presentacion-voz-audiencia.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana2/presentacion-voz-audiencia.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

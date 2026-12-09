@@ -107,7 +107,7 @@ La publicidad moderna se originó con las técnicas introducidas con la publicid
 
 WIPO Pearl es una base de datos terminológica multilingüe de la Organización Mundial de la Propiedad Intelectual que ofrece mapas conceptuales visuales para explorar terminología especializada en diferentes dominios. Para esta actividad, exploraremos los mapas conceptuales para el dominio de "Administration/Administración" y el subdominio de "Commerce/Comercio" de WIPO Pearl.
 
-![Busqueda en WIPO Pearl](https://raw.githubusercontent.com/alainamb/uic_tr14-trad-comercial/main/unidad3/semana9/imagenes/WIPO-Pearl-Search.png)
+![Busqueda en WIPO Pearl](https://raw.githubusercontent.com/locessentials/trn802-trad-comercial-en-us-es-mx/main/unidad3/semana9/imagenes/WIPO-Pearl-Search.png)
 
 1. Accede al mapa conceptual en inglés y español:
   - [https://wipopearl.wipo.int/en/conceptmap](https://wipopearl.wipo.int/en/conceptmap)
