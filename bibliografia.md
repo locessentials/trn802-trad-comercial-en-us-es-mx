@@ -63,7 +63,7 @@ Conforme trabajemos en el curso, puedes descubrir recursos excelentes que benefi
 ### Cómo Enviar Sugerencias
 1. **Contacta a la Profesora Brandt** con tu sugerencia vía Teams o correo electrónico
 2. **Incluye:** Cita completa, breve descripción de relevancia y qué unidad apoya
-3. **Línea de asunto:** "TR14 Sugerencia Bibliográfica - [Unidad/Tema]"
+3. **Línea de asunto:** "Trn802 Sugerencia Bibliográfica - [Unidad/Tema]"
 
 ---
 

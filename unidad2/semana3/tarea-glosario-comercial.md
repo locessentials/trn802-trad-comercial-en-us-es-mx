@@ -68,7 +68,7 @@ Cada entrada del glosario debe unir la información terminológica requirida par
 #### Información Administrativa
 - Título del glosario
 - Nombre(s) del estudiante o estudiantes
-- Curso: TR14: Traducción Comercial y Publicitaria B>A
+- Curso: Trn802: Traducción Comercial y Publicitaria B>A
 - Fecha de entrega
 
 #### Introducción (1 párrafo)

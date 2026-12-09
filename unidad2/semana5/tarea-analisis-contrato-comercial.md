@@ -68,7 +68,7 @@ Estructuren su trabajo como un informe con las siguientes secciones:
 
 - Título del trabajo
 - Nombre(s) de estudiante(s)
-- Curso: TR14: Traducción Comercial y Publicitaria B>A
+- Curso: Trn802: Traducción Comercial y Publicitaria B>A
 - Fecha de entrega
 
 ### 2. Introducción

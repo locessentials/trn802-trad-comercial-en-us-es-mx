@@ -33,7 +33,7 @@ Incluye todos estos elementos al principio del documento:
 - **Fecha de elaboración**
 - **Nombres del colaboradores**
 - **Empresa analizada**
-- **Contexto académico**: "Preparado para TR14: Traducción Comercial y Publicitaria (Inglés>Español)"
+- **Contexto académico**: "Preparado para Trn802: Traducción Comercial y Publicitaria (ENG-USA>ESP-MEX)"
 
 ### 2. Introducción (1 párrafo)
 El reporte debe empezar con **una introducción ejecutiva de no más que un párrafo** que explique:
@@ -84,7 +84,7 @@ Esta sección debe integrar ambos análisis y ofrecer valor estratégico:
 ### 6. Obras Consultadas
 
 Referencias en formato profesional:
-- **Este curso**: TR14: Traducción Comercial y Publicitaria B>A (2024). Universidad Intercontinental.
+- **Este curso**: Trn802: Traducción Comercial y Publicitaria B>A (ENG-USA>ESP-MEX) (2026).
 - **Investigaciones académicas** citadas en clase:
   - Toldos Romero, M. P. (2012). Dimensiones de personalidad de marca en México
   - Pérez Chavarría, M., & Rodríguez Ruiz, A. A. (2012). Comunidades de marca y relaciones públicas
@@ -140,7 +140,7 @@ Referencias en formato profesional:
 - **¿Puedo usar la misma empresa de las actividades en clase?** Sí, de hecho es un requisito para que puedas desarrollar un análisis más profundo.
 - **¿Qué pasa si no terminé las actividades en clase?** Puedes completarlas como parte de esta tarea, pero asegúrate de que el análisis sea comprehensivo.
 - **¿Puedo incluir información adicional que no cubrimos en clase?** Sí, siempre que sea relevante y agregue valor al análisis.
-- **¿Cómo debo citar las actividades del curso?** Puedes referenciar las actividades como parte del curso TR14 en tu sección de obras consultadas.
+- **¿Cómo debo citar las actividades del curso?** Puedes referenciar las actividades como parte del curso TR en tu sección de obras consultadas.
 
 ---
 

@@ -4,7 +4,7 @@ title: Inicio
 nav_order: 1
 ---
 
-# TR14: Traducción Comercial y Publicitaria B>A (ENG-USA>ESP-MEX)
+# Trn802: Traducción Comercial y Publicitaria B>A (ENG-USA>ESP-MEX)
 
 <img src="https://raw.githubusercontent.com/locessentials/trn802-trad-comercial-en-us-es-mx/main/images/UIC_ClassCover.png" alt="Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background">
 

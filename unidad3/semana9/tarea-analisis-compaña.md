@@ -52,7 +52,7 @@ Incluye:
 - **Título descriptivo** (ej. "Análisis de Adaptación Publicitaria: [Marca] en Mercados EE.UU. y México")
 - Nombres del equipo
 - Fecha
-- Curso: TR14 Traducción Comercial
+- Curso: Trn801: Traducción Comercial
 
 ### 2. Introducción: Contexto de la Campaña
 
@@ -100,7 +100,7 @@ En la conclusión, presenta una lista de 3-5 recomendaciones accionables y espec
 
 Tu página de obras consultadas debe incluir lo siguiente:
 
-- TR14: Traducción Comercial y Publicitaria B>A. (2024). Universidad Intercontinental. https://alainamb.github.io/uic_tr14-comercial-publicitaria/
+- Trn801: Traducción Comercial y Publicitaria B>A. (2026). http://trn802.locessentials.com
 - International Federation of Translators (FIT). (s.f.). *Translation, Localization and Transcreation - Position Paper*. https://en.fit-ift.org/position-and-discussion-papers
 - Material de la campaña analizada: [Nombre de la marca]. (Año). [Título de la campaña o pieza específica]. URL o descripción del medio
 - Fuentes sobre marketing y publicidad consultadas

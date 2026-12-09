@@ -81,7 +81,7 @@ Tu reporte debe funcionar como **introducción a tu proyecto**—cuando se eval�
 - Nombre de la empresa/proyecto
 - Tipo de proyecto (Informativo o Persuasivo)
 - Nombres completos de integrantes del equipo
-- Curso: TR14: Traducción Comercial y Publicitaria B>A
+- Curso: Trn: Traducción Comercial y Publicitaria B>A
 - Fecha de entrega
 
 **Sección 1: Justificación de Selección** (1 párrafo, 150-200 palabras)

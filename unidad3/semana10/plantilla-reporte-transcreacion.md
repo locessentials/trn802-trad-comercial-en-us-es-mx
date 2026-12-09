@@ -48,7 +48,7 @@ Preparado por:
 
 [Fecha]
 
-TR14: Traducción Comercial y Publicitaria B>A
+Trn802: Traducción Comercial y Publicitaria B>A
 Universidad Intercontinental
 ```
 
@@ -336,7 +336,7 @@ Ejemplo:
 Usa formato APA o Chicago (consistente en todo el documento).
 
 **Incluye:**
-- Materiales del curso TR14
+- Materiales del curso Trn802
 - Fuentes sobre marketing y publicidad de Coca-Cola
 - Artículos sobre transcreación (como el documento de FIT)
 - Recursos sobre el mercado mexicano de bebidas
@@ -355,9 +355,9 @@ Federación Internacional de Traductores (FIT). (s.f.). Translation,
 Karl, B. (2024). Professional Transcreation Report Template [Documento 
     no publicado compartido para propósitos educativos].
 
-TR14: Traducción Comercial y Publicitaria B>A. (2024). Unidad 3: 
+Trn802: Traducción Comercial y Publicitaria B>A (ENG-USA>ESP-MEX). (2026). Unidad 3: 
     Comunicaciones Publicitarias. Universidad Intercontinental. 
-    https://alainamb.github.io/uic_tr14-comercial-publicitaria/
+    http://trn802.locessentials.com
 
 [Otras fuentes consultadas...]
 ```

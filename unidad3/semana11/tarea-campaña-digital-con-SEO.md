@@ -136,7 +136,7 @@ Lista todas las fuentes consultadas en formato consistente, incluyendo:
 ### Incluye información administrativa como:
 - Título del proyecto
 - Nombres completos de integrantes del equipo
-- Curso: TR14: Traducción Comercial y Publicitaria B>A
+- Curso: Trn802: Traducción Comercial y Publicitaria B>A
 - Fecha de entrega
 
 ## Criterios de Evaluación

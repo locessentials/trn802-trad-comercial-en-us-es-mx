@@ -1,4 +1,4 @@
-# TR14: Traducción Comercial y Publicitaria B>A (Inglés > Español)
+# Trn802: Traducción Comercial y Publicitaria B>A (ENG-USA>ESP-MEX)
 
 ## Motivación
 
