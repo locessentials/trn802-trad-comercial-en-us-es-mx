@@ -9,10 +9,13 @@ nav_order: 2
 
 Trn802 es un curso de 4 meses diseñado para desarrollar tus habilidades de traducción y transcreación para proyectos comerciales. Trabajando el contenido semana a semana, comenzarás aprendiendo sobre aspectos de audiencia y propósito que informan las estrategias seleccionadas tanto para contenido informativo como persuasivo. Luego trabajarás extensamente con la traducción de contenido más informativo y después con la transcreación de contenido más persuasivo, terminando el curso produciendo y revisando proyectos finales.
 
-## Componentes semanales
 El contenido de cada semana comienza con una descripción general (resumen) de lo que enfocaremos durante la semana. Los contenidos semanales típicamente incluyen una introducción más detallada al tema, ejercicios diseñados para ayudarte a interiorizar competencias y habilidades clave, y una tarea que te permite practicar lo que has aprendido.
 
-## Estructura de calificación
+---
+
+## Políticas de calificación
+
+### Estructura de calificación
 
 | **Categoría** | **Porcentaje de nota** | **Detalles sobre los puntos disponibles** |
 | --------- | ------------------ | ------------------------------------- |
@@ -20,8 +23,6 @@ El contenido de cada semana comienza con una descripción general (resumen) de l
 | **Tareas generales** | 30% | 10 tareas × 3 puntos cada una<br>3 puntos de crédito extra por completar las 11 tareas disponibles |
 | **Evaluaciones parciales** | 30% | 3 evaluaciones × 10 puntos cada una |
 | **Evaluación final** | 10% | 1 evaluación × 10 puntos |
-
-## Elementos específicos de calificación
 
 ### Asistencia y participación
 Gran parte del éxito se mide simplemente en estar donde se necesita estar en el momento adecuado. Otra medida importante del éxito es estar preparada o preparado para las reuniones y compartir la propia perspectiva.
