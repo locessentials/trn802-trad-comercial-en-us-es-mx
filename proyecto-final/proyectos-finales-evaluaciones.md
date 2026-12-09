@@ -124,8 +124,10 @@ Para cada una de las 3 evaluaciones, hay que responder con la siguiente informac
 
 #### Preguntas generales (al final de la hoja)
 
-**Pregunta 1:** ¿cuáles fueron los desafíos más comunes que observaste en los proyectos que evaluaste? ¿cómo se relacionan estos desafíos con los conceptos del curso?
-**Pregunta 2:** ¿qué aprendiste al evaluar los proyectos de tus compañeras y compañeros que te será útil para tus propios proyectos de traducción futuros?
+También hay que responder a estas dos preguntas generales al final de la hoja.
+
+- **Pregunta 1:** ¿cuáles fueron los desafíos más comunes que observaste en los proyectos que evaluaste? ¿cómo se relacionan estos desafíos con los conceptos del curso?
+- **Pregunta 2:** ¿qué aprendiste al evaluar los proyectos de tus compañeras y compañeros que te será útil para tus propios proyectos de traducción futuros?
 
 ### Entrega de la hoja de trabajo
 
@@ -134,7 +136,7 @@ Para cada una de las 3 evaluaciones, hay que responder con la siguiente informac
 
 ---
 
-## Guía para Comentarios de Calidad
+## Guía para comentarios de calidad
 
 ### Principio fundamental
 
