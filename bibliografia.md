@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Bibliografía Selecta
+title: Bibliografía
 nav_order: 8
 ---
 
