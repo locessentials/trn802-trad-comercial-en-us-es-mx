@@ -4,13 +4,16 @@ title: Inicio
 nav_order: 1
 ---
 
-# TR14: Traducción Comercial y Publicitaria B>A (Inglés > Español)
+# TR14: Traducción Comercial y Publicitaria B>A (ENG-USA>ESP-MEX)
+
+<img src="https://raw.githubusercontent.com/locessentials/trn802-trad-comercial-en-us-es-mx/main/images/UIC_ClassCover.png" alt="Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background">
 
 Te damos la más cordial bienvenida a la asignatura de Traducción Comercial y Publicitaria B>A (Inglés-Español). Este curso está diseñado para brindarte las competencias necesarias para abordar la traducción y la transcreación de textos empresariales y publicitarios del inglés al español, un campo especializado con gran demanda en el mercado laboral actual. En este curso, trabajamos específicamente con inglés para los Estados Unidos y el español de México
 
-## 📱 Diseñadora del Curso
-**Instructora**: Alaina Brandt  
-**LinkedIn**: [linkedin.com/in/alainambrandt/](https://www.linkedin.com/in/alainambrandt/)<br>
+## 📱 Diseño del Curso
+**Professor Alaina Brandt** of [LocEssentials](https://locessentials.com)  
+**Correo**: [alaina@locessentials.com](mailto:alaina@locessentials.com)  
+**LinkedIn**: [linkedin.com/in/alainambrandt/](https://www.linkedin.com/in/alainambrandt/)  
 
 ## 🎯 Objetivos del Aprendizaje
 Al finalizar esta asignatura, podrás:

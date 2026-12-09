@@ -1,8 +1,11 @@
-title: "TR14 EN>ES"
-description: "TR14: Traducción Comercial ENG>ESP"
+title: "Trn802 Comercial EN>ES"
+description: "TR14: Traducción Comercial ENG-USA>ESP-MEX"
 
 # Use Just the Docs theme for sidebar navigation
 remote_theme: just-the-docs/just-the-docs
+
+# Favicon (optional)
+favicon_ico: "/images/favicon.ico"
 
 # Color scheme (optional)
 color_scheme: uic
@@ -19,7 +22,7 @@ search:
 nav_sort: case_insensitive
 
 # Footer
-footer_content: "Copyright &copy; 2025 Alaina Brandt. Materiales del curso para uso educativo."
+footer_content: "CC BY 4.0 2026 LocEssentials. Materiales del curso para uso educativo."
 
 # Plugins
 plugins:
