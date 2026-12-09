@@ -131,10 +131,10 @@ Esta síntesis prepara el terreno para tu proyecto final de la unidad, donde apl
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana14/transcreacion-publicitaria-sintesis.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a identificar patrones en mis estrategias de transcreación a través de diferentes formatos publicitarios"
 - "¿Cómo puedo determinar rápidamente qué nivel de transcreación requiere cada formato publicitario?"

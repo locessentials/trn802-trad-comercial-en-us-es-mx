@@ -186,10 +186,10 @@ La traducción será evaluada usando criterios adaptados del **Marco MQM (Multid
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana8/tarea-press-release.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts para preparación grupal:
 - "Ayúdanos a analizar las diferencias entre las versiones francesa e inglesa de estos comunicados de EDF para identificar posibles sesgos de traducción de pivote"
 - "¿Cuáles son las características clave de los comunicados de prensa corporativos en México vs Estados Unidos?"

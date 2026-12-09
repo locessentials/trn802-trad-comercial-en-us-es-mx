@@ -106,10 +106,10 @@ Publica tu análisis en el canal **"Documentación Proveedores"** de Teams:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/analisis-acuerdos-onboarding.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a identificar las diferencias más comunes entre contratos estadounidenses y mexicanos de servicios independientes"
 - "¿Cuáles son las consideraciones legales clave que afectan la traducción de contratos del inglés al español mexicano?"

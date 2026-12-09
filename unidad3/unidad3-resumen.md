@@ -76,10 +76,10 @@ Esta unidad te llevará desde la comprensión teórica de la publicidad hasta la
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/unidad3-resumen.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el resumen descargado de la unidad y prueba estos prompts:
 - "Ayúdame a entender cómo la transcreación difiere de la traducción tradicional en contextos publicitarios"
 - "Crea un plan de estudio para dominar las técnicas de adaptación cultural en publicidad en 6 semanas"  

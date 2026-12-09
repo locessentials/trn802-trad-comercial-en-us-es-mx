@@ -66,10 +66,10 @@ Es decir, el proyecto final constituye 20 puntos, 20 por ciento de tu nota final
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/proyecto-final/proyecto-final-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el resumen descargado de la unidad y prueba estos prompts:
 - "Ayúdame a seleccionar entre un proyecto de traducción informativa y persuasiva"
 - "Crea un plan para mi proyecto final dado que voy a trabajar con [descripción breve del contenido]"

@@ -39,10 +39,10 @@ Esta semana nos enfocamos en las características específicas del contenido par
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana11/semana11-resumen.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado de la semana y prueba estos prompts:
 - "Ayúdame a entender cómo integrar SEO en español en mi proyecto de transcreación digital"
 - "¿Cómo mantengo la coherencia de voz de marca al adaptar contenido para diferentes redes sociales?"

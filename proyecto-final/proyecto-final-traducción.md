@@ -284,10 +284,10 @@ Una vez que tu carpeta esté completa, crea una publicación en el canal `Proyec
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/proyecto-final/proyecto-final-traduccion.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a evaluar si [nombre de empresa] sería una buena opción para un proyecto final de traducción comercial/publicitaria"
 - "¿Cómo estructuro un análisis de buyer persona para [tipo de proyecto] considerando el mercado mexicano?"

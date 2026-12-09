@@ -42,10 +42,10 @@ Esta semana nos enfocamos en la traducción de documentación técnica y comunic
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/semana6-resumen.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado de la semana y prueba estos prompts:
 - "Ayúdame a entender los principios del lenguaje claro aplicados a manuales de usuario"
 - "¿Cuáles son las diferencias culturales clave en expectativas de documentación técnica entre mercados anglófonos e hispanohablantes?"

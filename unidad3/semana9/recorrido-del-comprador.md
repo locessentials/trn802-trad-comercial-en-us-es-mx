@@ -204,7 +204,7 @@ Como traductoras y traductores especializados, deben recordar:
 ## 📥 Descarga este Archivo
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana9/recorrido-del-comprador.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a identificar en qué etapa del recorrido del comprador se ubican diferentes tipos de anuncios que encuentro en redes sociales"
 - "Explica cómo cambian las estrategias de traducción para un mismo producto según la etapa del buyer's journey"

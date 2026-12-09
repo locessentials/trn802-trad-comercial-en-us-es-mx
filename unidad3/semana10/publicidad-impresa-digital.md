@@ -232,10 +232,10 @@ El trabajo es de **alto riesgo** porque los errores son costosos, pero también 
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana10/publicidad-impresa-digital.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a entender las diferencias entre transcreación para publicidad impresa vs. digital con ejemplos específicos"
 - "Explica cada etapa del flujo de trabajo transcreativo profesional y por qué es importante"

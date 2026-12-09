@@ -34,4 +34,4 @@ El esquema se estableció basándose en versiones anteriores del curso, junto co
 
 ---
 
-**Siguiente:** Descubre [Cómo Usar estos Contenidos](cómo-usar.md) para aprovechar al máximo estos materiales compatibles con IAG.
+**¿Todo listo para el primero desafío?** Comienza con [Unidad 1: Introducción a la Traducción Comercial y Publicitaria](../unidad1/unidad1-resumen.md) para iniciar tu viaje en el mundo de la traducción comercial.

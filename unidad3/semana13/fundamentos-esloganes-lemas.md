@@ -128,10 +128,10 @@ Esto explica por qué la transcreación de eslóganes es tan compleja - debes ma
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana13/fundamentos-esloganes-lemas.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a identificar qué recursos retóricos usa este eslogan: [pega el eslogan]"
 - "Analiza este eslogan según las características de efectividad: [pega el eslogan]"

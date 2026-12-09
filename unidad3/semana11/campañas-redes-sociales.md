@@ -260,10 +260,10 @@ El éxito en este campo combina habilidades lingüísticas con comprensión cult
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana11/campañas-redes-sociales.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a analizar esta campaña de redes sociales [pega ejemplos] según los principios del curso"
 - "¿Cómo adapto este hashtag en inglés [#ejemplo] para el mercado mexicano de manera efectiva?"

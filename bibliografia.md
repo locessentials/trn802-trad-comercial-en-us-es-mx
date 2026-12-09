@@ -67,10 +67,10 @@ Conforme trabajemos en el curso, puedes descubrir recursos excelentes que benefi
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/overview/bibliografia.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a encontrar recursos confiables sobre transcreación para [tema específico de la unidad]"
 - "¿Qué bases de datos debo priorizar para investigación en traducción comercial?"

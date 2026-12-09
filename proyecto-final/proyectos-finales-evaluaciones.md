@@ -288,10 +288,10 @@ Tu comentario final debe ofrecer una evaluación holística:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/proyecto-final/proyectos-finales-evaluaciones.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia las instrucciones descargadas y prueba estos prompts:
 - "Ayúdame a entender las diferencias entre evaluar proyectos informativos vs. persuasivos en traducción comercial"
 - "¿Cómo puedo proporcionar retroalimentación específica y constructiva usando la rúbrica del curso?"

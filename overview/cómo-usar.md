@@ -90,4 +90,4 @@ Esta es práctica profesional real—las y los traductores en la industria colab
 
 ---
 
-**¿Listas y listos para el primero desafío?** Comienza con [Unidad 1: Introducción a la Traducción Comercial y Publicitaria](../unidad1/unidad1-resumen.md) para iniciar tu viaje en el mundo de la traducción comercial.
+

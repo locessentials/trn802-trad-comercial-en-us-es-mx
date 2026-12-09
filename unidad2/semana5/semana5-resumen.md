@@ -40,10 +40,10 @@ Esta semana nos enfocamos en la traducción de contratos comerciales, explorando
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/semana5-resumen.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado de la semana y prueba estos prompts:
 - "Ayúdame a identificar la macroestructura típica de contratos comerciales internacionales"
 - "¿Cuáles son los términos jurídicos más comunes en contratos comerciales y sus equivalentes en español?"

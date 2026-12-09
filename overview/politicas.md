@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Políticas Sugeridas
-parent: Descripción General
+title: Políticasa
+parent: Descripción general
 nav_order: 2
 ---
 
@@ -118,4 +118,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Siguiente:** Explora la [Bibliografía Selecta](bibliografia.md) para recursos del curso y lecturas recomendadas.
+**Siguiente:** Descubre [Cómo Usar estos Contenidos](cómo-usar.md) para aprovechar al máximo estos materiales compatibles con IAG.

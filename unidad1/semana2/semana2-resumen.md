@@ -41,10 +41,10 @@ Esta semana nos enfocamos en los conceptos fundamentales que guían la traducci�
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana2/semana2-resumen.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado de la semana y prueba estos prompts:
 - "Ayúdame a analizar la voz de marca de [empresa específica] para mi proyecto Perfil Corporativo"
 - "¿Cómo puedo crear buyer personas efectivas para mercados hispanohablantes?"

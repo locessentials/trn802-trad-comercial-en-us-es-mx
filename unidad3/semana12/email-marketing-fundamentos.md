@@ -172,10 +172,10 @@ Más allá del cumplimiento legal mínimo, las marcas respetadas siguen principi
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana12/email-marketing-fundamentos.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a analizar la estructura de este newsletter [pega ejemplo] identificando todos los componentes clave"
 - "¿Qué hace que una línea de asunto sea efectiva en mercados hispanohablantes vs. angloparlantes?"

@@ -142,10 +142,10 @@ Publica tu análisis preliminar en el canal **"Comunicaciones Internas"** de Tea
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/traduccion-comunicaciones-internas.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a analizar la audiencia objetivo del contenido 'Life at NetApp' para optimizar mi traducción al español mexicano"
 - "¿Cuáles son las mejores estrategias para traducir nombres de programas de diversidad e inclusión del inglés al español?"

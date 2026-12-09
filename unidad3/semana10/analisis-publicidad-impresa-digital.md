@@ -171,10 +171,10 @@ Cada campaña que analizas te prepara mejor para enfrentar tus propios desafíos
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana10/analisis-contrastivo.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a analizar esta campaña de [marca] según el modelo de análisis crítico del curso"
 - "¿Qué desafíos de transcreación presenta este eslogan [pega el eslogan] y cómo lo resolverías?"

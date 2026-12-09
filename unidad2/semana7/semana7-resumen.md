@@ -38,10 +38,10 @@ Esta semana nos enfocamos en la traducción de comunicaciones internas empresari
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana7/semana7-resumen.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado de la semana y prueba estos prompts:
 - "Ayúdame a identificar las diferencias clave entre políticas empresariales, memorandos y correos corporativos"
 - "¿Cuáles son las convenciones de registro y estilo para comunicaciones internas en español empresarial?"

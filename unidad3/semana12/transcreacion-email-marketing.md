@@ -215,10 +215,10 @@ El análisis de voz que completaste hoy te servirá como guía constante durante
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana12/transcreacion-email-marketing.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a analizar la voz de marca de Matthew Hussey usando las dimensiones de personalidad que identifiqué en mi análisis"
 - "Genera 5 opciones de transcreación para esta línea de asunto [pega ejemplo] considerando audiencia mexicana"

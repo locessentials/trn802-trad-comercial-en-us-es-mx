@@ -112,10 +112,10 @@ Lee el resumen y la introducción del capítulo "[Families of Law](https://githu
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/presentacion-contratos-comerciales.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica las diferencias entre sistemas de Common Law y Civil Law y cómo afectan la traducción de contratos comerciales"
 - "¿Cuáles son las convenciones textuales específicas que debo identificar en contratos comerciales inglés-español?"

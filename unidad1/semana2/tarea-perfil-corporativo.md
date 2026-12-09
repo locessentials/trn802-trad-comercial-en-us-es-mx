@@ -144,10 +144,10 @@ Referencias en formato profesional:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana2/tarea-perfil-corporativo.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a estructurar un reporte profesional sobre voz de marca para [empresa específica] dirigido a un Director de Localización"
 - "¿Cómo puedo integrar efectivamente análisis de voz de marca y buyer personas en recomendaciones accionables?"

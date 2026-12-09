@@ -194,10 +194,10 @@ Este análisis te prepara para:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana8/trad-comercial-informativa-reflexion.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a analizar retroactivamente mi traducción de [proyecto específico] usando los marcos de especificaciones, buyer persona y voz de marca"
 - "¿Cómo puedo identificar mejor las necesidades de audiencia al inicio de un proyecto de traducción comercial?"

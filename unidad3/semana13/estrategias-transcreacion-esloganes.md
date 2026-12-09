@@ -378,10 +378,10 @@ Esta semana aplicarás todo lo aprendido a la transcreación real de eslóganes.
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana13/estrategias-transcreacion-esloganes.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a hacer un análisis de sentido profundo para este eslogan: [pega el eslogan]"
 - "Genera 20 opciones de transcreación para [eslogan] usando las categorías conceptuales: [lista categorías]"

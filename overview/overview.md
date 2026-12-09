@@ -1,30 +1,30 @@
 ---
 layout: default
-title: Descripción General
+title: Descripción general
 nav_order: 2
 has_children: true
 ---
 
-# Descripción General del Curso
+# Descripción general del curso
 
 A lo largo del semestre, exploraremos desde comunicaciones empresariales internas hasta campañas publicitarias, desarrollando habilidades tanto en traducción informativa como en transcreación. La asignatura combina fundamentos teóricos con una intensa práctica de traducción, permitiéndote comprender los conceptos de voz de marca, perfiles de audiencia y propósito comunicativo, elementos clave para tomar decisiones estratégicas en la traducción.
 
 Aprenderás a identificar y resolver problemas terminológicos, morfosintácticos y pragmáticos específicos de estos textos especializados, adaptando tus estrategias según el tipo de documento y su audiencia. Este curso representa una oportunidad para desarrollar competencias altamente valoradas por empresas internacionales, agencias de traducción y departamentos de marketing global, preparándote para ofrecer servicios profesionales de calidad en un mercado globalizado.
 
-## Estructura del Curso
+## Estructura del curso
 
 El curso se estructura en **cuatro unidades temáticas** que ofrecen una progresión lógica en el aprendizaje desde los fundamentos conceptuales hasta la aplicación práctica avanzada. Cada unidad combina fundamentos teóricos con ejercicios prácticos, análisis de casos reales y proyectos de traducción/transcreación.
 
-**Duración del Curso**
+**Duración del curso**
 - **4 meses en total**  
 - **4 unidades** con un proyecto integrador de evaluación
 
-### Unidad 1: Introducción a la Traducción Comercial y Publicitaria
+### Unidad 1: Introducción a la traducción comercial y publicitaria
 **Semanas 1-2**
 - Semana 1: Introducción a la Traducción Comercial y Publicitaria
 - Semana 2: Voz de Marca, Perfiles de Audiencia y Propósito Comunicativo
 
-### Unidad 2: Comunicaciones Informativas y la Traducción
+### Unidad 2: Comunicaciones informativas y la traducción
 **Semanas 3-8**
 - Semana 3: Fundamentos Teóricos de las Comunicaciones Empresariales Internacionales
 - Semana 4: Correspondencia con Proveedores
@@ -33,7 +33,7 @@ El curso se estructura en **cuatro unidades temáticas** que ofrecen una progres
 - Semana 7: Comunicaciones Internas (políticas, correos, memorandos, informes, presentaciones)
 - Semana 8: Resumen y Proyecto Comercial Informativo
 
-### Unidad 3: Comunicaciones Persuasivas y la Transcreación
+### Unidad 3: Comunicaciones persuasivas y la transcreación
 **Semanas 9-14**
 - Semana 9: Fundamentos Teóricos de la Publicidad y el Marketing (recorrido del comprador, empresas B2C y B2B)
 - Semana 10: Publicidad Impresa y Marketing Digital
@@ -42,7 +42,7 @@ El curso se estructura en **cuatro unidades temáticas** que ofrecen una progres
 - Semana 13: Eslóganes, Lemas y Textos Creativos
 - Semana 14: Resumen y Proyecto de Transcreación Persuasiva
 
-### Unidad 4: Conclusiones del Curso y Proyectos Finales
+### Unidad 4: Conclusiones del curso y proyectos finales
 **Semanas 15-17**
 - Semana 15: Introducción a los Proyectos Finales
 - Semana 16: Proyecto Final - Traducción (Examen Parcial 3)
@@ -52,10 +52,10 @@ El curso concluye con un proyecto integrador de evaluación por pares que te per
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/overview/overview.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a crear un horario de estudio para este curso de traducción comercial de 17 semanas"
 - "Explica cómo la progresión de traducción informativa a transcreación publicitaria se construye a lo largo del curso"

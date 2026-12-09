@@ -41,10 +41,10 @@ Esta semana nos enfocamos en la transcreación de eslóganes, lemas y textos cre
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana13/semana13-resumen.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado de la semana y prueba estos prompts:
 - "Ayúdame a analizar aspectos lingüísticos, culturales y persuasivos en la transcreación de eslóganes"
 - "¿Cómo manejo metáforas lexicalizadas al transcreear eslóganes del inglés al español?"

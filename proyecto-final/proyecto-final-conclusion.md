@@ -86,10 +86,10 @@ Tu capacidad demostrada para integrar análisis de voz de marca, perfiles de aud
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/proyecto-final/proyecto-final-conclusion.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia la conclusión descargada y prueba estos prompts:
 - "Ayúdame a reflexionar sobre mi crecimiento profesional durante esta unidad final y identificar mis fortalezas desarrolladas"
 - "Crea un plan para aplicar las competencias de evaluación crítica en mi futura práctica profesional"

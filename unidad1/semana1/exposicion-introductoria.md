@@ -80,10 +80,10 @@ Después de completar la presentación y las encuestas, considera estas pregunta
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana1/exposicion-introductoria.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado de la semana y prueba estos prompts:
 - "Explica las diferencias clave entre traducción comercial informativa y transcreación publicitaria con ejemplos específicos"
 - "¿Qué competencias específicas necesito desarrollar para destacar en [traducción informativa/transcreación publicitaria]?"

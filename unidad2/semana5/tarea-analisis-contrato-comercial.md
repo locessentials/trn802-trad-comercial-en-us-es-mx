@@ -142,10 +142,10 @@ Incluyan todas las fuentes que consultaron al realizar su análisis.
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/tarea-analisis-contrato-comercial.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a analizar este fragmento de contrato comercial desde la perspectiva terminológica: [fragmento específico]"
 - "¿Qué estrategias puedo usar para investigar equivalencias de términos contractuales en el contexto México-Estados Unidos?"

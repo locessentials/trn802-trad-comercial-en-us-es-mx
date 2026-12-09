@@ -119,10 +119,10 @@ En la próxima página exploraremos cómo estos principios se aplican específic
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana11/medios-en-sitios-web.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica las diferencias principales entre publicidad nativa y banners display tradicionales, con ejemplos"
 - "¿Cómo debo adaptar palabras clave del inglés al español mexicano para optimización SEO?"

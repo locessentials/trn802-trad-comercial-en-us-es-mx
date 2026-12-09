@@ -90,10 +90,10 @@ Ahora estás preparada para desafíos profesionales en:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/conclusion/trad-comercial-conclusion.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia la conclusión descargada y prueba estos prompts:
 - "Ayúdame a crear un portafolio profesional destacando mi especialización en traducción comercial y publicitaria"
 - "¿Cómo puedo posicionarme efectivamente en el mercado como especialista en transcreación?"

@@ -397,10 +397,10 @@ Imagina que este reporte será leído por ejecutivos de Coca-Cola que tienen que
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana10/plantilla-reporte-transcreacion.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a estructurar mi análisis de sentido siguiendo esta plantilla para el anuncio [describe el anuncio]"
 - "Revisa mi sección de [nombre de sección] y sugiere cómo mejorarla según la plantilla profesional"

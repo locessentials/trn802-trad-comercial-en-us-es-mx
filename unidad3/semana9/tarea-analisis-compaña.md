@@ -131,10 +131,10 @@ Tu página de obras consultadas debe incluir lo siguiente:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad3/semana9/tarea-analisis-campaña.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a estructurar el análisis de la campaña publicitaria de [marca] comparando sus estrategias en EE.UU. y México"
 - "¿Cómo identifico si una pieza publicitaria pertenece a la etapa de Conciencia, Consideración o Decisión del buyer's journey?"

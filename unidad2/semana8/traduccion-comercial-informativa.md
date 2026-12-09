@@ -132,10 +132,10 @@ Esta síntesis prepara el terreno para la siguiente actividad, donde aplicarás 
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana8/traduccion-comercial-informativa.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Analiza las diferencias en estrategias de traducción entre comunicaciones internas corporativas y documentación contractual"
 - "¿Cómo puedo identificar rápidamente el tipo de audiencia y ajustar mi enfoque de traducción en consecuencia?"

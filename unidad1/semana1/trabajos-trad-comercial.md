@@ -129,10 +129,10 @@ A lo largo del semestre podemos discutir:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana1/trabajos-trad-comercial.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado de la actividad y prueba estos prompts:
 - "Analiza las tendencias del mercado laboral en traducción comercial basándome en [la oportunidad que encontré]: ¿qué competencias debería priorizar desarrollar?"
 - "Compara los requisitos de [puesto específico que encontré] con las competencias que desarrollaremos en este curso"

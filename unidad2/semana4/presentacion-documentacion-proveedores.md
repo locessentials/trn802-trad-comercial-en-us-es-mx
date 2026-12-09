@@ -127,10 +127,10 @@ Publica tu análisis en el canal "Documentación Proveedores" de Teams:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/presentacion-documentacion-proveedores.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a analizar las diferencias estructurales y lingüísticas entre NDAs, ICAs y órdenes de compra en documentación comercial"
 - "¿Cuáles son las características que distinguen un documento comercial legítimo de uno que contiene cláusulas problemáticas?"

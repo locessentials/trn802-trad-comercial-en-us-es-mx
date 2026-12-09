@@ -134,10 +134,10 @@ Los conceptos teóricos utilizados en esta actividad provienen de:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana2/ejemplos-voz-de-marca.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Analiza la voz de marca de [empresa que seleccionaste] usando las dimensiones de personalidad mexicanas identificadas por Toldos Romero"
 - "¿Cómo puede [empresa específica] mejorar su adaptación cultural en México basándose en los elementos analizados?"

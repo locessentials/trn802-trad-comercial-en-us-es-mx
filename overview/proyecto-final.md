@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Proyecto Final
-parent: Descripción General
+title: Proyecto final
+parent: Descripción general
 nav_order: 1
 ---
 
-# Proyecto Final: Traducción y Evaluación Profesionales - Ciclo Completo
+# Proyecto final: Traducción y Evaluación Profesionales - Ciclo Completo
 
 El proyecto final de este curso representa la culminación de tu aprendizaje en traducción comercial y publicitaria. Consta de dos componentes que demostrarán tanto tus habilidades técnicas de traducción como tu capacidad de análisis crítico profesional.
 
@@ -87,10 +87,10 @@ Esta unidad contiene:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/overview/proyecto-final.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a planificar mi cronograma personal para completar ambos componentes del proyecto final"
 - "¿Cómo puedo seleccionar un proyecto de traducción que demuestre mejor mis fortalezas?"
@@ -101,4 +101,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Siguiente:** Revisa las [Políticas Sugeridas del Curso](politicas.md) para entender las expectativas sobre asistencia, entrega de tareas, e integridad académica.
+**Siguiente:** Revisa las [Políticas del curso](politicas.md) para entender las expectativas sobre asistencia, entrega de tareas e integridad académica.
