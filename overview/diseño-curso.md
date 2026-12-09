@@ -34,4 +34,4 @@ El esquema se estableció basándose en versiones anteriores del curso, junto co
 
 ---
 
-**¿Todo listo para el primero desafío?** Comienza con [Unidad 1: Introducción a la Traducción Comercial y Publicitaria](../unidad1/unidad1-resumen.md) para iniciar tu viaje en el mundo de la traducción comercial.
+**¿Todo listo para el primero desafío?** Comienza con [Unidad 1: Introducción a la traducción comercial y publicitaria](../unidad1/unidad1-resumen.md) para iniciar tu viaje en el mundo de la traducción comercial.

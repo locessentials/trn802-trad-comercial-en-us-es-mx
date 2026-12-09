@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Políticasa
+title: Políticas
 parent: Descripción general
 nav_order: 2
 ---
@@ -118,4 +118,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Siguiente:** Descubre [Cómo Usar estos Contenidos](cómo-usar.md) para aprovechar al máximo estos materiales compatibles con IAG.
+**Siguiente:** Descubre [Cómo usar estos contenidos](cómo-usar.md) para aprovechar al máximo estos materiales compatibles con IAG.

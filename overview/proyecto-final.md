@@ -5,11 +5,11 @@ parent: Descripción general
 nav_order: 1
 ---
 
-# Proyecto final: Traducción y Evaluación Profesionales - Ciclo Completo
+# Proyecto final: Traducción y evaluación profesionales - ciclo completo
 
 El proyecto final de este curso representa la culminación de tu aprendizaje en traducción comercial y publicitaria. Consta de dos componentes que demostrarán tanto tus habilidades técnicas de traducción como tu capacidad de análisis crítico profesional.
 
-## 🎯 Objetivos del Proyecto
+## 🎯 Objetivos del proyecto
 
 **Demostrar competencias integrales** en traducción especializada mediante la producción de un proyecto profesional y la evaluación crítica del trabajo de colegas.
 
@@ -21,11 +21,11 @@ Al finalizar este proyecto, podrás:
 - **Proporcionar retroalimentación constructiva** específica y útil para el desarrollo de colegas
 - **Reflexionar sobre tu proceso de aprendizaje** tanto como productor como evaluador de traducciones
 
-## 📋 Componentes del Proyecto
+## 📋 Componentes del proyecto
 
 El proyecto final se divide en dos fases complementarias:
 
-### Fase 1: Tu Traducción (Tercer Parcial)
+### Fase 1: tu traducción (tercer parcial)
 Trabajarás en equipo para desarrollar un proyecto profesional de traducción comercial informativa o transcreación publicitaria de tu elección.
 
 **Entregables:**
@@ -33,14 +33,14 @@ Trabajarás en equipo para desarrollar un proyecto profesional de traducción co
 - **Traducción/Transcreación:** Tu texto meta completo
 - **Reporte profesional:** Justificación, análisis de audiencia, decisiones terminológicas, reflexión
 
-### Fase 2: Evaluaciones (Examen Final)
+### Fase 2: evaluaciones (examen final)
 Evaluarás de manera individual tres proyectos de tus compañeras y compañeros, proporcionando retroalimentación específica y constructiva.
 
 **Entregables:**
 - **Tres evaluaciones detalladas:** Comentarios específicos en los textos + comentario general por proyecto
 - **Hoja de trabajo de reflexión:** Análisis de patrones observados y aprendizajes obtenidos
 
-## 🗓️ Cronograma del Proyecto
+## 🗓️ Cronograma del proyecto
 
 | **Semana** | **Actividad** | **Componente** | **Descripción** |
 |:-----------|:--------------|:---------------|:----------------|
@@ -58,32 +58,16 @@ Evaluarás de manera individual tres proyectos de tus compañeras y compañeros,
 
 ---
 
-## 🌟 Beneficios del Proyecto
-
-### Desarrollo de Competencias Profesionales
-- **Habilidades técnicas:** Traducción/transcreación en contextos comerciales reales
-- **Pensamiento crítico:** Evaluación objetiva usando criterios profesionales
-- **Comunicación profesional:** Retroalimentación constructiva y documentación de metodología
-- **Perspectiva amplia:** Comprensión de diversos enfoques traductológicos
-
-### Preparación para el Mercado Laboral
-- **Portfolio profesional:** Proyecto completo documentado para mostrar a empleadores
-- **Experiencia de revisión:** Habilidad valorada en agencias de traducción
-- **Trabajo colaborativo:** Experiencia en equipos profesionales
-- **Competencias de mentoría:** Capacidad de guiar y desarrollar a otros traductores
-
----
-
-## 📥 Información Detallada del Proyecto
+## 📥 Información detallada del proyecto
 
 Para instrucciones completas sobre cada componente del proyecto final, consulta:
 
-### [Unidad: Proyecto Final](../proyecto-final/proyecto-final-intro.md)
+### [Unidad: Proyecto final](../proyecto-final/proyecto-final-intro.md)
 
 Esta unidad contiene:
-- **[Proyecto Final: Traducción](../proyecto-final/proyecto-final-traduccion.md)** - Instrucciones detalladas para tu proyecto de traducción
-- **[Proyecto Final: Evaluaciones](../proyecto-final/proyecto-final-evaluacion.md)** - Guía completa para evaluar proyectos de pares
-- **[Conclusiones del Proyecto Final](../proyecto-final/proyecto-final-conclusion.md)** - Reflexión sobre competencias desarrolladas
+- **[Proyecto final: traducción](../proyecto-final/proyecto-final-traduccion.md)** - Instrucciones detalladas para tu proyecto de traducción
+- **[Proyecto final: evaluaciones](../proyecto-final/proyecto-final-evaluacion.md)** - Guía completa para evaluar proyectos de pares
+- **[Conclusiones del proyecto final](../proyecto-final/proyecto-final-conclusion.md)** - Reflexión sobre competencias desarrolladas
 
 ---
 
