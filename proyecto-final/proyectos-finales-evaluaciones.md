@@ -95,7 +95,15 @@ Este comentario debe abordar:
 
 ### Hoja de trabajo de reflexión
 
-Después de completar las 3 evaluaciones, completa la **hoja de trabajo "[Evaluaciones de compañeros](Plantilla_EvaluacionesDeCompañeros.zip)"**.
+Después de completar las 3 evaluaciones, completa la **hoja de trabajo "Evaluaciones de compañeros"**.
+
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+La **hoja de trabajo Evaluaciones de compañeros** es una plantilla con la que tienes que trabajar para esta tarea. Asegúrate de rellenar todo en la plantilla, ya que entregar un documento completo vale en tu nota para esta tarea.
+
+**[Accede la plantilla para tu tarea](Plantilla_EvaluacionesDeCompañeros.zip)**
+
+<span class="clear"></span>
 
 #### Estructura de la hoja de trabajo
 
