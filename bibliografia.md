@@ -6,18 +6,18 @@ nav_order: 8
 
 # Bibliografía
 
-Esta bibliografía selecta reúne los recursos fundamentales que estructuran nuestro curso de traducción comercial y publicitaria. Cada recurso ha sido seleccionado por su capacidad para conectar teoría con práctica profesional. Encontrarás estándares internacionales, ejemplos auténticos de la industria, marcos conceptuales y herramientas prácticas que las empresas utilizan diariamente. Esta bibliografía vive y evoluciona—tus sugerencias pueden enriquecerla para futuras generaciones.
+Esta página contiene las referencias bibliográficas de este curso organizadas por unidad para apoyar tu aprendizaje en traducción comercial y publicitaria. Encontrarás estándares internacionales, ejemplos auténticos de la industria, marcos conceptuales y herramientas prácticas que las empresas utilizan diariamente. 
 
 ---
 
-## Recursos Primarios para cada Unidad
+## Recursos de cada unidad
 
-### Unidad 1: Introducción a la Traducción Comercial y Publicitaria
+### Unidad 1: introducción a la traducción comercial y publicitaria
 - [Standards-Based Structured Translation Specifications](https://www.tranquality.info/specs/) por Tranquality
 - [ASTM F2575: Standard Practice for Language Translation](https://store.astm.org/f2575-23e02.html) por ASTM International
 - [Generador de buyer personas](https://www.hubspot.es/make-my-persona) de HubSpot
 
-### Unidad 2: Comunicaciones Informativas  
+### Unidad 2: comunicaciones informativas  
 - [Caveat Translator: Understanding the Legal Consequences of Errors in Professional Translation](https://www.jostrans.org/article/view/7291/6601) por Jody Byrne
 - [Bilateral Trade Statistics for Mexico/United States](https://oec.world/en/profile/bilateral-country/mex/partner/usa) por OEC
 - Ejemplos: [Independent Contractor Agreements](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana4/referencias)
@@ -32,9 +32,9 @@ Esta bibliografía selecta reúne los recursos fundamentales que estructuran nue
 - Varios artículos sobre "employer branding"
 - ISO 24495 sobre Lenguaje Claro
 
-### Unidad 3: Comunicaciones Publicitarias
+### Unidad 3: comunicaciones publicitarias
 - [Position Paper on Translation, Localization and Transcreation](https://en.fit-ift.org/position-and-discussion-papers/) por FIT
-- [Plantilla de Reporte de Transcreación Profesional](../unidad3/semana10/plantilla-reporte-transcreacion.md) adaptada de una plantilla en inglés por Ben Karl
+- [Plantilla de reporte de transcreación profesional](../unidad3/semana10/plantilla-reporte-transcreacion.md) adaptada de una plantilla en inglés por Ben Karl
 - [Free SEO training: SEO for beginners by Yoast](https://yoast.com/academy/free-seo-training-seo-for-beginners/)
 - [Predictions for how the language industry might evolve in the next 5 to 10 years](https://locessentials.com/blog/2024/09/19/predictions-for-how-the-language-industry-might-evolve-in-the-next-5-to-10-years) por Alaina Brandt
 - [Campaigns of the World](https://campaignsoftheworld.com/) website
@@ -43,27 +43,27 @@ Esta bibliografía selecta reúne los recursos fundamentales que estructuran nue
 - Varios artículos sobre la publicidad en la web
 - Ejemplos de eslóganes
 
-### Unidad 4: Conclusiones y Proyectos Finales
+### Unidad 4: conclusiones y proyectos finales
 - Proyectos informativos y persuasivos de la elección de la clase
 - Plantilla para guiar la evaluación de los proyectos
 
 ---
 
-## Cómo Contribuir a Nuestra Bibliografía
+## Cómo contribuir a nuestra bibliografía
 
 Conforme trabajemos en el curso, puedes descubrir recursos excelentes que beneficiarían a tus compañeras y compañeros. Aquí te explicamos cómo sugerir adiciones:
 
-### Criterios de Calidad para Sugerencias
+### Criterios de calidad para sugerencias
 - **Relevante:** Se conecta directamente con el contenido del curso y objetivos de aprendizaje
 - **Confiable:** De fuentes respetables (revistas académicas, publicaciones especializadas en traducción, instituciones reconocidas)
 - **Actual:** Publicado en los últimos 5 años (a menos que sea un recurso fundamental/clásico)
 - **Accesible:** Disponible en línea o a través de recursos universitarios
 - **Práctico:** Proporciona conocimientos aplicables o explicaciones claras sobre traducción comercial/publicitaria
 
-### Cómo Enviar Sugerencias
-1. **Contacta a la Profesora Brandt** con tu sugerencia vía Teams o correo electrónico
-2. **Incluye:** Cita completa, breve descripción de relevancia y qué unidad apoya
-3. **Línea de asunto:** "Trn802 Sugerencia Bibliográfica - [Unidad/Tema]"
+### Cómo enviar sugerencias
+1. **Contacta a la Maestra Brandt** con tu sugerencia vía [correo electrónico](mailto:alaina@locessentials.com)
+2. **Incluye:** cita completa, breve descripción de relevancia y qué unidad apoya
+3. **Línea de asunto:** "Trn802 sugerencia bibliográfica - [Unidad/Semama]"
 
 ---
 
@@ -81,4 +81,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Siguiente:** Conoce la [Diseñadora del Curso](sobre-la-diseñadora.md) y sus deseos para ti como estudiante.
+**Por último:** haz una revisión rápida de [la licencia CC BY 4.0](LICENCIA.md) bajo la cual LocEssentials ha publicado este curso para entender cómo puedes usar estos materiales.
