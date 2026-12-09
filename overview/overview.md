@@ -66,4 +66,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Siguiente:** Conoce el [Proyecto Final](proyecto-final.md) - la experiencia culminante de evaluación por pares que demuestra tu dominio de la evaluación crítica de traducciones especializadas.
+**Siguiente:** Conoce el [Proyecto final](proyecto-final.md) - la experiencia culminante de evaluación por pares que demuestra tu dominio de la evaluación crítica de traducciones especializadas.

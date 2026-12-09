@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Diseño del curso
-parent: Descripción General
+parent: Descripción general
 nav_order: 4
 ---
 
