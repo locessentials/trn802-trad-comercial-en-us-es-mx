@@ -6,7 +6,7 @@ nav_order: 1
 
 # Trn802: Traducción comercial y publicitaria B>A (ENG-USA>ESP-MEX)
 
-<img src="https://raw.githubusercontent.com/locessentials/trn802-trad-comercial-en-us-es-mx/main/images/UIC_ClassCover.png" alt="Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background">
+<img src="https://raw.githubusercontent.com/locessentials/trn802-trad-comercial-en-us-es-mx/main/images/UIC_ClassCover.png" alt="Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background">{: .cover-img }
 
 Te damos la más cordial bienvenida a la asignatura de Traducción comercial y publicitaria B>A (Inglés-Español). Este curso está diseñado para brindarte las competencias necesarias para abordar la traducción y la transcreación de textos empresariales y publicitarios del inglés al español, un campo especializado con gran demanda en el mercado laboral actual. En este curso, trabajamos específicamente con inglés para los Estados Unidos y el español de México
 
