@@ -155,4 +155,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Tarea: perfil corporativo](tarea-perfil-corporativo.md), en la que aplicarás estos conceptos al análisis de una nueva empresa.
+**Próxima actividad**: [Tarea: perfil corporativo](tarea-perfil-corporativo.md), en la que transformarás el trabajo de esta actividad en un análisis más estructurado de tu empresa.
