@@ -190,4 +190,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Semana 3 Completa!** La próxima semana exploraremos: [Correspondencia con Proveedores](../semana4/semana4-resumen.md)
+**¡Semana 3 completa!** La próxima semana exploraremos: [Correspondencia con Proveedores](../semana4/semana4-resumen.md)

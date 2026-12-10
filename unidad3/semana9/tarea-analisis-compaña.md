@@ -145,4 +145,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Semana 9 Completa!** La próxima semana exploraremos: [Publicidad impresa y marketing digital](../semana10/semana10-resumen.md)
+**¡Semana 9 completa!** La próxima semana exploraremos: [Publicidad impresa y marketing digital](../semana10/semana10-resumen.md)

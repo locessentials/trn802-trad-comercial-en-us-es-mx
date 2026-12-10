@@ -199,4 +199,4 @@ Copia el contenido descargado y prueba estos prompts para preparación grupal:
 
 ---
 
-**¡Unidad 2 Completa!** Repasa lo que has logrado en la [Conclusión de la Unidad 2](../unidad2-conclusion.md)
+**¡Unidad 2 completa!** Repasa lo que has logrado en la [Conclusión de la Unidad 2](../unidad2-conclusion.md)

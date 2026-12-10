@@ -161,4 +161,4 @@ Copia el contenido descargado y prueba estos prompts para preparación grupal:
 
 ---
 
-**¡Semana 4 Completa!** La próxima semana exploraremos: [Contratos Comerciales](../semana5/semana5-resumen.md)
+**¡Semana 4 completa!** La próxima semana exploraremos: [Contratos Comerciales](../semana5/semana5-resumen.md)

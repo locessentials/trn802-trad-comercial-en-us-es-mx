@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Casos de Estudio de Traducción Comercial
+title: Casos de estudio
 parent: Semana 1
 grand_parent: Unidad 1
 nav_order: 2
 ---
 
-# Casos de Estudio de Traducción Comercial
+# Casos de estudio de traducción comercial
 
 **Tiempo estimado**: 60 minutos
 
@@ -14,7 +14,7 @@ nav_order: 2
 
 En esta actividad colaborativa, analizarás las diferencias prácticas entre comunicaciones informativas y persuasivas de una misma empresa, identificando cómo cambian las especificaciones de trabajo para el traductor en cada contexto.
 
-## Objetivos de la actividad
+**Objetivos de la actividad**
 
 Al completar esta actividad, podrás:
 - **Distinguir** entre comunicaciones informativas y persuasivas en contextos empresariales reales
@@ -22,9 +22,11 @@ Al completar esta actividad, podrás:
 - **Analizar** el impacto de la audiencia y propósito en las decisiones traductológicas
 - **Reconocer** patrones en la comunicación empresarial multicanal
 
+---
+
 ## Instrucciones del caso de estudio
 
-### Preparación: Selección de empresa (5 minutos)
+### Paso 1: selección de empresa (5-10 minutos)
 
 **Trabajando en grupos pequeños**, seleccionen una empresa que cumpla estos criterios:
 - **Presencia internacional** con comunicación en inglés y español
@@ -34,7 +36,7 @@ Al completar esta actividad, podrás:
 **Empresas sugeridas:**
 - Netflix, Mercado Libre, Coca-Cola, etc.
 
-### Paso 1: Identificación de comunicaciónes (10 minutos)
+### Paso 2: identificación de comunicaciónes (10 minutos)
 
 #### Comunicación informativa
 
@@ -68,9 +70,9 @@ Busquen y seleccionen **un ejemplo de comunicación persuasiva** de la misma emp
 - **Audiencia objetivo** (clientes potenciales, segmento específico, etc.)
 - **Propósito principal** (persuadir, vender, generar interés, etc.)
 
-### Paso 2: Especificaciones de traducción (15 minutos)
+### Paso 3: Especificaciones de traducción (15 minutos)
 
-**Consulta el marco de referencia:** Revisa las [Parámetros de Traducción Estandarizados](tranquality-spex-esp.md) para guiar tu análisis.
+En esta actividad, y a lo largo del curso y tu carrera, tendrás que basar tu trabajo en la traducción en especificaciones. Para esta parte de nuestra actividad, utilizarás las [Especificaciones de traducción estandarizadas de Tranquality](tranquality-spex-esp.md) para guiar tu análisis y entender cómo los requisitos de traducción cambian dependiendo del objetivos del contenido.
 
 Utilizando los parámetros del marco, analicen las diferencias en:
 
@@ -84,11 +86,11 @@ Utilizando los parámetros del marco, analicen las diferencias en:
 - **Corespondencia**: ¿Cuánta libertad para adaptar o transcreear?
 - **Riesgos principales**: ¿Pérdida de impacto? ¿Inadecuación cultural?
 
-### Paso 3: Análisis comparativo (15 minutos)
+### Paso 4: análisis comparativo (15 minutos)
 
-**Pregunta clave:** ¿Cómo cambiarían las especificaciones para tu trabajo como traductor entre estos dos tipos de comunicación?
+**Pregunta clave:** ¿cómo cambiarían las especificaciones para tu trabajo como traductor entre estos dos tipos de comunicación?
 
-Comparen ambos ejemplos analizando estos elementos:
+Comparen ambos estilos, ampliando tu analisis en:
 
 **Diferencias en el texto:**
 - **Tono y registro** (formal vs. casual, técnico vs. emocional)
@@ -101,41 +103,45 @@ Comparen ambos ejemplos analizando estos elementos:
 - **Motivación** para leer el texto (necesidad vs. interés)
 - **Contexto de lectura** (búsqueda de información vs. navegación casual)
 
-## Publicación grupal
+### Paso 5: publicación
 
-Cada grupo publicará su investigación en el **canal "Case Studies"** de nuestro Teams con el siguiete formato:
+Publica tu investigación en **el canal "Case Studies"** de nuestra plataforma de chat con el siguiente formato:
 
-### Contenido del post
+#### Contenido del post
 
-**Línea de asunto:** "Análisis [Nombre de la Empresa] - Sus nombres"
+```
+Línea de asunto: "Análisis [nombre de la empresa]"
 
-**Empresa seleccionada:** [Nombre de la empresa]
-**Justificación:** [Por qué eligieron esta empresa]
+Empresa seleccionada: [nombre de la empresa]
+Justificación: [por qué eligieron esta empresa]
 
-**📋 Comunicación informativa**
+📋 Comunicación informativa
 
-- Tipo: [Ej. FAQ, términos y condiciones, etc.]
-- Audiencia: [A quién se dirige]
-- Propósito: [Qué busca lograr]
+- Tipo: [ej. FAQ, términos y condiciones, etc.]
+- Audiencia: [a quién se dirige]
+- Propósito: [qué busca lograr]
 - Enlace: [URL del contenido]
 
-**📢 Comunicación persuasiva**
+📢 Comunicación persuasiva
 
-- Tipo: [Ej. anuncio, landing page, etc.]
-- Audiencia: [A quién se dirige]
-- Propósito: [Qué busca lograr]
+- Tipo: [ej. anuncio, landing page, etc.]
+- Audiencia: [a quién se dirige]
+- Propósito: [qué busca lograr]
 - Enlace: [URL del contenido]
 
-**⚙️ Especificaciones de traducción**
+⚙️ Especificaciones de traducción
 
-- Para comunicación informativa: [Prioridades, correspondencia y riesgos]
-- Para comunicación persuasiva: [Prioridades, correspondencia y riesgos]
+- Para comunicación informativa: [prioridades, correspondencia y riesgos]
+- Para comunicación persuasiva: [prioridades, correspondencia y riesgos]
 
-**🔍 Análisis comparativo - 3 diferencias clave**
+🔍 Análisis comparativo - 3 diferencias clave
 
 [Diferencia 1]
 [Diferencia 2]
 [Diferencia 3]
+```
+
+---
 
 ## Reflexión post-actividad
 
@@ -145,13 +151,6 @@ Después de revisar todas las publicaciones, considera:
 - ¿Cuáles fueron las diferencias más sorprendentes entre comunicación informativa y persuasiva?
 - ¿Cómo influye el sector empresarial en estos tipos de comunicación?
 - ¿Qué competencias traductológicas necesitas desarrollar más para cada tipo?
-
-## Conexión con el curso
-
-Esta actividad te prepara para:
-- **Semana 2**: Análisis de voz de marca, audiencia y propósito comunicativo
-- **Unidad 2**: Traducción de comunicaciones informativas (semanas 3-8)
-- **Unidad 3**: Transcreación de comunicaciones publicitarias (semanas 9-14)
 
 ---
 
@@ -166,4 +165,4 @@ Copia el contenido descargado de la semana y prueba estos prompts:
 
 ---
 
-**Próxima actividad:** [Búsqueda de Trabajos en Traducción Comercial](trabajos-trad-comercial.md) donde puedes explorar el mercado laboral real de la traducción comercial y publicitaria.
+**Próxima actividad:** [Búsqueda de trabajos en Ttraducción comercial](trabajos-trad-comercial.md) donde puedes explorar el mercado laboral real de la traducción comercial y publicitaria.

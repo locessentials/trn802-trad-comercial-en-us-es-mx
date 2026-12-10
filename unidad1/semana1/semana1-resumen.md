@@ -19,7 +19,7 @@ Esta semana nos enfocamos en los fundamentos de la traducción comercial y publi
 ## Actividades en clase
 - Presentación de la guía de aprendizaje y políticas del curso
 - Exposición introductoria: La traducción comercial y publicitaria como especialización profesional
-- Dinámica de presentación: lxs estudiantes compartirán su experiencia previa y expectativas en el campo
+- Encuestas: lxs estudiantes compartirán su experiencia previa y expectativas en el campo
 - Discusión grupal: los desafíos y oportunidades en este campo especializado
 
 ## Tareas asignadas y evaluaciones

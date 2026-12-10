@@ -156,4 +156,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Semana 5 Completa!** La próxima semana exploraremos: [Documentación Técnica y Servicio al Cliente](../semana6/semana6-resumen.md)
+**¡Semana 5 completa!** La próxima semana exploraremos: [Documentación Técnica y Servicio al Cliente](../semana6/semana6-resumen.md)

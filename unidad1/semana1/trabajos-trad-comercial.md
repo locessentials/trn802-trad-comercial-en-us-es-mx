@@ -1,20 +1,20 @@
 ---
 layout: default
-title: Búsqueda de Trabajos en Traducción Comercial
+title: Trabajos en traducción comercial
 parent: Semana 1
 grand_parent: Unidad 1
 nav_order: 4
 ---
 
-# Búsqueda de Trabajos en Traducción Comercial
+# Búsqueda de trabajos en traducción comercial
 
 **Tiempo estimado**: 30-45 minutos
 
-**Modalidad**: Actividad individual (bonus)
+**Modalidad**: actividad individual (opcional)
 
 Esta actividad te permite explorar el mercado laboral real de la traducción comercial y publicitaria, identificando oportunidades actuales y las competencias que los empleadores buscan en este campo especializado.
 
-## Objetivos de la actividad
+**Objetivos de la actividad**
 
 Al completar esta búsqueda, podrás:
 - **Identificar** oportunidades laborales reales en traducción comercial y publicitaria
@@ -22,13 +22,26 @@ Al completar esta búsqueda, podrás:
 - **Evaluar** diferentes tipos de puestos y modalidades de trabajo
 - **Contribuir** al conocimiento colectivo del grupo sobre el mercado laboral
 
+---
+
+## Beneficios de la actividad
+
+Esta búsqueda colectiva nos permitirá:
+- **Mapear el mercado actual** de traducción comercial
+- **Identificar tendencias** en competencias demandadas
+- **Descubrir empresas** que contratan regularmente traductores
+- **Entender diferentes modalidades** de trabajo disponibles
+- **Comparar requisitos** entre diferentes tipos de puestos
+
+---
+
 ## Instrucciones
 
-### Paso 1: Búsqueda de oportunidades laborales
+### Paso 1: búsqueda de oportunidades laborales
 
 Busca **una oportunidad laboral real** en el campo de la traducción comercial y publicitaria en sitios de empleo generales (p. ej. LinkedIn), sitios especializados en traducción (ProZ), agencias y empresas directas, etc.
 
-### Paso 2: Criterios de selección
+### Paso 2: criterios de selección
 
 Selecciona un trabajo que cumpla con estos criterios:
 - **Relevante** al campo de traducción comercial, publicitaria, marketing o comunicación empresarial
@@ -36,7 +49,7 @@ Selecciona un trabajo que cumpla con estos criterios:
 - **Específico** en cuanto a requisitos y responsabilidades
 - **Accesible** mediante un enlace público
 
-### Paso 3: Análisis de la oportunidad
+### Paso 3: análisis de la oportunidad
 
 Analiza la oportunidad identificando:
 
@@ -57,67 +70,61 @@ Analiza la oportunidad identificando:
 - Conocimientos técnicos
 - Habilidades blandas
 
-### Paso 4: Publicación en Teams
+### Paso 4: publicación
 
-Publica tu hallazgo en el **canal "Jobs"** de nuestro Teams con el siguiente formato:
+Publica tu hallazgo en el **canal "Jobs"** de nuestra plataforma de chat con el siguiente formato:
 
-**Línea de asunto ilustrativa:**
-Ejemplo: "🎯 Traductor Marketing Digital - Remoto - Agencia Internacional"
+#### Contenido del post
 
-**Contenido del post:**
 ```
-**Título del puesto:** [Título exacto]
-**Empresa:** [Nombre de la empresa]
-**Modalidad:** [Remoto/Presencial/Híbrido]
+Línea de asunto: "[Rol] en [nombre de la empresa] - [elemento interesante]"
 
-**Descripción breve:**
-[2-3 líneas sobre las responsabilidades principales y el tipo de empresa]
+Título del puesto: [título exacto]
+Empresa: [nombre de la empresa]
+Ubicación: [ubicación]
+Modalidad: [remoto/presencial/híbrido]
 
-**Competencias/habilidades necesarias:**
+Descripción breve:  
+[2-3 líneas sobre las responsabilidades principales y el tipo de empresa]  
+
+Competencias/habilidades necesarias:
 • [Competencia 1]
 • [Competencia 2]  
 • [Competencia 3]
 • [Etc.]
 
-**Enlace:** [URL del trabajo]
+Enlace: [URL del trabajo]
 
-**Mi reflexión:** [1-2 líneas sobre qué te llamó la atención de esta oportunidad]
+Reflexión: [1-2 líneas sobre qué te llamó la atención de esta oportunidad]
 ```
 
-### Ejemplo de post
+#### Ejemplo de post
 
 ```
-**Línea de asunto:** "📱 Especialista en Localización - E-commerce - Startup Tecnológica"
+Línea de asunto: "📱 Especialista en localización - e-commerce - startup tecnológica"
 
-**Contenido:**
+Título del puesto* Content Localization Specialist - Spanish Markets
+Empresa: TechFlow Solutions
+Sede: Estados Unidos
+Modalidad: remoto
 
-**Título del puesto:** Content Localization Specialist - Spanish Markets
-**Empresa:** TechFlow Solutions
-**Modalidad:** Remoto
+Descripción breve:  
+Localización de contenido de e-commerce y marketing digital para mercados hispanohablantes.  
+Empresa startup con presencia en 12 países que busca expandir su reach en Latinoamérica.  
 
-**Descripción breve:**
-Localización de contenido de e-commerce y marketing digital para mercados hispanohablantes. Empresa startup con presencia en 12 países que busca expandir su reach en Latinoamérica.
-
-**Competencias/habilidades necesarias:**
+Competencias/habilidades necesarias:
 • Inglés-Español nativo/bilingüe
 • 2+ años experiencia en marketing digital
 • Conocimiento de SEO y palabras clave
 • Experiencia con Figma y herramientas CAT
 • Comprensión de diferencias culturales regionales
 
-**Enlace:** https://linkedin.com/jobs/view/xyz123
+Enlace: https://compañia.com/trabajo
 
-**Mi reflexión:** Me sorprendió que soliciten conocimientos de Figma además de herramientas CAT tradicionales, mostrando la integración del diseño en la localización moderna.
+Reflexión: me sorprendió que soliciten conocimientos de Figma además de herramientas CAT tradicionales, mostrando la integración del diseño en la localización moderna.
 ```
 
-## Beneficios de la actividad
-
-Esta búsqueda colectiva nos permitirá:
-- **Mapear el mercado actual** de traducción comercial
-- **Identificar tendencias** en competencias demandadas
-- **Descubrir empresas** que contratan regularmente traductores
-- **Entender diferentes modalidades** de trabajo disponibles
-- **Comparar requisitos** entre diferentes tipos de puestos
+---
 
 ## Reflexión grupal
 
@@ -142,4 +149,4 @@ Copia el contenido descargado de la actividad y prueba estos prompts:
 
 ---
 
-**¡Semana 1 Completa!** La próxima semana exploraremos: [Voz de Marca, Perfiles de Audiencia y Propósito Comunicativo](../semana2/semana2-resumen.md)
+**¡Semana 1 completa!** La próxima semana exploraremos: [Voz de marca, perfiles de audiencia y propósito comunicativo](../semana2/semana2-resumen.md)
