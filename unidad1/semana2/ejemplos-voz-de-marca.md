@@ -125,7 +125,7 @@ Publiquen su investigación en el **canal "Voz y Personas"** con la siguiete inf
 #### Contenido del Post
 
 ```
-Línea de asunto: "Voz de Marca de [Nombre de Empresa] - [Nombres del equipo]"
+Línea de asunto: "Voz de marca de [Nombre de empresa] - [Nombres del equipo]"
 
 1. Empresa seleccionada y por qué
 2. 3 adaptaciones más significativas observadas
