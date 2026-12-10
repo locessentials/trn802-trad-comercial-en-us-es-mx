@@ -28,13 +28,13 @@ Al completar este ejercicio, podrás:
 
 **Las organizaciones suelen tener múltiples buyer personas** para diferentes segmentos de su audiencia. En esta actividad, te enfocarás en crear **un primer buyer persona** para la empresa seleccionada, pero ten en cuenta que las empresas reales desarrollan varios perfiles para cubrir toda su base de clientes.
 
-En esta actividad, trabajarás con el **HubSpot Buyer Persona Maker** para imaginar la audiencia de tu empresa.
-
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-### 🔗 HubSpot Buyer Persona Maker
+### HubSpot Buyer Persona Maker
 
-**Accede al Buyer Persona Maker**: [HubSpot Make My Persona](https://www.hubspot.es/make-my-persona)
+En esta actividad, trabajarás con el **HubSpot Buyer Persona Maker** para imaginar la audiencia de tu empresa.
+
+**🔗 Accede al Buyer Persona Maker**: [HubSpot Make My Persona](https://www.hubspot.es/make-my-persona)
 
 <span class="clear"></span>
 
