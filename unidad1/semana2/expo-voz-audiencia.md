@@ -55,9 +55,9 @@ Basándose en estos estudios, la voz de marca incluye:
 3. **Autenticidad percibida** que genera confianza y lealtad
 4. **Flexibilidad adaptativa** para diferentes contextos sin perder coherencia
 
-![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+### 📚 Referencias Académicas
 
-**📚 Referencias Académicas**
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
 Las diferentes investigaciones señaladas en esta sección están disponibles aquí: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
 
@@ -139,7 +139,7 @@ Mientras avanzas en las actividades, considera:
 ---
 
 ## 📥 Descarga este contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana2/presentacion-voz-audiencia.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana2/expo-voz-audiencia.md) y descárgalo.
 
 ### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

@@ -44,7 +44,7 @@ Este proyecto refleja la creencia de que las barreras educativas deben ser minim
 │   │   └── trabajos-trad-comercial.md
 │   └── semana2/             # Voz de marca y perfiles de audiencia
 │       ├── semana2-resumen.md
-│       └── presentacion-voz-audiencia.md
+│       └── expo-voz-audiencia.md
 ├── unidad2/                 # Comunicaciones Informativas (Semanas 3-8)
 │   ├── unidad2-resumen.md   # Textos comerciales informativos
 │   ├── semana3/             # Fundamentos del comercio internacional
