@@ -8,7 +8,7 @@ nav_order: 1
 
 # Introducción al comercio internacional
 
-**Tiempo estimado**: 1-2 horas
+**Tiempo estimado**: 2 horas
 
 **Modalidad**: lectura y análisis
 
