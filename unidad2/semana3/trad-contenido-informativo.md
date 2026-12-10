@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Análisis de Contenido Informativo
+title: Traducción de contenido informativo
 parent: Semana 3
 grand_parent: Unidad 2
-nav_order: 2
+nav_order: 3
 ---
 
-# Análisis de Contenido Informativo
+# La traducción de contenido informativo
 
 **Tiempo estimado**: 45 minutos
 
@@ -21,6 +21,64 @@ Al completar este análisis, podrás:
 - **Analizar** la terminología especializada y su función comunicativa
 - **Evaluar** desafíos específicos de traducción en textos comerciales reales
 - **Clasificar** documentos según tipologías comerciales establecidas
+
+
+### Sistema Armonizado (SA)
+
+El Sistema Armonizado de Designación y Codificación de Mercancías es un estándar internacional para clasificar productos comercializados:
+
+**Estructura**:
+- **6 dígitos**: Clasificación internacional estándar
+- **Dígitos adicionales**: Especificaciones nacionales (puede llegar a 10-12 dígitos)
+
+**Implicaciones para traductores**:
+- Las descripciones de productos deben alinearse con clasificaciones SA
+- La terminología debe ser precisa para evitar reclasificaciones costosas
+- Diferentes países pueden tener interpretaciones específicas
+
+### Incoterms (Términos de Comercio Internacional)
+
+Los Incoterms definen responsabilidades entre compradores y vendedores en transacciones internacionales:
+
+#### Incoterms Principales 2020:
+- **EXW** (Ex Works): Vendedor entrega en sus instalaciones
+- **FCA** (Free Carrier): Vendedor entrega a transportista designado
+- **CPT** (Carriage Paid To): Vendedor paga transporte al destino designado
+- **CIP** (Carriage and Insurance Paid To): Vendedor paga transporte y seguro
+- **DAP** (Delivered At Place): Vendedor entrega en lugar de destino designado
+- **DPU** (Delivered at Place Unloaded): Vendedor entrega y descarga en destino
+- **DDP** (Delivered Duty Paid): Vendedor asume todos los costos incluyendo impuestos
+
+**Consideración crítica**: Los Incoterms tienen interpretaciones legales específicas que varían por jurisdicción, requiriendo precisión absoluta en traducción.
+
+### Organismos Regulatorios
+
+#### Internacionales:
+- **OMC** (Organización Mundial del Comercio): Marcos de comercio global
+- **OMA** (Organización Mundial de Aduanas): Procedimientos aduaneros
+- **Cámara de Comercio Internacional**: Incoterms, cartas de crédito
+
+#### Regionales:
+- **T-MEC/USMCA**: Tratado México-Estados Unidos-Canadá
+- **Unión Europea**: Regulaciones del mercado único europeo
+- **ASEAN**: Asociación de Naciones del Sudeste Asiático
+
+## Documentación Comercial Esencial
+
+### Documentos Contractuales
+- **Contratos de compraventa**: Términos legales, obligaciones de partes
+- **Cartas de crédito**: Instrumentos de pago garantizado
+- **Acuerdos de distribución**: Derechos territoriales, exclusividad
+
+### Documentos Operativos
+- **Facturas comerciales**: Descripción de mercancía, valores, términos
+- **Listas de empaque**: Contenido detallado, especificaciones técnicas
+- **Conocimientos de embarque**: Títulos de propiedad, condiciones de transporte
+
+### Documentos Regulatorios
+- **Certificados de origen**: Procedencia para beneficios arancelarios
+- **Certificados sanitarios**: Cumplimiento de normas de salud
+- **Licencias de importación/exportación**: Autorización gubernamental
 
 ## Selección de Documentos
 
@@ -159,4 +217,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Discusión sobre Comercio y Traducción](discusion-comercio-traduccion.md)
+**Próxima actividad**: [Tarea: glosario de términos comerciales](tarea-glosario-comercial.md)

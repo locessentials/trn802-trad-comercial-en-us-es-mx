@@ -165,4 +165,4 @@ Copia el contenido descargado de la semana y prueba estos prompts:
 
 ---
 
-**Próxima actividad:** [Búsqueda de trabajos en Ttraducción comercial](trabajos-trad-comercial.md) donde puedes explorar el mercado laboral real de la traducción comercial y publicitaria.
+**Próxima actividad:** [Búsqueda de trabajos en traducción comercial](trabajos-trad-comercial.md) donde puedes explorar el mercado laboral real de la traducción comercial y publicitaria.

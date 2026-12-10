@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Discusión sobre Comercio y Traducción
+title: Encuesta - traducción comercial
 parent: Semana 3
 grand_parent: Unidad 2
 nav_order: 3
 ---
 
-# Discusión sobre Comercio y Traducción
+# Encuesta sobre la traducción comercial
 
 **Tiempo estimado**: 30 minutos
 
@@ -118,4 +118,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Tarea: Glosario de Términos Comerciales](tarea-glosario-comercial.md)
+**Próxima actividad**: [Traducción de contenido informativo](trad-contenido-informativo.md)

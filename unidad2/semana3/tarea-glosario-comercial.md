@@ -1,64 +1,62 @@
 ---
 layout: default
-title: Tarea - Glosario de Términos Comerciales
+title: Tarea - glosario de términos comerciales
 parent: Semana 3
 grand_parent: Unidad 2
 nav_order: 4
 ---
 
-# Tarea: Glosario de Términos Comerciales
-
-## Descripción del Proyecto
+# Tarea: glosario de términos comerciales
 
 Desarrollarás un glosario especializado de términos del comercio internacional siguiendo la metodología de diario terminológico. Este glosario debe demostrar tu comprensión de la terminología comercial especializada y tu habilidad para crear recursos terminológicos de calidad profesional que sirvan como herramienta de referencia tanto para tu propio uso como para otros traductores especializados.
 
 ---
 
-## Especificaciones para el Proyecto
+## Especificaciones para el proyecto
 
 **Valor**: 3 puntos
 
-**Modalidad**: Trabajo individual o en equipo
+**Modalidad**: trabajo individual o en equipo
 
-### Modalidades de Trabajo
+### Modalidades de trabajo
 
-#### Trabajo Individual
+#### Trabajo individual
 - **Un término especializado** del comercio internacional
 - **Un reporte profesional** que presenta el trabajo terminologico
 
-#### Trabajo en Equipo (máximo 3 estudiantes)
+#### Trabajo en equipo (máximo 3 estudiantes)
 - **Un término especializado por estudiante** (2 términos para equipo de 2, 3 términos para equipo de 3)
 - **Responsabilidad compartida** por el reporte profesional
 
-### Información Terminológica en el Glosario
+### Información terminológica en el glosario
 
 Cada entrada del glosario debe unir la información terminológica requirida para un concepto especial y los nombres que se utiliza para denominar este concepto en los idiomas del glosario. Para los propósitos de este proyecto, cada entrada debe incluir:
 
-#### Información Básica
+#### Información básica
 - **Término en inglés**
 - **Término en español**
 - **Término en francés (o algún otro idioma)** (opcional)
 - **Campo temático**: Area específica que se relaciona con el comercio internacional
 - **Origen del término**: Contexto donde encontraste el concepto (documento, clase, lectura, etc.)
 
-#### Análisis Terminológico
-- **Definición**: Definición precisa y técnicamente correcta
-- **Ejemplo de uso**: Oración que demuestre el uso del término en un contexto profesional
+#### Análisis terminológico
+- **Definición**: precisa y técnicamente correcta
+- **Ejemplo de uso**: oración que demuestre el uso del término en un contexto profesional
 
-#### Análisis Crítico
-- **Preguntas e investigaciones**: ¿Qué preguntas tuviste sobre el término? ¿Qué investigaste para resolverlas?
-- **Reflexión sobre problemas de traducción**: Dificultades potenciales de comprensión, denotación, connotación, variaciones regionales, falsos amigos, implicaciones legales, etc.
-- **Fuentes consultadas**: Referencias bibliográficas completas en formato _Chicago Manual of Style_ de todos los recursos utilizados
+#### Análisis crítico
+- **Preguntas e investigaciones**: ¿qué preguntas tuviste sobre el término?, ¿qué investigaste para resolverlas?
+- **Reflexión sobre problemas de traducción**: dificultades potenciales de comprensión, denotación, connotación, variaciones regionales, falsos amigos, implicaciones legales, etc.
+- **Fuentes consultadas**: referencias bibliográficas completas en formato _APA_ de todos los recursos utilizados
 
-### Estructura de Entrada Terminológica
+### Estructura de entrada terminológica
 
-| Campo | Inglés | Español | Francés - opcional |
+| Campo | Inglés | Español | Idioma 3 - opcional |
 | ----- | ------ | --------| -------------------|
-| **Campo temático** | [Campo temático en inglés] | [Campo temático en español] | [Campo temático en francés] |
-| **Término** | [Término en inglés] | [Término en español] | [Término en francés - opcional] |
+| **Campo temático** | Campo temático en inglés | Campo temático en español | Campo temático en idioma 3 |
+| **Término** | Término en inglés | [Término en español] | [Término en idioma 3 - opcional] |
 | **Origen** | [Contexto donde encontraste el término] | [Contexto donde encontraste el término] | [Contexto donde encontraste el término] |
 | **Definición en inglés** | [Definición completa y precisa] | [Definición completa y precisa] | [Definición completa y precisa] |
-| **Ejemplo de uso** | [Oración en inglés] | [Oración en español] | [Oración en francés] | 
+| **Ejemplo de uso** | [Oración en inglés] | [Oración en español] | [Oración en idioma 3] | 
 | **Preguntas e investigación** | [Preguntas e investigaciones] | [Preguntas e investigaciones] | [Preguntas e investigaciones] | 
 | **Reflexión sobre problemas de traducción** | [Análisis de dificultades potenciales] | [Análisis de dificultades potenciales] | [Análisis de dificultades potenciales] |
 | **Fuentes consultadas** | [Referencias bibliográficas] | [Referencias bibliográficas] | [Referencias bibliográficas] | 
@@ -190,4 +188,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Semana 3 completa!** La próxima semana exploraremos: [Correspondencia con Proveedores](../semana4/semana4-resumen.md)
+**¡Semana 3 completa!** La próxima semana exploraremos: [Correspondencia con proveedores](../semana4/semana4-resumen.md)
