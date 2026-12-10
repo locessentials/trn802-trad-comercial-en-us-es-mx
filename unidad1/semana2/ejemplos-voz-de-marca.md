@@ -10,7 +10,7 @@ nav_order: 2
 
 **Tiempo estimado**: 45 minutos
 
-**Modalidad**: Actividad en grupos pequeños
+**Modalidad**: actividad en grupos pequeños
 
 Esta actividad te permite aplicar los conceptos teóricos de voz de marca a casos empresariales reales, analizando cómo las empresas adaptan su personalidad corporativa para diferentes mercados culturales, específicamente de Estados Unidos a México.
 
@@ -160,3 +160,4 @@ Copia el contenido descargado y prueba estos prompts:
 ---
 
 **Próxima actividad**: [Ejercicios de buyer personas](ejercicios-buyer-personas.md) donde aplicarás metodologías empresariales para crear perfiles detallados de audiencia.
+ 

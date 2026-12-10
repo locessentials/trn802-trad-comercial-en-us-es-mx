@@ -10,7 +10,7 @@ nav_order: 1
 
 **Tiempo estimado**: 30 minutos
 
-**Modalidad**: Exposición interactiva con encuestas
+**Modalidad**: exposición interactiva con encuestas
 
 Esta presentación te introduce a dos conceptos fundamentales que guían tanto las comunicaciones informativas como publicitarias en el ámbito empresarial: **la voz de marca** y **los perfiles de audiencia**. Estos elementos son cruciales sin importar si estás traduciendo documentos internos para empleados, comunicaciones externas para clientes, o contenido de marketing dirigido a audiencias específicas.
 
