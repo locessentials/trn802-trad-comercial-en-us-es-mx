@@ -65,73 +65,77 @@ Las investigaciones señaladas en esta sección están disponibles aquí: [seman
 
 ---
 
-## Instrucciones del Análisis
+## Instrucciones para la actividad
 
-### Selección de Empresa
+### Selección de empresa
 
 **Trabajando en grupos pequeños**, seleccionen una empresa de esta lista:
 
-- **Netflix** - Plataforma de streaming global con contenido localizado
-- **Bimbo** - Empresa mexicana con expansión internacional (ejemplo reverso)
-- **Mercado Libre/Amazon** - Plataformas de e-commerce con enfoques diferentes
-- **Walmart/Bodega Aurrerá** - Retail que cambió completamente su marca en México
-- **McDonald's** - Cadena global con fuerte adaptación local
+- **Netflix** - plataforma de streaming global con contenido localizado
+- **Bimbo** - empresa mexicana con expansión internacional (ejemplo reverso)
+- **Mercado Libre/Amazon** - plataformas de e-commerce con mercados compartidos
+- **Walmart/Bodega Aurrerá** - retail que cambió completamente su marca en México
+- **McDonald's** - cadena global con fuerte adaptación local
 
 ### Tabla de Análisis
 
-Completen la siguiente tabla para su empresa seleccionada:
+Completen la siguiente tabla para la empresa seleccionada:
 
-| **Elemento** | **En Estados Unidos** | **En México** | **Adaptaciones Observadas** |
+| **Elemento** | **En Estados Unidos** | **En México** | **Adaptaciones observadas** |
 |---|---|---|---|
-| **Dimensiones de Personalidad Dominantes** | [¿Éxito? ¿Dinamismo? ¿Sofisticación?] | [¿Cambian las dimensiones prioritarias?] | [¿Qué se mantiene vs. qué se adapta?] |
-| **Tono de Comunicación** | [Formal/Casual, Técnico/Emocional] | [¿Se mantiene o cambia?] | [¿Por qué estos cambios?] |
-| **Elementos Visuales** | [Colores, tipografía, imágenes] | [¿Modificaciones locales?] | [¿Qué comunican estos cambios?] |
-| **Mensajes Clave** | [Propuestas de valor principales] | [¿Énfasis diferentes?] | [¿Qué valores se priorizan?] |
-| **Uso del Idioma** | [Inglés, spanglish, español] | [Estrategia lingüística] | [¿Coherencia con identidad?] |
-| **Referencias Culturales** | [Valores, tradiciones, símbolos] | [Adaptaciones culturales] | [¿Nivel de localización?] |
+| **Dimensiones de personalidad dominantes** | ¿Éxito? ¿Dinamismo? ¿Sofisticación? | ¿Cambian las dimensiones prioritarias? | ¿Qué se mantiene vs. qué se adapta? |
+| **Tono de comunicación** | Formal/casual, Técnico/emocional | ¿Se mantiene o cambia? | ¿Por qué estos cambios? |
+| **Elementos visuales** | Colores, tipografía, imágenes | ¿Modificaciones locales? | ¿Qué comunican estos cambios? |
+| **Mensajes clave** | Propuestas de valor principales | ¿Énfasis diferentes? | ¿Qué valores se priorizan? |
+| **Uso del idioma** | Inglés, spanglish, español | Estrategia lingüística | ¿Coherencia con identidad? |
+| **Referencias culturales** | Valores, tradiciones, símbolos | Adaptaciones culturales | ¿Nivel de localización? |
 
 ### Ejemplo: Coca-Cola
 
-Para guiar tu análisis, considera este ejemplo de Coca-Cola:
+Para guiar su análisis, consideren este ejemplo de Coca-Cola:
 
 | **Elemento** | **En Estados Unidos** | **En México** | **Adaptaciones Observadas** |
 |---|---|---|---|
-| **Dimensiones de Personalidad Dominantes** | Dinamismo, Éxito (juventud, energía) | Domesticidad/Emocionalidad (familia, tradición) | Shift hacia valores familiares mexicanos |
-| **Tono de Comunicación** | Optimista, individual | Nostálgico, colectivo | Enfoque en momentos compartidos |
-| **Elementos Visuales** | Rojo vibrante, modernidad | Rojo + elementos tradicionales | Incorporación de símbolos mexicanos |
-| **Mensajes Clave** | "Open Happiness" | "Destapa la felicidad" + familia | Traducción culturalmente adaptada |
-| **Uso del Idioma** | Inglés dominante | Español exclusivo | Respeto por idioma local |
-| **Referencias Culturales** | Individualismo, juventud | Familia, tradiciones, celebraciones | Alineación con colectivismo mexicano |
+| **Dimensiones de personalidad dominantes** | dinamismo, éxito (juventud, energía) | domesticidad/emocionalidad (familia, tradición) | Shift hacia valores familiares mexicanos |
+| **Tono de comunicación** | Optimista, individual | Nostálgico, colectivo | Enfoque en momentos compartidos |
+| **Elementos visuales** | Rojo vibrante, modernidad | Rojo + elementos tradicionales | Incorporación de símbolos mexicanos |
+| **Mensajes clave** | "Open Happiness" | "Destapa la felicidad" + familia | Transcreación culturalmente adaptada |
+| **Uso del idioma** | Inglés dominante | Español exclusivo | Respeto por idioma nacional |
+| **Referencias culturales** | Individualismo, juventud | Familia, tradiciones, celebraciones | Alineación con colectivismo mexicano |
 
 **Nota sobre controversias**: Coca-Cola también muestra riesgos de adaptación inadecuada, como [la controversia de 2013](https://remezcla.com/llsts/culture/tlmellne-coca-cola-mexlco-lndlgenous-ad-controversy/) donde un comercial fue criticado por perpetuar estereotipos y un complejo de salvador blanco hacia comunidades indígenas, demostrando la importancia de la sensibilidad cultural auténtica.
 
-## Análisis de Traducción
+### Análisis pre-adaptación
 
-Después de completar la tabla, respondan estas preguntas de análisis:
+Una vez que tengan la tabla completa, piensen en cómo abordarían las adaptaciones necesarias para mantener la voz de marca de la compañía durante la traducción.
 
-### Pregunta 1: Adaptación de Personalidad
+#### Pregunta 1: adaptación de personalidad
 ¿Qué dimensiones de personalidad de marca se mantienen constantes entre mercados y cuáles se adaptan? ¿Por qué creen que la empresa tomó estas decisiones?
 
-### Pregunta 2: Riesgos y Oportunidades
+#### Pregunta 2: riesgos y oportunidades
 Basándose en su análisis, ¿qué riesgos identifican en la adaptación transcultural de esta marca? ¿Qué oportunidades podrían aprovechar mejor?
 
-### Pregunta 3: Implicaciones para Traducción
+#### Pregunta 3: implicaciones para traducción
 Como traductor comercial, ¿qué elementos de voz de marca prioritizarían al traducir materiales de esta empresa? ¿Qué decisiones estratégicas serían más importantes?
 
-## Publicación Grupal
+### Publicación
 
-Cada grupo publicará su investigación en el **canal "Voz de Marca y Buyer Personas"** de nuestro Teams con la siguiete información:
+Publiquen su investigación en el **canal "Voz y Personas"** con la siguiete información.
 
-### Contenido del Post
+#### Contenido del Post
 
-**Línea de asunto**: "Voz de Marca de [Nombre de Empresa] - [Nombres del equipo]"
+```
+Línea de asunto: "Voz de Marca de [Nombre de Empresa] - [Nombres del equipo]"
 
-1. **Empresa seleccionada** y por qué
-2. **3 adaptaciones más significativas** observadas
-3. **1 recomendación** para mejorar la adaptación de voz de marca
-4. **Implicaciones clave** para traductores especializados
+1. Empresa seleccionada y por qué
+2. 3 adaptaciones más significativas observadas
+3. 1 recomendación para mejorar la adaptación de voz de marca
+4. Implicaciones clave para traductores especializados
+```
 
-## Reflexión Post-Análisis
+---
+
+## Reflexión post-análisis
 
 Considera estas preguntas mientras lees las publicaciones de otros grupos:
 
@@ -155,4 +159,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Ejercicios de Buyer Personas](ejercicios-buyer-personas.md) donde aplicarás metodologías empresariales para crear perfiles detallados de audiencia.
+**Próxima actividad**: [Ejercicios de buyer personas](ejercicios-buyer-personas.md) donde aplicarás metodologías empresariales para crear perfiles detallados de audiencia.
