@@ -55,9 +55,9 @@ Basándose en estos estudios, la voz de marca incluye:
 3. **Autenticidad percibida** que genera confianza y lealtad
 4. **Flexibilidad adaptativa** para diferentes contextos sin perder coherencia
 
-### 📚 Referencias Académicas
-
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+### 📚 Referencias académicas
 
 Las diferentes investigaciones señaladas en esta sección están disponibles aquí: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
 
@@ -65,13 +65,13 @@ Las diferentes investigaciones señaladas en esta sección están disponibles aq
 
 ---
 
-## Perfiles de Audiencia: De la Teoría a la Práctica
+## Perfiles de audiencia: de la teoría a la práctica
 
-### Enfoque Empresarial: Más Allá de lo Académico
+### Enfoque empresarial: más allá de lo académico
 
 Para los perfiles de audiencia, cambiaremos del enfoque académico al empresarial, ya que las empresas han desarrollado metodologías prácticas altamente efectivas para la segmentación de audiencias.
 
-### Recurso Principal: HubSpot sobre Buyer Personas
+### Recurso principal: HubSpot's Buyer Personas
 
 **Artículo clave**: [Qué es un buyer persona y cómo crearlo](https://blog.hubspot.es/marketing/que-son-buyer-personas)
 
@@ -81,7 +81,7 @@ Para los perfiles de audiencia, cambiaremos del enfoque académico al empresaria
 - **La mayoría de las empresas necesitan múltiples buyer personas** para diferentes segmentos
 - Incluyen información demográfica, psicográfica, objetivos, desafíos y patrones de comportamiento
 
-### Perspectiva Crítica: Forbes sobre Errores Comunes
+### Perspectiva crítica: Forbes sobre errores comunes
 
 **Artículo complementario**: [What Most Companies Get Wrong About Buyer Personas](https://www.forbes.com/councils/forbesagencycouncil/2019/01/25/what-most-companies-get-wrong-about-buyer-personas)
 
@@ -91,16 +91,16 @@ Para los perfiles de audiencia, cambiaremos del enfoque académico al empresaria
 - No tomar en cuenta el recorrido del comprador
 - No incluir elementos de acción para marketing
 
-### Crítica Ética: La Perspectiva de Design Psychology
+### Crítica ética: desde la perspectiva de design psychology
 
 **Fuente**: [LinkedIn - Kati Peditto, Design Psychologist](https://www.linkedin.com/feed/update/urn:li:activity:7341144593679249408/)
 
 **Argumento crítico**:
-> "Muchas personas no capturan los factores ambientales, emocionales o sistémicos que influyen en el comportamiento del usuario (como accesibilidad, historial de trauma, o contexto cultural). Esto puede llevar a diseños que son *técnicamente* utilizables pero que no incluyen realmente la experiencia de las personas en la creación de sus espacios." (Traducido del inglés)
+> "Muchas personas no capturan los factores ambientales, emocionales o sistémicos que influyen en el comportamiento del usuario (como accesibilidad, historial de trauma, o contexto cultural). Esto puede llevar a diseños que son *técnicamente* utilizables pero que no incluyen realmente la experiencia de las personas en la creación de sus espacios." (traducido del inglés)
 
-#### 🗳️ Reflexión Ética - Poll Everywhere
+### 🗳️ Reflexión sobre la ética - Poll Everywhere
 
-**Pregunta para discusión**: Considerando la crítica de Kati Peditto, ¿crees que los buyer personas son herramientas útiles o estereotipos problemáticos? ¿Cómo podemos usarlos éticamente en traducción?
+**Pregunta para discusión**: considerando la crítica de Kati Peditto, ¿crees que los buyer personas son herramientas útiles o estereotipos problemáticos? ¿cómo podemos usarlos éticamente en traducción?
 
 **Ejemplos de respuesta**:
 - Son útiles si incluimos diversidad y contexto cultural
@@ -108,13 +108,7 @@ Para los perfiles de audiencia, cambiaremos del enfoque académico al empresaria
 - Son necesarios pero requieren actualización constante
 - Depende completamente de cómo se implementen
 
-## Conexión con las Actividades
-
-Los conceptos que acabamos de explorar se pondrán en práctica inmediatamente a través de dos ejercicios diseñados para desarrollar tus habilidades analíticas y prepararte para la tarea de esta semana:
-
-- **Próxima Actividad: Análisis de Voz de Marca**: En [Ejemplos de Voz de Marca](ejemplos-voz-de-marca.md), analizarás empresas estadounidenses con personalidades corporativas distintivas, identificando cómo se manifiesta su voz en diferentes tipos de comunicación.
-- **Segunda Actividad: Creación de Buyer Personas**: En [Ejercicios de Buyer Personas](ejercicios-buyer-personas.md), utilizarás los recursos de HubSpot para crear perfiles detallados de audiencia, considerando tanto las mejores prácticas como las críticas éticas.
-- **Tarea de la Semana: Perfil Corporativo**: Tu [Tarea: Perfil Corporativo](tarea-perfil-corporativo.md) integrará ambos conceptos, requiriendo que selecciones una empresa y desarrolles un análisis comprehensivo de su voz de marca y un buyer persona primario para sus materiales comunicativos.
+---
 
 ## Conceptos universales en la traducción comercial
 
@@ -127,7 +121,19 @@ Tanto la **voz de marca** como los **perfiles de audiencia** trascienden la divi
 
 Un traductor especializado debe dominar estos conceptos para tomar decisiones estratégicas fundamentadas, independientemente del tipo de texto que esté traduciendo.
 
-## Preguntas de Reflexión
+---
+
+## Conexión con nuestras actividades esta semana
+
+Los conceptos que acabamos de explorar se pondrán en práctica inmediatamente a través de dos ejercicios diseñados para desarrollar tus habilidades analíticas y prepararte para la tarea de esta semana:
+
+- **Próxima actividad: análisis de voz de marca**: En [Ejemplos de Voz de Marca](ejemplos-voz-de-marca.md), analizarás empresas estadounidenses con personalidades corporativas distintivas, identificando cómo se manifiesta su voz en diferentes tipos de comunicación.
+- **Segunda Actividad: Creación de Buyer Personas**: En [Ejercicios de Buyer Personas](ejercicios-buyer-personas.md), utilizarás los recursos de HubSpot para crear perfiles detallados de audiencia, considerando tanto las mejores prácticas como las críticas éticas.
+- **Tarea de la Semana: Perfil Corporativo**: Tu [Tarea: Perfil Corporativo](tarea-perfil-corporativo.md) integrará ambos conceptos, requiriendo que selecciones una empresa y desarrolles un análisis comprehensivo de su voz de marca y un buyer persona primario para sus materiales comunicativos.
+
+
+
+## Reflexión
 
 Mientras avanzas en las actividades, considera:
 
