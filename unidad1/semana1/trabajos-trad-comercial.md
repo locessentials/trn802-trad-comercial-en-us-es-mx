@@ -121,7 +121,8 @@ Competencias/habilidades necesarias:
 
 Enlace: https://compañia.com/trabajo
 
-Reflexión: me sorprendió que soliciten conocimientos de Figma además de herramientas CAT tradicionales, mostrando la integración del diseño en la localización moderna.
+Reflexión: me sorprendió que soliciten conocimientos de Figma además de herramientas CAT tradicionales, 
+mostrando la integración del diseño en la localización moderna.
 ```
 
 ---

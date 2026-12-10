@@ -1,61 +1,50 @@
 ---
 layout: default
-title: Presentación - Voz de Marca y Perfiles de Audiencia
+title: Voz de marca y perfiles de audiencia
 parent: Semana 2
 grand_parent: Unidad 1
 nav_order: 1
 ---
 
-# Presentación: Voz de Marca y Perfiles de Audiencia
+# Voz de marca y perfiles de audiencia
 
 **Tiempo estimado**: 30 minutos
 
-**Modalidad**: Presentación interactiva con encuestas
+**Modalidad**: Exposición interactiva con encuestas
 
-Esta presentación te introduce a dos conceptos fundamentales que guían tanto las comunicaciones informativas como publicitarias en el ámbito empresarial: la voz de marca y los perfiles de audiencia. Estos elementos son cruciales sin importar si estás traduciendo documentos internos para empleados, comunicaciones externas para clientes, o contenido de marketing dirigido a audiencias específicas.
+Esta presentación te introduce a dos conceptos fundamentales que guían tanto las comunicaciones informativas como publicitarias en el ámbito empresarial: **la voz de marca** y **los perfiles de audiencia**. Estos elementos son cruciales sin importar si estás traduciendo documentos internos para empleados, comunicaciones externas para clientes, o contenido de marketing dirigido a audiencias específicas.
 
-## Introducción: ¿Por Qué Estos Conceptos Son Universales?
+---
 
-Tanto la **voz de marca** como los **perfiles de audiencia** trascienden la división tradicional entre comunicación informativa y publicitaria. Las empresas exitosas reconocen que:
+## Voz de marca: concepto y aplicación
 
-- **Las comunicaciones internas** (políticas, memos, capacitaciones) también deben reflejar la voz de marca para lograr buy-in de los empleados
-- **Las comunicaciones externas informativas** (FAQs, términos y condiciones, documentación técnica) son oportunidades para reforzar la personalidad corporativa
-- **El marketing dirigido a empleados** es tan importante como el dirigido a clientes para mantener la cohesión organizacional
-- **Los perfiles de audiencia** ayudan a adaptar el tono y contenido tanto en documentos contractuales como en campañas publicitarias
-
-Un traductor especializado debe dominar estos conceptos para tomar decisiones estratégicas fundamentadas, independientemente del tipo de texto que esté traduciendo.
-
-## Voz de Marca: Concepto y Aplicación
-
-### Definición Interactiva
+### Definición interactiva
 
 Antes de explorar las definiciones académicas, queremos conocer tu perspectiva.
 
-**🗳️ Encuesta en Poll Everywhere**: [pollev.com/alainabrandt831](https://pollev.com/alainabrandt831)
+**🗳️ Encuesta en Poll Everywhere**: ¿cómo defines "voz de marca"?
 
-**Pregunta**: ¿Cómo definirías "voz de marca" en tus propias palabras?
-
-### Perspectiva Académica
+### Perspectiva académica
 
 La literatura académica raramente ofrece definiciones directas de "voz de marca", tendiendo más bien a explorar sus asociaciones y manifestaciones. Revisemos los hallazgos clave de tres investigaciones relevantes:
 
-#### Estudio 1: Dimensiones de Personalidad de Marca en México
-El estudio de Toldos Romero (2012) identifica siete dimensiones de personalidad de marca específicas para el contexto mexicano: Éxito, Dinamismo/Vitalidad, Sofisticación, Sinceridad, Domesticidad/Emocionalidad, Rudeza y Profesionalismo. La investigación demuestra que diferentes audiencias (hombres vs. mujeres) perciben estas dimensiones de manera distinta, lo que tiene implicaciones directas para la traducción.
+#### Estudio 1: dimensiones de personalidad de marca en México
+El estudio de Toldos Romero (2012) identifica siete dimensiones de personalidad de marca específicas para el contexto mexicano: *éxito, dinamismo/vitalidad, sofisticación, sinceridad, domesticidad/emocionalidad, rudeza y profesionalismo*. La investigación demuestra que diferentes audiencias perciben estas dimensiones de manera distinta, lo que tiene implicaciones directas para la traducción.
 
-- **Sinónimos identificados**: Personalidad de marca, carácter corporativo
-- **Implicaciones para traducción**: Las dimensiones culturalmente específicas requieren adaptación local
+- **Sinónimos identificados**: personalidad de marca, carácter corporativo
+- **Implicaciones para traducción**: las dimensiones culturalmente específicas requieren adaptación local
 
-#### Estudio 2: Comunidades de Marca y Relaciones Públicas
+#### Estudio 2: comunidades de marca y relaciones públicas
 Pérez Chavarría y Rodríguez Ruiz (2012) exploran cómo las comunidades de marca sostienen conversaciones que generan relaciones públicas, enfatizando que "la idea de comunidad remite a aspectos afectivos, emocionales y culturales propios de una solidaridad social más amplia que el mero cumplimiento de los términos de un contrato o un interés común" (citando García).
 
-- **Sinónimos identificados**: Identidad comunicativa, presencia emocional
-- **Implicaciones para traducción**: La voz debe generar conexión emocional transcultural
+- **Sinónimos identificados**: identidad comunicativa, presencia emocional
+- **Implicaciones para traducción**: la voz debe generar conexión emocional transcultural
 
-#### Estudio 3: Efectos del Idioma en Actitudes hacia Marcas
+#### Estudio 3: efectos del idioma en actitudes hacia marcas
 Alonso García, Chelminski y González Hernández (2013) demuestran que el uso de elementos en inglés versus español afecta diferentemente la percepción de marcas locales versus globales en México, sugiriendo que la voz de marca debe alinearse con las expectativas culturales del origen de la marca.
 
-**Sinónimos identificados**: Personalidad comunicativa, presencia lingüística
-**Implicaciones para traducción**: El idioma elegido comunica identidad de marca
+**Sinónimos identificados**: personalidad comunicativa, presencia lingüística
+**Implicaciones para traducción**: el idioma elegido comunica identidad de marca
 
 ### Características Centrales de la Voz de Marca
 
@@ -66,9 +55,15 @@ Basándose en estos estudios, la voz de marca incluye:
 3. **Autenticidad percibida** que genera confianza y lealtad
 4. **Flexibilidad adaptativa** para diferentes contextos sin perder coherencia
 
-### 📚 Referencias Académicas
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-Las investigaciones completas están disponibles en: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
+**📚 Referencias Académicas**
+
+Las diferentes investigaciones señaladas en esta sección están disponibles aquí: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
+
+<span class="clear"></span>
+
+---
 
 ## Perfiles de Audiencia: De la Teoría a la Práctica
 
@@ -120,6 +115,17 @@ Los conceptos que acabamos de explorar se pondrán en práctica inmediatamente a
 - **Próxima Actividad: Análisis de Voz de Marca**: En [Ejemplos de Voz de Marca](ejemplos-voz-de-marca.md), analizarás empresas estadounidenses con personalidades corporativas distintivas, identificando cómo se manifiesta su voz en diferentes tipos de comunicación.
 - **Segunda Actividad: Creación de Buyer Personas**: En [Ejercicios de Buyer Personas](ejercicios-buyer-personas.md), utilizarás los recursos de HubSpot para crear perfiles detallados de audiencia, considerando tanto las mejores prácticas como las críticas éticas.
 - **Tarea de la Semana: Perfil Corporativo**: Tu [Tarea: Perfil Corporativo](tarea-perfil-corporativo.md) integrará ambos conceptos, requiriendo que selecciones una empresa y desarrolles un análisis comprehensivo de su voz de marca y un buyer persona primario para sus materiales comunicativos.
+
+## Conceptos universales en la traducción comercial
+
+Tanto la **voz de marca** como los **perfiles de audiencia** trascienden la división tradicional entre comunicación informativa y publicitaria. Las empresas exitosas reconocen que:
+
+- **Las comunicaciones internas** (políticas, memos, capacitaciones) también deben reflejar la voz de marca para lograr buy-in de los empleados
+- **Las comunicaciones externas informativas** (FAQs, términos y condiciones, documentación técnica) son oportunidades para reforzar la personalidad corporativa
+- **El marketing dirigido a empleados** es tan importante como el dirigido a clientes para mantener la cohesión organizacional
+- **Los perfiles de audiencia** ayudan a adaptar el tono y contenido tanto en documentos contractuales como en campañas publicitarias
+
+Un traductor especializado debe dominar estos conceptos para tomar decisiones estratégicas fundamentadas, independientemente del tipo de texto que esté traduciendo.
 
 ## Preguntas de Reflexión
 

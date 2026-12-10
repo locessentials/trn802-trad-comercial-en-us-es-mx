@@ -16,7 +16,7 @@ Estas [especificaciones de Tranquality](https://www.tranquality.info/specs/) ser
 
 ***[Accede a la plantilla de las especificaciones de Tranquality en formato Word](referencias/Tranquality_Especificaciones-Plantilla_ES-MX.zip)***
 
-*Contenido traducido por Alaina Brandt y Adela Campos Espinosa de los Monteros con revisiones basadas en conversaciones con estudiantes en una rendición de esta clase.*
+*Contenido traducido por Alaina Brandt y Adela Campos Espinosa de los Monteros.*
 
 <span class="clear"></span>
 

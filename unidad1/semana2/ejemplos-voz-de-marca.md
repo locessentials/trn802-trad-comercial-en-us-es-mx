@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Ejemplos de Voz de Marca
+title: Ejemplos - voz de marca
 parent: Semana 2
 grand_parent: Unidad 1
 nav_order: 2
 ---
 
-# Ejemplos de Voz de Marca
+# Ejemplos de voz de marca
 
 **Tiempo estimado**: 45 minutos
 

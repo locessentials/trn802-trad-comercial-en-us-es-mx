@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Ejercicios de Buyer Personas
+title: Ejercicios - buyer personas
 parent: Semana 2
 grand_parent: Unidad 1
 nav_order: 3
 ---
 
-# Ejercicios de Buyer Personas
+# Ejercicios de buyer personas
 
 **Tiempo estimado**: 60 minutos
 

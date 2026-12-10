@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Tarea - Perfil Corporativo
+title: Tarea - perfil corporativo
 parent: Semana 2
 grand_parent: Unidad 1
 nav_order: 4
 ---
 
-# Tarea: Perfil Corporativo
+# Tarea: perfil corporativo
 
 **Valor**: 3 puntos
 
