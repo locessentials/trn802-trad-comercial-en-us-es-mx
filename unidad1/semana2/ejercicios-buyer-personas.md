@@ -32,9 +32,7 @@ Al completar este ejercicio, podrás:
 
 ### HubSpot Buyer Persona Maker
 
-En esta actividad, trabajarás con el **HubSpot Buyer Persona Maker** para imaginar la audiencia de tu empresa.
-
-**🔗 Accede al Buyer Persona Maker**: [HubSpot Make My Persona](https://www.hubspot.es/make-my-persona)
+En esta actividad, trabajarás con el **HubSpot Buyer Persona Maker** para imaginar la audiencia de tu empresa. **Accede al Maker**: [HubSpot Make My Persona](https://www.hubspot.es/make-my-persona)
 
 <span class="clear"></span>
 
