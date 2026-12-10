@@ -8,6 +8,10 @@ nav_order: 1
 
 # Introducción al comercio internacional
 
+**Tiempo estimado**: 1-2 horas
+
+**Modalidad**: lectura y análisis
+
 Esta lección presenta unos conceptos fundamentales del comercio internacional que necesitas dominar para traducir documentos comerciales con precisión en cuanto al contexto en que trabajas. El comercio internacional opera bajo sistemas específicos de terminología, procesos estandarizados y marcos legales que trascienden idiomas y culturas. Como traductor comercial especializado, necesitas:
 
 - **Comprender los procesos comerciales** para traducir con contexto adecuado
@@ -15,11 +19,7 @@ Esta lección presenta unos conceptos fundamentales del comercio internacional q
 - **Reconocer marcos regulatorios** que influyen la estructura de documentos oficiales
 - **Identificar patrones textuales comunes** en diferentes tipos de documentos comerciales
 
-Un traductor sin estos fundamentos puede producir textos técnicamente correctos pero comercialmente inadecuados o incluso problemáticos desde una perspectiva legal. 
-
-
-
-En esta lección, aprendarás sobre terminología especializada, procesos comerciales básicos y marcos regulatorios que dan forma a las comunicaciones empresariales internacionales.
+Un traductor sin estos fundamentos puede producir textos técnicamente correctos pero comercialmente inadecuados o incluso problemáticos desde una perspectiva legal. En esta lección, aprendarás sobre comercio internacional en general y las responsabilidades del traductor comercial que opera en este contexto.
 
 ---
 
