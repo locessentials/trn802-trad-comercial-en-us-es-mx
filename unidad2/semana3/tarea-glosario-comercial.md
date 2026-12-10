@@ -12,6 +12,10 @@ Desarrollarás un glosario especializado de términos del comercio internacional
 
 ---
 
+
+
+---
+
 ## Especificaciones para el proyecto
 
 **Valor**: 3 puntos

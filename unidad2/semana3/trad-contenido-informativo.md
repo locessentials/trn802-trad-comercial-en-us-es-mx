@@ -192,8 +192,8 @@ Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials
 
 ### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
+- "Analiza las diferencias entre traducir para audiencias técnicas vs. audiencias generales en documentos comerciales"
 - "Ayúdame a analizar las características específicas de [tipo de documento] y sus implicaciones para traducción comercial"
-- "¿Cuáles son los recursos terminológicos más confiables para traducir [documento específico] en el sector [industria específica]?"
 - "Crea ejemplos de cómo la audiencia afecta las decisiones de traducción en documentos comerciales similares a [documento analizado]"
 - "¿Qué diferencias culturales debo considerar al traducir [tipo de documento] para mercados hispanohablantes?"
 - "Desarrolla estrategias específicas para manejar terminología técnica en [documento analizado] manteniendo precisión y claridad"
