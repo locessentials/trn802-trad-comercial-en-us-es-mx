@@ -26,13 +26,13 @@ Antes de explorar las definiciones académicas, queremos conocer tu perspectiva.
 
 ### Perspectiva académica
 
-La literatura académica raramente ofrece definiciones directas de "voz de marca", tendiendo más bien a explorar sus asociaciones y manifestaciones. En esta sección, revisamos los hallazgos clave de tres investigaciones relevantes.
+La literatura académica raramente ofrece definiciones directas de "voz de marca", tendiendo más bien a explorar sus asociaciones y manifestaciones. En esta sección, revisamos el vocabulario usado para hablar sobre la voz de marca y entender qué significa con concepto general.
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
 ### 📚 Referencias académicas
 
-Las diferentes investigaciones señaladas en esta sección están disponibles aquí: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
+Las investigaciones señaladas en esta sección están disponibles aquí: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
 
 <span class="clear"></span>
 
@@ -42,17 +42,23 @@ El estudio de Toldos Romero (2012) identifica siete dimensiones de personalidad 
 - **Sinónimos identificados**: personalidad de marca, carácter corporativo
 - **Implicaciones para traducción**: las dimensiones culturalmente específicas requieren adaptación local
 
+**Fuente:** *Toldes Romero, M.P. (2012). "Dimensions of Brand Personality in Mexico", Global Journal of Business Research, 6:5.*
+
 #### Estudio 2: comunidades de marca y relaciones públicas
 Pérez Chavarría y Rodríguez Ruiz (2012) exploran cómo las comunidades de marca sostienen conversaciones que generan relaciones públicas, enfatizando que "la idea de comunidad remite a aspectos afectivos, emocionales y culturales propios de una solidaridad social más amplia que el mero cumplimiento de los términos de un contrato o un interés común" (citando García).
 
 - **Sinónimos identificados**: identidad comunicativa, presencia emocional
 - **Implicaciones para traducción**: la voz debe generar conexión emocional transcultural
 
-#### Estudio 3: efectos del idioma en actitudes hacia marcas
-Alonso García, Chelminski y González Hernández (2013) demuestran que el uso de elementos en inglés versus español afecta diferentemente la percepción de marcas locales versus globales en México, sugiriendo que la voz de marca debe alinearse con las expectativas culturales del origen de la marca.
+**Fuente:** *Pérez Chavarría, M. and Rodríguez, A.A. (2012). Comunidades de marca: otra manera de sostener conversaciones y generar relaciones públicas", Revista internacional de relaciones públicas, II:3.*
 
-**Sinónimos identificados**: personalidad comunicativa, presencia lingüística
-**Implicaciones para traducción**: el idioma elegido comunica identidad de marca
+#### Estudio 3: efectos del idioma en actitudes hacia marcas
+Alonso García, González Hernández y Chelminski (2013) demuestran que el uso de elementos en inglés versus español afecta diferentemente la percepción de marcas locales versus globales en México, sugiriendo que la voz de marca debe alinearse con las expectativas culturales del origen de la marca.
+
+- **Sinónimos identificados**: personalidad comunicativa, presencia lingüística
+- **Implicaciones para traducción**: el idioma elegido comunica identidad de marca
+
+**Fuente:** *Alonso García, A., González, E.M. y Chelminski, P. (2013). "The Effects of Language on Attitudes Toward Advertisements and Brands Trust in Mexico", Journal of Current Issues and Research in Advertising, 34:1.*
 
 ### Características Centrales de la Voz de Marca
 

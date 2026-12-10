@@ -14,7 +14,7 @@ nav_order: 2
 
 Esta actividad te permite aplicar los conceptos teóricos de voz de marca a casos empresariales reales, analizando cómo las empresas adaptan su personalidad corporativa para diferentes mercados culturales, específicamente de Estados Unidos a México.
 
-## Objetivos de la actividad
+**Objetivos de la actividad**
 
 Al completar este análisis, podrás:
 - **Identificar** elementos específicos de la voz de marca en comunicaciones empresariales
@@ -22,28 +22,48 @@ Al completar este análisis, podrás:
 - **Evaluar** estrategias de localización de voz de marca
 - **Reconocer** riesgos y oportunidades en la adaptación transcultural
 
-## Marco de Análisis: Elementos de Voz de Marca
+---
 
-Basándote en los hallazgos de las investigaciones académicas revisadas, analizarás estos elementos clave:
+## Marcos de análisis: elementos de voz de marca
 
-### Dimensiones de Personalidad (Toldos Romero, 2012)
-- **Éxito**: Liderazgo, originalidad, seguridad, imaginación
-- **Dinamismo/Vitalidad**: Juventud, energía, modernidad, carisma
-- **Sofisticación**: Elegancia, glamour, exclusividad
-- **Sinceridad**: Honestidad, confiabilidad, autenticidad
-- **Domesticidad/Emocionalidad**: Orientación familiar, cercanía, sentimentalidad
-- **Rudeza**: Masculinidad, fortaleza, resistencia
+Para analizar la calidad de la voz de marca de cualquier compañía, necesitamos un marco que guíe nuestra investigación. Para ello, retomamos los estudios de la exposición anterior, ya que ofrecen marcos mediante los cuales podemos analizar la voz de marca de forma más sistemática.
+
+A partir de los marcos de las investigaciones académicas que compartiremos a continuación, analizarás tres elementos clave de la voz de marca: la personalidad, los efectos comunicativos y la adaptación lingüística.
+
+### Dimensiones de personalidad (Toldos Romero, 2012)
+- **Éxito**: liderazgo, originalidad, seguridad, imaginación
+- **Dinamismo/vitalidad**: juventud, energía, modernidad, carisma
+- **Sofisticación**: elegancia, glamour, exclusividad
+- **Sinceridad**: honestidad, confiabilidad, autenticidad
+- **Domesticidad/emocionalidad**: orientación familiar, cercanía, sentimentalidad
+- **Rudeza**: masculinidad, fortaleza, resistencia
 - **Profesionalismo**: Competencia técnica, corporativismo, dedicación
 
-### Elementos Comunicativos (Pérez Chavarría & Rodríguez Ruiz, 2012)
-- **Aspectos afectivos**: Conexión emocional con la audiencia
-- **Aspectos culturales**: Alineación con valores y tradiciones locales
-- **Solidaridad social**: Sentido de pertenencia y comunidad
+**Fuente:** *Toldes Romero, M.P. (2012). "Dimensions of Brand Personality in Mexico", Global Journal of Business Research, 6:5.*
 
-### Adaptación Lingüística (Alonso García et al., 2013)
-- **Coherencia con origen de marca**: Local vs. global
-- **Expectativas culturales**: Uso de español vs. inglés
-- **Impacto en confianza**: Percepción de autenticidad
+### Efectos comunicativos (Pérez Chavarría & Rodríguez Ruiz, 2012)
+- **Aspectos afectivos**: conexión emocional con la audiencia
+- **Aspectos culturales**: alineación con valores y tradiciones locales
+- **Solidaridad social**: sentido de pertenencia y comunidad
+
+**Fuente:** *Pérez Chavarría, M. and Rodríguez, A.A. (2012). Comunidades de marca: otra manera de sostener conversaciones y generar relaciones públicas", Revista internacional de relaciones públicas, II:3.*
+
+### Adaptación lingüística (Alonso García et al., 2013)
+- **Coherencia con origen de marca**: local vs. global
+- **Expectativas culturales**: uso de español vs. inglés, uso de dialectos
+- **Impacto en confianza**: percepción de autenticidad
+
+**Fuente:** *Alonso García, A., González, E.M. y Chelminski, P. (2013). "The Effects of Language on Attitudes Toward Advertisements and Brands Trust in Mexico", Journal of Current Issues and Research in Advertising, 34:1.*
+
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+### 📚 Referencias académicas
+
+Las investigaciones señaladas en esta sección están disponibles aquí: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
+
+<span class="clear"></span>
+
+---
 
 ## Instrucciones del Análisis
 
@@ -119,18 +139,6 @@ Considera estas preguntas mientras lees las publicaciones de otros grupos:
 - ¿Cuáles son las dimensiones de personalidad que parecen más universales vs. más culturalmente específicas?
 - ¿Cómo influye el sector empresarial (tecnología, retail, alimentario) en las estrategias de adaptación?
 - ¿Qué competencias como traductor necesitas desarrollar para manejar estas adaptaciones efectivamente?
-
-## Referencias
-
-Los conceptos teóricos utilizados en esta actividad provienen de:
-
-- **Toldos Romero, M. P.** (2012). Dimensiones de personalidad de marca en México. *Global Journal of Business Research*, 6(5), 35-47.
-
-- **Pérez Chavarría, M., & Rodríguez Ruiz, A. A.** (2012). Comunidades de marca: otra manera de sostener conversaciones y generar relaciones públicas. *Revista Internacional de Relaciones Públicas*, 2(3), 175-192.
-
-- **Alonso García, N., Chelminski, P., & González Hernández, E.** (2013). The effects of language on attitudes toward advertisements and brands trust in Mexico. *Journal of Current Issues & Research in Advertising*, 34(1), 77-92.
-
-📚 **Acceso completo a las investigaciones**: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
 
 ---
 
