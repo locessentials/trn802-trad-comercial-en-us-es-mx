@@ -104,9 +104,9 @@ Quienes trabajan en el comercio internacional deben ser plenamente conscientes d
 - **Daños reputacionales** para empresas y traductores
 - **Responsabilidad civil** del traductor bajo las leyes de negligencia profesional
 
-### Lectura e investigación: "Caveat Translator"
-
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+### Lectura e investigación: "Caveat Translator"
 
 Lee el artículo de Jody Byrne en inglés directamente aquí: **[Caveat Translator: Understanding the Legal Consequences of Errors in Professional Translation](https://www.jostrans.org/article/view/7291/6601)**.
 
