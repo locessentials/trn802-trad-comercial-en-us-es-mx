@@ -19,22 +19,22 @@ Estas competencias técnicas te proporcionan una base sólida para trabajar como
 - **Manejo de conceptos económicos** fundamentales para la traducción especializada
 
 ### Traducción de comunicaciones internas
-- **Políticas empresariales**: Mantenimiento del registro formal y coherencia institucional
-- **Correos electrónicos corporativos**: Adaptación del tono profesional apropiado
-- **Memorandos e informes**: Preservación de la estructura organizacional y claridad informativa
-- **Presentaciones corporativas**: Traducción que mantiene impacto comunicativo
+- **Políticas empresariales**: mantenimiento del registro formal y coherencia institucional
+- **Correos electrónicos corporativos**: adaptación del tono profesional apropiado
+- **Memorandos e informes**: preservación de la estructura organizacional y claridad informativa
+- **Presentaciones corporativas**: traducción que mantiene impacto comunicativo
 
 ### Documentación legal y comercial
-- **Contratos comerciales**: Manejo de terminología jurídica bilingüe y convenciones textuales
-- **Correspondencia con proveedores**: Coherencia terminológica y adaptación de voz organizacional
-- **Documentación técnica**: Aplicación de principios de lenguaje claro y adaptación cultural
-- **Servicio al cliente**: Comunicaciones que consideran expectativas culturales diferenciadas
+- **Contratos comerciales**: manejo de terminología jurídica bilingüe y convenciones textuales
+- **Correspondencia con proveedores**: coherencia terminológica y adaptación de voz organizacional
+- **Documentación técnica**: aplicación de principios de lenguaje claro y adaptación cultural
+- **Servicio al cliente**: comunicaciones que consideran expectativas culturales diferenciadas
 
 ### Competencias técnicas avanzadas
-- **Gestión terminológica**: Elaboración de glosarios especializados y fichas terminológicas
-- **Análisis morfosintáctico**: Resolución de problemas estructurales inglés-español
-- **Coherencia textual**: Mantenimiento de registro y estilo según tipo de documento
-- **Adaptación cultural**: Consideración de diferencias en expectativas y convenciones
+- **Gestión terminológica**: elaboración de glosarios especializados y fichas terminológicas
+- **Análisis morfosintáctico**: resolución de problemas estructurales inglés-español
+- **Coherencia textual**: mantenimiento de registro y estilo según tipo de documento
+- **Adaptación cultural**: consideración de diferencias en expectativas y convenciones
 
 ## Conclusiones principales
 

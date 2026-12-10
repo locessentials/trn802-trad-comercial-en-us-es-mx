@@ -160,4 +160,3 @@ Copia el contenido descargado y prueba estos prompts:
 ---
 
 **Próxima actividad**: [Ejercicios de buyer personas](ejercicios-buyer-personas.md) donde aplicarás metodologías empresariales para crear perfiles detallados de audiencia.
- 

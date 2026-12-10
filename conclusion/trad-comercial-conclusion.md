@@ -22,7 +22,7 @@ Comenzaste este curso dominando los fundamentos conceptuales que guían toda tra
 - **Identificación del propósito comunicativo** como factor determinante en estrategias traductoras
 - **Competencias de investigación corporativa** para contextualizar proyectos de traducción
 
-**Logro clave:** Aprendiste que la traducción comercial y publicitaria exitosa requiere mucho más que competencia lingüística—requiere comprensión estratégica de marcas, audiencias y objetivos comunicativos empresariales.
+**Logro clave:** aprendiste que la traducción comercial y publicitaria exitosa requiere mucho más que competencia lingüística—requiere comprensión estratégica de marcas, audiencias y objetivos comunicativos empresariales.
 
 ### Unidad 2: comunicaciones informativas - dominando la precisión profesional
 Tu segunda unidad te sumergió en el mundo de las comunicaciones empresariales informativas, desarrollando competencia en:
@@ -33,7 +33,7 @@ Tu segunda unidad te sumergió en el mundo de las comunicaciones empresariales i
 - **Adaptación de correspondencia con proveedores** para diferentes contextos empresariales
 - **Traducción de documentación técnica** con enfoque en claridad y usabilidad
 
-**Logro clave:** Ganaste confianza manejando textos comerciales complejos donde la precisión terminológica y la coherencia estilística son fundamentales para el éxito empresarial.
+**Logro clave:** ganaste confianza manejando textos comerciales complejos donde la precisión terminológica y la coherencia estilística son fundamentales para el éxito empresarial.
 
 ### Unidad 3: comunicaciones publicitarias - el arte de la transcreación
 La tercera unidad te desafió a dominar la transcreación, llevando tu trabajo más allá de la traducción hacia la recreación creativa y culturalmente sensible. Tus logros incluyen:
@@ -44,7 +44,7 @@ La tercera unidad te desafió a dominar la transcreación, llevando tu trabajo m
 - **Transcreación de eslóganes y lemas** manteniendo impacto persuasivo y resonancia cultural
 - **Desarrollo de contenido para email marketing** con progresión estratégica de campañas
 
-**Logro clave:** Desarrollaste la capacidad de recrear mensajes publicitarios que no solo comunican información, sino que persuaden y conectan emocionalmente con audiencias específicas mientras mantienen la esencia de la marca.
+**Logro clave:** desarrollaste la capacidad de recrear mensajes publicitarios que no solo comunican información, sino que persuaden y conectan emocionalmente con audiencias específicas mientras mantienen la esencia de la marca.
 
 ### Unidad 4: conclusiones y proyectos finales - integración y evaluación profesional
 Tu unidad final consolidó tu aprendizaje a través de proyectos integradores y desarrollo de habilidades de evaluación:
@@ -55,7 +55,7 @@ Tu unidad final consolidó tu aprendizaje a través de proyectos integradores y 
 - **Reflexión crítica** sobre metodologías y procesos de traducción especializada
 - **Integración de conocimientos** sobre traducción informativa y publicitaria
 
-**Logro clave:** Aprendiste que la excelencia profesional requiere no solo habilidades traductoras, sino también capacidad de evaluar, dar retroalimentación constructiva y reflexionar críticamente sobre tu propio trabajo.
+**Logro clave:** aprendiste que la excelencia profesional requiere no solo habilidades traductoras, sino también capacidad de evaluar, dar retroalimentación constructiva y reflexionar críticamente sobre tu propio trabajo.
 
 ---
 

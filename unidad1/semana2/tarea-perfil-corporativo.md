@@ -48,7 +48,7 @@ El reporte debe empezar con **una introducción ejecutiva de no más que un pár
 
 ### 3. Análisis de voz de marca (1 página)
 
-Desarrolla y perfecciona el análisis iniciado en la actividad [Ejemplos de Voz de Marca](ejemplos-voz-de-marca.md):
+Desarrolla y perfecciona el análisis iniciado en la actividad [Ejemplos de voz de marca](ejemplos-voz-de-marca.md):
 
 #### Contenido requerido:
 - **Tabla o infográfico de análisis completada y mejorada** con elementos observados en Estados Unidos vs. México

@@ -20,22 +20,22 @@ Este dominio de la transcreación publicitaria representa una competencia altame
 - **Dominio del concepto de transcreación** como recreación cultural y emocional
 
 ### Adaptación por medios y formatos
-- **Publicidad impresa**: Transcreación de folletos y material promocional considerando aspectos culturales
-- **Marketing digital**: Adaptación de contenidos web con optimización SEO y restricciones de formato
-- **Redes sociales**: Transcreación de campañas digitales con hashtags y elementos interactivos
-- **Email marketing**: Adaptación de boletines y correos promocionales manteniendo coherencia de campaña
+- **Publicidad impresa**: transcreación de folletos y material promocional considerando aspectos culturales
+- **Marketing digital**: adaptación de contenidos web con optimización SEO y restricciones de formato
+- **Redes sociales**: transcreación de campañas digitales con hashtags y elementos interactivos
+- **Email marketing**: adaptación de boletines y correos promocionales manteniendo coherencia de campaña
 
 ### Transcreación creativa especializada
-- **Eslóganes y lemas**: Recreación cultural de textos altamente creativos usando recursos retóricos
-- **Metáforas lexicalizadas**: Adaptación de referencias culturales y expresiones idiomáticas
-- **Restricciones de espacio**: Manejo de limitaciones de formato manteniendo impacto persuasivo
-- **Análisis del discurso persuasivo**: Comprensión de funciones expresiva y apelativa
+- **Eslóganes y lemas**: recreación cultural de textos altamente creativos usando recursos retóricos
+- **Metáforas lexicalizadas**: adaptación de referencias culturales y expresiones idiomáticas
+- **Restricciones de espacio**: manejo de limitaciones de formato manteniendo impacto persuasivo
+- **Análisis del discurso persuasivo**: comprensión de funciones expresiva y apelativa
 
 ### Aspectos técnicos y culturales
-- **Giro cultural**: Aplicación de adaptaciones profundas para relevancia cultural
-- **Anglicismos de frecuencia**: Manejo estratégico de préstamos lingüísticos
-- **Traducción de realias**: Adaptación de referencias culturales específicas
-- **Aspectos morfosintácticos**: Uso de construcciones verbales para efectividad persuasiva
+- **Giro cultural**: aplicación de adaptaciones profundas para relevancia cultural
+- **Anglicismos de frecuencia**: manejo estratégico de préstamos lingüísticos
+- **Traducción de realias**: adaptación de referencias culturales específicas
+- **Aspectos morfosintácticos**: uso de construcciones verbales para efectividad persuasiva
 
 ## Conclusiones principales
 
@@ -54,7 +54,7 @@ Considera estas preguntas mientras continúas desarrollando tu especialización:
 3. **Recursos retóricos:** ¿cuáles son tus fortalezas y áreas de mejora en el uso de recursos creativos en español?
 4. **Integración profesional:** ¿cómo aplicarás estas competencias en tu desarrollo profesional futuro?
 
-## Mirando Hacia Adelante
+## Mirando hacia adelante
 
 Tu dominio de la transcreación publicitaria te prepara para la Unidad 4, donde integrarás todas las competencias del curso en proyectos finales que demuestren tu capacidad para manejar tanto comunicaciones informativas como publicitarias. Las habilidades creativas y culturales que has desarrollado serán fundamentales para crear un portafolio profesional que demuestre tu versatilidad como traductor especializado en comunicaciones empresariales.
 
@@ -73,4 +73,4 @@ Copia la conclusión descargada y prueba estos prompts:
 
 ---
 
-**¿Todo listo para la integración final?** Continúa con la [Unidad 4: Conclusiones y proyectos finales](../unidad4/unidad4-resumen.md) para demostrar el dominio completo de todas las competencias del curso en proyectos profesionales integradores.
+**¿Todo listo para la integración final?** Continúa con la [Unidad 4: conclusiones y proyectos finales](../unidad4/unidad4-resumen.md) para demostrar el dominio completo de todas las competencias del curso en proyectos profesionales integradores.

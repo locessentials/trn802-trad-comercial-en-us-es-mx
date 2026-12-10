@@ -8,7 +8,7 @@ nav_order: 3
 
 # Ejercicios de buyer personas
 
-**Tiempo estimado**: 1 hora
+**Tiempo estimado**: 45 minutos
 
 **Modalidad**: actividad en grupos pequeños
 
