@@ -128,12 +128,12 @@ Un traductor especializado debe dominar estos conceptos para tomar decisiones es
 Los conceptos que acabamos de explorar se pondrán en práctica inmediatamente a través de dos ejercicios diseñados para desarrollar tus habilidades analíticas y prepararte para la tarea de esta semana:
 
 - **Próxima actividad: análisis de voz de marca**: En [Ejemplos de voz de marca](ejemplos-voz-de-marca.md), analizarás empresas estadounidenses con personalidades corporativas distintivas, identificando cómo se manifiesta su voz en diferentes tipos de comunicación.
-- **Segunda Actividad: Creación de Buyer Personas**: En [Ejercicios de buyer personas](ejercicios-buyer-personas.md), utilizarás los recursos de HubSpot para crear perfiles detallados de audiencia, considerando tanto las mejores prácticas como las críticas éticas.
-- **Tarea de la Semana: Perfil Corporativo**: Tu [Tarea: perfil corporativo](tarea-perfil-corporativo.md) integrará ambos conceptos, requiriendo que selecciones una empresa y desarrolles un análisis comprehensivo de su voz de marca y un buyer persona primario para sus materiales comunicativos.
+- **Segunda actividad: creación de buyer personas**: En [Ejercicios de buyer personas](ejercicios-buyer-personas.md), utilizarás los recursos de HubSpot para crear perfiles detallados de audiencia, considerando tanto las mejores prácticas como las críticas éticas.
+- **Tarea de la semana: perfil corporativo**: Tu [Tarea: perfil corporativo](tarea-perfil-corporativo.md) integrará ambos conceptos, requiriendo que selecciones una empresa y desarrolles un análisis comprehensivo de su voz de marca y un buyer persona primario para sus materiales comunicativos.
 
+---
 
-
-## Reflexión
+## Reflexión al completar las actividades
 
 Mientras avanzas en las actividades, considera:
 
@@ -157,4 +157,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Ejemplos de Voz de Marca](ejemplos-voz-de-marca.md) donde analizarás empresas reales para identificar patrones en la personalidad corporativa.
+**Próxima actividad**: [Ejemplos de voz de marca](ejemplos-voz-de-marca.md) donde analizarás empresas reales para identificar patrones en la personalidad corporativa.
