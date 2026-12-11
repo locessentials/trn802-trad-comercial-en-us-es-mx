@@ -32,7 +32,7 @@ Al completar este análisis comparativo, podrás:
 
 Para esta actividad, examinarás dos versiones de un acuerdo de servicios independientes: **la versión original en inglés** (es decir, el contrato estadounidense estándar) y **la versión adaptada en español** (la traducción mexicana del documento).
 
-**[Accede a los documentos](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana4/referencias)**.
+**[Accede a los documentos](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana4/referencias)**
 
 <span class="clear"></span>
 

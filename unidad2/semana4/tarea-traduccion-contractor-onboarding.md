@@ -6,59 +6,53 @@ grand_parent: Unidad 2
 nav_order: 3
 ---
 
-# Tarea: Traducción de Contractor Onboarding
-
-## Descripción del proyecto
-
-Después de haber firmado todos los acuerdos necesarios (ICAs, NDAs y sus equivalentes en español), ahora un contratista está siendo incorporado a un equipo para realizar trabajo de revisión de calidad de medio tiempo de contenido que ha sido traducido/localizado. El primer documento de capacitación que encuentran es la "Introduction to Quality Reviews". Traducirás este documento para que nuevos contratistas comprendan las expectativas generales sobre su trabajo en equipos internacionales de localización.
+# Tarea: traducción de contractor onboarding
 
 **Valor**: 3 puntos
 
 **Modalidad**: trabajo individual o en equipo
 
-## Preparación para el proyecto
+Después de haber firmado todos los acuerdos necesarios (ICAs, NDAs y sus equivalentes en español), ahora un contratista está siendo incorporado a un equipo para realizar trabajo de revisión de calidad de medio tiempo de contenido que ha sido traducido/localizado. El primer documento de capacitación que encuentra es la "Introduction to Quality Reviews". Traducirás este documento para que nuevos contratistas comprendan las expectativas generales sobre su trabajo en equipos internacionales de localización.
+
+---
+
+## El proyecto de traducción
 
 ### Organización grupal
-- **Tamaño sugerido:** 2 o 3 personas
-- **Asignación:** Asignen roles teniendo en cuenta sus fortalezas y dando la oportunidad de practicar en roles nuevos (investigación terminológica, traducción, revisión)
+- **Tamaño sugerido:** 2 o 3 personas (se puede trabajar individualmente también)
+- **Asignación:** asignen roles teniendo en cuenta sus fortalezas y dando la oportunidad de practicar en roles nuevos (investigación terminológica, traducción, revisión)
 
-### Documentos para Revisar
-
-Para esta actividad, examinarás dos versiones de un acuerdo de servicios independientes:
-1. **Versión original en inglés** - contrato estadounidense estándar
-2. **Versión adaptada en español** - versión mexicana del mismo documento
-
-**[Accede a los documentos](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana4/referencias)**.
-
-<span class="clear"></span>
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
 ### Archivo para traducir
 
 **Descarga el archivo** [intro-to-quality-reviews.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/intro-to-quality-reviews.md) para trabajar con una copia local
 
+<span class="clear"></span>
+
 #### Instrucciones de formato
 
-- **Mantén el formato** markdown original en tu traducción
+- **Mantén el formato** [markdown original](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) en tu traducción
 - **Conserva la estructura** de encabezados, listas y tablas
 - **Adapta únicamente el contenido textual**, manteniendo todos los elementos de formato
 
-## Proceso del proyecto
+### Proceso del proyecto
 
-**Nota importante:** Durante todo el proceso, registren su tiempo dedicado y vayan recopilando terminología especializada que encuentren. Esta información será necesaria para completar la tabla de tiempo y el glosario que incluirán en su reflexión final.
+**Nota importante:** durante todo el proceso, registren su tiempo dedicado y vayan recopilando terminología especializada que encuentren. Esta información será necesaria para completar la tabla de tiempo y el glosario que incluirán en su reflexión final.
 
-### Fase 1: Análisis colaborativo del texto fuente
-1. **Revisión grupal:** Analicen juntos el contenido de "Introduction to Quality Reviews"
-2. **Identificación de desafíos:** Detecten elementos terminológicos especializados de la industria de localización
-3. **Planificación estratégica:** Acuerden enfoques para términos técnicos específicos (quality reviews, workflows, rework, etc.)
+### Fase 1: análisis colaborativo del texto fuente
+1. **Revisión grupal:** analicen juntos el contenido de "Introduction to Quality Reviews"
+2. **Identificación de desafíos:** detecten elementos terminológicos especializados de la industria de localización
+3. **Planificación estratégica:** acuerden enfoques para términos técnicos específicos (quality reviews, workflows, rework, etc.)
 
-```
-NOTA IMPORTANTE PARA LA TRADUCCIÓN DE CONCEPTOS ESPECIALIZADOS: Para estudiantes de traducción,
-el campo de trabajo profesional en servicios lingüísticos al que se refiere este contenido puede
-parecer bastante fácil de traducir. Sin embargo, el contenido hace referencia a conceptos muy
-amplios y ambiguos, como "accuracy, consistency, and completeness", y al traducir estos conceptos
-al español hay que tener en mente cómo se relacionan con conceptos importantes no mencionados
-en este documento (cohesion, coherence), para nombrar todo de una manera complementaria.
-```
+> NOTA IMPORTANTE PARA LA TRADUCCIÓN DE CONCEPTOS ESPECIALIZADOS
+>
+> Para estudiantes de traducción, el campo de trabajo profesional en servicios lingüísticos 
+> al que se refiere este contenido puede parecer bastante fácil de traducir. Sin embargo, 
+> el contenido hace referencia a conceptos muy amplios y ambiguos, como "accuracy, consistency, 
+> and completeness", y al traducir estos conceptos al español hay que tener en mente cómo se
+> relacionan con conceptos importantes no mencionados en el documento (como "cohesion" y 
+>"coherence"), para nombrar todo de una manera complementaria.
 
 ### Fase 2: Traducción colaborativa
 1. **Investigación terminológica:** Investiguen términos especializados de control de calidad en traducción y localización
