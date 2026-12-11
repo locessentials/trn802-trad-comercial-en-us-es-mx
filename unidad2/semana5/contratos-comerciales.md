@@ -10,15 +10,23 @@ nav_order: 1
 
 Esta lección introduce los fundamentos de la traducción de contratos comerciales, explorando las complejidades terminológicas, tipologías textuales y convenciones específicas que caracterizan estos documentos. Comprenderás los desafíos únicos que presenta este tipo de traducción especializada y las competencias necesarias para abordarla profesionalmente.
 
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+**📚 Referencias para la lección**
+
+Las investigaciones señaladas en esta lección están disponibles aquí: [semana5/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana5/referencias)
+
+<span class="clear"></span>
+
 ## La complejidad terminológica en contratos
 
-La traducción de contratos comerciales requiere una precisión extraordinaria, ya que incluso términos aparentemente básicos presentan complejidades significativas. Como demuestra el estudio de Julia Lobato Patricio (2007) sobre la traducción jurídica de *contract*, *agreement* y *treaty*, diferentes organizaciones institucionales conceptualizan estas ideas de manera distinta en sus tesauros, creando desafíos considerables para traductores que buscan equivalencias precisas. Su análisis revela que términos que parecen intercambiables en uso cotidiano tienen implicaciones legales y comerciales específicas que varían según el contexto institucional, lo que subraya la necesidad de comprender no solo las equivalencias lingüísticas, sino también las diferencias conceptuales y legales que cada término conlleva en diferentes marcos jurídicos.
+La traducción de contratos comerciales requiere una precisión extraordinaria, ya que incluso términos aparentemente básicos presentan complejidades significativas. Como demuestra el estudio de **Julia Lobato Patricio (2007)** sobre la traducción jurídica de *contract*, *agreement* y *treaty*, diferentes organizaciones institucionales conceptualizan estas ideas de manera distinta en sus tesauros, creando desafíos considerables para traductores que buscan equivalencias precisas. Su análisis revela que términos que parecen intercambiables en uso cotidiano tienen implicaciones legales y comerciales específicas que varían según el contexto institucional, lo que subraya la necesidad de comprender no solo las equivalencias lingüísticas, sino también las diferencias conceptuales y legales que cada término conlleva en diferentes marcos jurídicos.
 
 **Lectura completa disponible**: [Terminología y tesauros: la traducción jurídica de contract, agreement y treaty](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/LobatoPatricio_TraducciónDeContract-Agreement-Treaty_2007.pdf)
 
 ## Tipología de Documentos Comerciales
 
-Según la investigación de Socorro Trujillo (2016), los textos comerciales pueden clasificarse en categorías específicas que determinan diferentes enfoques de traducción:
+Según la investigación de **Socorro Trujillo (2016)**, los textos comerciales pueden clasificarse en categorías específicas que determinan diferentes enfoques de traducción:
 
 | Categoría | Descripción |
 | --------- | --------- |
@@ -75,7 +83,7 @@ Como escribe Socorro Trujillo, los contratos comerciales presentan una naturalez
 
 ### Intertextualidad Manifiesta
 
-Los contratos comerciales también se caracterizan por la **intertextualidad** (Kristeva 1969), estableciendo relaciones directas con textos legales anteriores, marcos regulatorios y otros documentos contractuales. Esta característica requiere que traductores reconozcan y mantengan estas conexiones textuales en el idioma meta.
+Los contratos comerciales también se caracterizan por la **intertextualidad** **(Kristeva 1969)**, estableciendo relaciones directas con textos legales anteriores, marcos regulatorios y otros documentos contractuales. Esta característica requiere que traductores reconozcan y mantengan estas conexiones textuales en el idioma meta.
 
 ## Desafíos de Traducción y Competencias Necesarias
 
@@ -87,7 +95,7 @@ Los contratos comerciales también se caracterizan por la **intertextualidad** (
 - **México**: Sistema de código civil escrito
 - **Implicación**: Conceptos legales pueden no tener equivalencias directas
 
-Lee el resumen y la introducción del capítulo "[Families of Law](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/Dammer_Albaneses_FamiliesOfLaw_2005.pdf)" de Dammer y Albanese (2005) para que aprendas sobre los diferentes tipos de tradiciones jurídicas que existen en el mundo y que deben interactuar cuando se realizan intercambios entre dos regiones, prestando especial atención a las diferencias entre los sistemas de derecho común y derecho civil.
+Lee el resumen y la introducción del capítulo "[Families of Law](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/Dammer_Albaneses_FamiliesOfLaw_2005.pdf)" de **Dammer y Albanese (2005)** para que aprendas sobre los diferentes tipos de tradiciones jurídicas que existen en el mundo y que deben interactuar cuando se realizan intercambios entre dos regiones, prestando especial atención a las diferencias entre los sistemas de derecho común y derecho civil.
 
 #### Variaciones Regionales Terminológicas
 **Terminología comercial**

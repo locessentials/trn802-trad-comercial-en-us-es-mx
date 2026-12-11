@@ -32,9 +32,9 @@ Los **binomios contractuales** son secuencias de dos palabras de la misma catego
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-### Clasificación y traducción al español de los binomios contractuales estadounidenses
+### Clasificación y traducción de los binomios contractuales
 
-En este estudio Hernández García y Rodríguez Muñoz (2024) clasifican binomios en inglés y comparten un glosario bilingüe de binomios.
+En este estudio, Hernández García y Rodríguez Muñoz (2024) clasifican binomios en inglés y comparten un glosario bilingüe de binomios.
 
 **[Accede al estudio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/Hernandez_Rodriguez_TraduccionDeBinomiosContractualesEEUU_2024.pdf)**
 

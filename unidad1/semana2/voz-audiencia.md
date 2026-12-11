@@ -6,7 +6,7 @@ grand_parent: Unidad 1
 nav_order: 1
 ---
 
-# Voz de marca y perfiles de audiencia
+# Exposición: voz de marca y perfiles de audiencia
 
 **Tiempo estimado**: 15 minutos
 
@@ -30,9 +30,9 @@ La literatura académica raramente ofrece definiciones directas de "voz de marca
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-### 📚 Referencias académicas
+**📚 Referencias para la lección**
 
-Las investigaciones señaladas en esta sección están disponibles aquí: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
+Las investigaciones señaladas en esta lección están disponibles aquí: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
 
 <span class="clear"></span>
 
