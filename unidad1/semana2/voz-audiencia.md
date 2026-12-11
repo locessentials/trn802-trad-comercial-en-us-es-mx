@@ -151,7 +151,7 @@ Mientras avanzas en las actividades, considera:
 ---
 
 ## 📥 Descarga este contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana2/expo-voz-audiencia.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana2/voz-audiencia.md) y descárgalo.
 
 ### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
@@ -163,4 +163,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Ejemplos de voz de marca](ejemplos-voz-de-marca.md) donde analizarás empresas reales para identificar patrones en la personalidad corporativa.
+**Próxima actividad**: [Ejemplos de voz de marca](ejemplos-voz.md) donde analizarás empresas reales para identificar patrones en la personalidad corporativa.

@@ -40,7 +40,7 @@ Estudien el contrato con el que trabajarán (se abrirá la versión publicada en
 
 **Archivo fuente para traducir**
 
-**Descarga el archivo** [corn-supply-agreement.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/corn-supply-agreement.md) desde el repositorio (vista de código en GitHub) para trabajar con una copia local.
+**Descarga el archivo** [corn-supply-agreement.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/corn-supply-agreement.md) desde el repositorio en GitHub para trabajar con una copia local del código fuente.
 
 <span class="clear"></span>
 
@@ -49,34 +49,36 @@ Estudien el contrato con el que trabajarán (se abrirá la versión publicada en
 - **Grupo de 2 estudiantes**: Cada estudiante trabajará con una parte diferente (2 partes total)
 - **Grupo de 3 estudiantes**: Cada estudiante trabajará con una parte diferente (3 partes total)
 
-### 2. Identificar la Sección de Texto
+### 2. Identificar sus secciones de texto
 
-- Seleccionen una sección completa del contrato (por ejemplo: *1. Product Specifications* o *2. Delivery Terms*)
+- Cada persona traductora en el equipo necesita seleccionar la sección completa del contrato (por ejemplo: *1. Product Specifications* o *2. Delivery Terms*) con la que trabajará para esta tarea
 - Expliquen por qué eligieron esa sección específica (qué la hace interesante o desafiante desde el punto de vista de la traducción)
 
-### 3. Análisis Terminológico
+### 3. Análisis terminológico
 
-Identifiquen al menos 1 término en la sección, investiguen el término y encuentren el equivalente en español.
+Identifiquen al menos 1 término en su sección, investiguen el término y encuentren el equivalente en español.
 
 **Formato requerido para esta sección**:
 
-| Término en Inglés | Equivalentes Potenciales en Español | Equivalente Seleccionado | Por Qué se Seleccionó Este Equivalente | Fuentes Consultadas para Llegar a la Decisión |
+| Término en inglés | Equivalentes potenciales en español | Equivalente seleccionado | Por qué se seleccionó este equivalente | Fuentes consultadas para llegar a la decisión |
 |---|---|---|---|---|
-| [término] | [opciones encontradas] | [decisión final] | [justificación] | [recursos utilizados] |
+| Término | Opciones encontradas | Decisión final | Justificación | Recursos utilizados |
 
-### 4. Producir la Traducción
+### 4. Producir la traducción
 
-Proporcionen la traducción meta a la que llegaron para la sección completa.
+Proporcionen la traducción meta a la que llegaron para su sección completa.
 
-### 5. Explicar la Toma de Decisiones de Traducción
+### 5. Explicar la toma de decisiones de traducción
 
 ¿Qué desafíos de traducción presentó la sección y cómo los superaron? Compartan las fuentes que siguieron para guiar su trabajo.
 
-## Formato del Entregable
+---
 
-Estructuren su trabajo como un informe con las siguientes secciones:
+## Formato del entregable
 
-### 1. Información Administrativa
+Estructuren su trabajo como un informe con las siguientes secciones.
+
+### 1. Información administrativa
 
 - Título del trabajo
 - Nombre(s) de estudiante(s)
@@ -99,13 +101,22 @@ Cada estudiante del grupo debe contribuir con una sección de análisis para la 
 
 ### 5. Fuentes Consultadas
 
-Incluyan todas las fuentes que consultaron al realizar su análisis.
+Incluyan todas las fuentes que consultaron al realizar su análisis en formato APA.
 
-## Criterios de Evaluación
+### Entregables
 
-### Sistema de Puntuación
+- **Individual**: `Apellidos_Contrato-Comercial.docx`
+  - Ejemplo: `Brandt_ContratoComercial.docx`
+- **Equipos**: `Apellidos1_Apellidos2_ContratoComercial.docx`
+  - Ejemplo: `Brandt_RodríguezMorales_ContratoComercial.docx`
 
-| **Criterio** | **Puntos** | **Descripción** |
+---
+
+## Criterios de evaluación
+
+### Evaluación del examen
+
+| **Criterio** | **Puntos disponibles** | **Descripción** |
 |---|---|---|
 | **Sección de texto por estudiante** | 2 | Investigación exhaustiva de terminología con justificación sólida |
 | **Análisis terminológico por estudiante** | 2 | Investigación exhaustiva de terminología con justificación sólida |
@@ -114,14 +125,9 @@ Incluyan todas las fuentes que consultaron al realizar su análisis.
 | **Presentación profesional** | 2 | Organización clara, introducción, conclusiones y formato correcto |
 | **Total** | **10** | |
 
-## Entregables
+---
 
-- **Individual**: Apellidos_Analisis-Contrato-Comercial.docx
-  - Ejemplo: Brandt_ContratoComercial.docx
-- **Equipos**: Apellidos1_Apellidos2_ContratoComercial.docx
-  - Ejemplo: Brandt_RodríguezMorales_ContratoComercial.docx
-
-## Preguntas Frecuentes
+## Preguntas frecuentes
 
 - **¿Puedo usar recursos en línea como DeepL para verificar?** Sí, pero documenta todas las fuentes consultadas y explica por qué elegiste una traducción sobre otra.
 - **¿Qué hago si encuentro términos contradictorios en diferentes fuentes?** Excelente - documenta esta situación en tu análisis y explica cómo resolviste la contradicción.
@@ -129,33 +135,35 @@ Incluyan todas las fuentes que consultaron al realizar su análisis.
 - **¿Cómo me organizo para el trabajo en equipo?** Cada estudiante debe contribuir con un análisis completo de su sección. Pueden colaborar en introducción, conclusiones y formato final.
 - **¿Las fuentes deben ser académicas?** No necesariamente. Fuentes institucionales, gubernamentales y profesionales especializadas son apropiadas y a menudo más actualizadas.
 
-## Consejos para el Éxito
+---
 
-### Trabajo en Equipo
+## Consejos para el éxito
+
+### Trabajo en equipo
 - **Dividan el trabajo equitativamente** - cada estudiante contribuye un análisis completo
 - **Mantengan comunicación constante** para asegurar coherencia
 - **Revisen el trabajo del grupo** - todas las personas son responsables de la calidad final
 
-### Errores Comunes a Evitar
-- **No subestimar la investigación terminológica** - dedica tiempo suficiente
-- **Evitar traducciones literales** sin considerar convenciones del género
-- **No omitir justificaciones** - siempre explica por qué elegiste una opción
-- **Para equipos**: Evitar inconsistencias de formato o enfoque entre análisis
-
-### Investigación Efectiva
+### Investigación efectiva
 - **Comienza con fuentes oficiales** (gobiernos, organizaciones internacionales)
 - **Verifica consistencia** comparando definiciones de múltiples fuentes
 - **Documenta tu proceso** - qué buscaste, dónde, qué encontraste
 
-### Análisis Crítico
+### Análisis crítico
 - **Piensa como traductora o traductor profesional** - ¿qué dificultades enfrentarías en la práctica?
 - **Considera el contexto específico** del comercio México-Estados Unidos
 - **Evalúa implicaciones legales** cuando la precisión sea crítica
 
+### Errores comunes a evitar
+- **Subestimar la investigación terminológica** - dedica tiempo suficiente
+- **Evitar traducciones literales** sin considerar convenciones del género
+- **Omitir justificaciones** - siempre explica por qué elegiste una opción
+- **Para equipos**: evitar inconsistencias de formato o enfoque entre análisis
+
 ---
 
 ## 📥 Descarga este contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/tarea-analisis-contrato-comercial.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/tarea-contrato-comercial.md) y descárgalo.
 
 ### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

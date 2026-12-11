@@ -150,4 +150,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Análisis de acuerdos de onboarding](analisis-acuerdos-onboarding.md)
+**Próxima actividad**: [Análisis de acuerdos de onboarding](documentacion-proveedores.md)

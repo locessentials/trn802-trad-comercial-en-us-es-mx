@@ -22,6 +22,30 @@ Después de haber firmado todos los acuerdos necesarios (ICAs, NDAs y sus equiva
 - **Tamaño sugerido:** 2 o 3 personas (se puede trabajar individualmente también)
 - **Asignación:** asignen roles teniendo en cuenta sus fortalezas y dando la oportunidad de practicar en roles nuevos (investigación terminológica, traducción, revisión)
 
+### ¿Cómo funciona el archivo de traducción?
+
+Cuando abres un enlace a una página del curso, ves la **versión publicada** (ya formateada para lectura en el navegador) del contenido. Detrás de esa vista está el **código fuente en Markdown**, un formato de texto plano con marcas ligeras (como `#` para títulos o `**` para negritas) que indica cómo debe verse el texto al publicarse. Al traducir, trabajarás sobre ese **archivo Markdown de origen** (el «detrás de escena» o *backend* del documento).
+
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+**Archivo fuente en Markdown para traducir**
+
+**Descarga el archivo** [intro-to-quality-reviews.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/intro-to-quality-reviews.md) desde el repositorio en GitHub para trabajar con una copia local del código fuente.
+
+<span class="clear"></span>
+
+### Instrucciones de formato
+
+- **Mantén el formato** [markdown original](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) en tu traducción.
+- **Conserva la estructura** de encabezados, listas y tablas.
+- **Adapta únicamente el contenido textual**, manteniendo todos los elementos de formato.
+
+## El proyecto de traducción
+
+### Organización grupal
+- **Tamaño sugerido:** 2 o 3 personas (se puede trabajar individualmente también)
+- **Asignación:** asignen roles teniendo en cuenta sus fortalezas y dando la oportunidad de practicar en roles nuevos (investigación terminológica, traducción, revisión)
+
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
 **Archivo para traducir**
@@ -155,7 +179,7 @@ Considerando tus puntuaciones de correspondencia y legibilidad, puedes determina
 ---
 
 ## 📥 Descarga este contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/tarea-traduccion-contractor-onboarding.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/tarea-contractor-onboarding.md) y descárgalo.
 
 ### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts para preparación grupal:

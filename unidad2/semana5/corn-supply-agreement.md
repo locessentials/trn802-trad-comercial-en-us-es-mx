@@ -76,12 +76,10 @@ Date: January 15, 2025<br>
 
 ## Source Attribution
 
-**Subject Field Selection:** This subject field of this text was selected based on students' interest in the fact that Mexico imports so much of its corn from the United States. We discovered this fact when doing the subject field survey activity in week 3 in our fall 2026 rendition of this class at UIC, Mexico City.
+**Note**: This is an educational document created for translation practice. It should not be used for actual commercial purposes.
 
 **Contract Adaptation**: This educational contract is adapted from the Ethanol Supply Agreement between VeraSun Energy Corporation and Cargill, Incorporated, filed with the SEC on August 11, 2006. The original agreement has been substantially modified for educational purposes, changing the commodity from ethanol to corn and updating terms to reflect current market conditions and regulatory environment.
 
 **Sources Consulted**:
 - [Original SEC Filing - VeraSun Energy Corp Ethanol Supply Agreement](https://www.sec.gov/Archives/edgar/data/1370183/000119312506191648/dex109.htm)
 - [AP News: "US wins trade dispute with Mexico over genetically modified corn"](https://apnews.com/article/us-mexico-gm-corn-trade-dispute-051270d89070b5536b6b8b6349160b74) (December 14, 2024)
-
-**Note**: This is an educational document created for translation practice. It should not be used for actual commercial purposes.
