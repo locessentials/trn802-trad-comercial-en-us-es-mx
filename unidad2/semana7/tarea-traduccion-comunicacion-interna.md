@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Tarea - Traducción de Comunicación Interna
+title: Tarea - traducción de comunicación interna
 parent: Semana 7
 grand_parent: Unidad 2
 nav_order: 3
 ---
 
-# Tarea: Traducción de Comunicación Interna
+# Tarea: traducción de comunicación interna
 
 **Valor**: 3 puntos
 

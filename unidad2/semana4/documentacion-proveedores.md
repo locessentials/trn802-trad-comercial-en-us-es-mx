@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Exposición - documentación con proveedores
+title: Documentación con proveedores
 parent: Semana 4
 grand_parent: Unidad 2
 nav_order: 1

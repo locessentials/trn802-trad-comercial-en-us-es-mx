@@ -1,16 +1,16 @@
 ---
 layout: default
-title: Presentación - Contratos Comerciales
+title: Contratos comerciales
 parent: Semana 5
 grand_parent: Unidad 2
 nav_order: 1
 ---
 
-# Presentación: Contratos Comerciales
+# Exposición: contratos comerciales
 
-Esta presentación introduce los fundamentos de la traducción de contratos comerciales, explorando las complejidades terminológicas, tipologías textuales y convenciones específicas que caracterizan estos documentos. Comprenderás los desafíos únicos que presenta este tipo de traducción especializada y las competencias necesarias para abordarla profesionalmente.
+Esta lección introduce los fundamentos de la traducción de contratos comerciales, explorando las complejidades terminológicas, tipologías textuales y convenciones específicas que caracterizan estos documentos. Comprenderás los desafíos únicos que presenta este tipo de traducción especializada y las competencias necesarias para abordarla profesionalmente.
 
-## Introducción: La Complejidad Terminológica en Contratos
+## La complejidad terminológica en contratos
 
 La traducción de contratos comerciales requiere una precisión extraordinaria, ya que incluso términos aparentemente básicos presentan complejidades significativas. Como demuestra el estudio de Julia Lobato Patricio (2007) sobre la traducción jurídica de *contract*, *agreement* y *treaty*, diferentes organizaciones institucionales conceptualizan estas ideas de manera distinta en sus tesauros, creando desafíos considerables para traductores que buscan equivalencias precisas. Su análisis revela que términos que parecen intercambiables en uso cotidiano tienen implicaciones legales y comerciales específicas que varían según el contexto institucional, lo que subraya la necesidad de comprender no solo las equivalencias lingüísticas, sino también las diferencias conceptuales y legales que cada término conlleva en diferentes marcos jurídicos.
 
@@ -125,4 +125,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Estrategias para Contratos Comerciales](estrategias-contratos-comerciales.md)
+**Próxima actividad**: [Estrategias al traducir contratos comerciales](estrategias-al-traducir.md)

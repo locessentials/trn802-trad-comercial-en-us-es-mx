@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Traducción Comercial Informativa - Síntesis
+title: Traducción comercial informativa - síntesis
 parent: Semana 8
 grand_parent: Unidad 2
 nav_order: 1
 ---
 
-# Traducción Comercial Informativa: Síntesis por Audiencia
+# Traducción comercial informativa: síntesis por audiencia
 
 **Tiempo estimado**: 30 minutos
 

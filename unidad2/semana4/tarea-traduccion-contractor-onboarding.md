@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Tarea - Traducción de Contractor Onboarding
+title: Tarea - contractor onboarding
 parent: Semana 4
 grand_parent: Unidad 2
 nav_order: 3
@@ -105,7 +105,7 @@ Después de haber firmado todos los acuerdos necesarios (ICAs, NDAs y sus equiva
 
 *Incluye un mínimo de 5-10 términos especializados*
 
-**Reflexión grupal**
+**Reflexión grupal**  
 Párrafo de 150-200 palabras que incluya:
 - **Principales desafíos** enfrentados en la traducción de terminología especializada de localización
 - **Estrategias de colaboración** más efectivas durante el proyecto

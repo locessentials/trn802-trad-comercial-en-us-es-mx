@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Tarea - Análisis de Contrato Comercial
+title: Tarea - análisis de contrato comercial
 parent: Semana 5
 grand_parent: Unidad 2
 nav_order: 3
 ---
 
-# Tarea: Análisis de Contrato Comercial (Examen Parcial 1)
+# Tarea: análisis de contrato comercial (Examen Parcial 1)
 
 **Valor**: 10 puntos 
 

@@ -28,7 +28,7 @@ Al completar este análisis comparativo, podrás:
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-### Documentos para Revisar
+### Documentos para revisar
 
 Para esta actividad, examinarás dos versiones de un acuerdo de servicios independientes: **la versión original en inglés** (es decir, el contrato estadounidense estándar) y **la versión adaptada en español** (la traducción mexicana del documento).
 

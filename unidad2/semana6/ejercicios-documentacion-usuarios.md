@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Ejercicios - Documentación para Usuarios
+title: Ejercicios - documentación para usuarios
 parent: Semana 6
 grand_parent: Unidad 2
 nav_order: 2
 ---
 
-# Ejercicios: Documentación para Usuarios
+# Ejercicios: documentación para usuarios
 
 **Tiempo estimado**: 60 minutos
 

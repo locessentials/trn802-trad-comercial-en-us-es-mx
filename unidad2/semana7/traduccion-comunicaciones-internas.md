@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Traducción de Comunicaciones Internas
+title: Traducción de comunicaciones internas
 parent: Semana 7
 grand_parent: Unidad 2
 nav_order: 2
 ---
 
-# Traducción de Comunicaciones Internas
+# Traducción de comunicaciones internas
 
 **Tiempo estimado**: 40 minutos
 

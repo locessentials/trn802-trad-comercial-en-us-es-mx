@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Tarea - Documentación para Usuarios
+title: Tarea - documentación para usuarios
 parent: Semana 6
 grand_parent: Unidad 2
 nav_order: 3
 ---
 
-# Tarea: Documentación para Usuarios
+# Tarea: documentación para usuarios
 
 **Valor**: 3 puntos
 

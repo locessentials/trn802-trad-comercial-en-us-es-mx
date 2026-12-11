@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Tarea - Traducción de Comunicado de Prensa
+title: Tarea - traducción de comunicado de prensa
 parent: Semana 8
 grand_parent: Unidad 2
 nav_order: 3
 ---
 
-# Tarea: Traducción de Comunicado de Prensa
+# Tarea: traducción de comunicado de prensa
 
 **Valor**: 3 puntos
 

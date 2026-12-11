@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Reflexión - Aplicando Marcos de la Unidad 1
+title: Reflexión - Unidad 1
 parent: Semana 8
 grand_parent: Unidad 2
 nav_order: 2
 ---
 
-# Reflexión: Aplicando Marcos de la Unidad 1
+# Reflexión: aplicando marcos de la unidad 1
 
 **Tiempo estimado**: 60 minutos
 

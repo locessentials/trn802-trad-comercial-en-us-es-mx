@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Introducción al comercio internacional
+title: Comercio internacional
 parent: Semana 3
 grand_parent: Unidad 2
 nav_order: 1
 ---
 
-# Introducción al comercio internacional
+# Exposición: comercio internacional
 
 **Tiempo estimado**: 30 minutos
 

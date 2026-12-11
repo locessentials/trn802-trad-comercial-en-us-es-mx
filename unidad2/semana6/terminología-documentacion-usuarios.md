@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Terminología y Documentación para Usuarios
+title: Terminología y documentación para usuarios
 parent: Semana 6
 grand_parent: Unidad 2
 nav_order: 1
 ---
 
-# Terminología y Documentación para Usuarios
+# Terminología y documentación para usuarios
 
 **Tiempo estimado**: 1 hora
 
