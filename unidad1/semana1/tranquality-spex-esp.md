@@ -14,7 +14,7 @@ Estas especificaciones de **[Tranquality](https://www.tranquality.info/)** será
 
 **Las especificaciones estandarizadas de Transquality**
 
-Esta recreación de las especificaciones de Tranquality también está disponible en un formato más tradicional. Accede a **[la plantilla de las especificaciones en formato Word](referencias/Tranquality_Especificaciones-Plantilla_ES-MX.zip)**.
+Esta recreación de las especificaciones de Tranquality también está disponible como una **[plantilla en formato Word](referencias/Tranquality_Especificaciones-Plantilla_ES-MX.zip)**.
 
 <span class="clear"></span>
 
@@ -121,6 +121,6 @@ La siguiente lista de parámetros está adaptada de *ASTM F2575: Guía Estándar
 
 ---
 
-**Nota:** Contenido traducido por Alaina Brandt y Adela Campos Espinosa de los Monteros.
+**Nota:** contenido traducido por Alaina Brandt y Adela Campos Espinosa de los Monteros.
 
-**Descarga este contenido:** Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana1/tranquality-spex-esp.md) y descárgalo.
+**Descarga este contenido:** encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana1/tranquality-spex-esp.md) y descárgalo.
