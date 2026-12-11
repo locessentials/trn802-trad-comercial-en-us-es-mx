@@ -48,22 +48,6 @@ La encuesta de 940 profesionales reveló datos reveladores sobre la gestión ter
 
 **Implicación:** profesionales de la traducción y localización tenemos que abogar por la gestión terminológica exitosa dentro de las empresas, tal como tenemos que abogar por la localización en general.
 
-### Propósito de la documentación para usuarios
-
-Con este entendimiento del ecosistema más amplio de gestión terminológica, ahora podemos apreciar mejor por qué la documentación para usuarios presenta desafíos tan complejos. Este tipo de documentación debe:
-
-- **Facilitar la adopción de productos** eliminando barreras lingüísticas y culturales
-- **Adaptar estructuras informativas** a convenciones culturales de organización de contenido
-- **Mantener consistencia terminológica** a través de múltiples productos, departamentos y actualizaciones
-- **Balancear precisión técnica** con usabilidad práctica
-- **Reducir costos de soporte** al proporcionar información clara y accesible
-
-### Tipos de documentación para usuarios según el estudio
-
-| **Documentación para consumidores** | **Documentación técnica especializada** |
-|-------------------------------------|-----------------------------------------|
-| - **Manuales de productos**: electrodomésticos, tecnología personal, automóviles<br>- **Guías de instalación**: software, aplicaciones móviles, equipos domésticos<br>- **Documentación de seguridad**: advertencias, precauciones, procedimientos de emergencia | - **Manuales de equipos industriales**: maquinaria, herramientas profesionales<br>- **Documentación de software empresarial**: plataformas, sistemas de gestión<br>- **Protocolos de mantenimiento**: procedimientos técnicos, especificaciones |
-
 ### Aprendizaje activa de la presentación
 
 El video ofrece muchas oportunidades de participar. Mientras repasas el contenido, anota tus respuestas a estas preguntas.
@@ -101,7 +85,7 @@ La próxima semana traducirás contenido dirigido a empleados potenciales y actu
 
 ---
 
-## Actividad: análisis de documentación para Uusuarios
+## Actividad: análisis de documentación para usuarios
 
 **Tu tarea**: encontrar y analizar un ejemplo real de documentación para usuarios.
 
