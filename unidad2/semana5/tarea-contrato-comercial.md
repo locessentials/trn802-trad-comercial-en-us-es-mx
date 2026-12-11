@@ -10,15 +10,7 @@ nav_order: 3
 
 **Valor**: 10 puntos 
 
-**Modalidad**: Trabajo individual o en equipo
-
-## Introducción
-
-Como estudiamos al analizar la traducción comercial en la semana 3, México es el mayor importador de maíz estadounidense, importando más de 25 millones de toneladas en 2024 por un valor de $5.70 mil millones, lo que representa casi el 40% del total de las exportaciones de maíz de Estados Unidos. México estableció un nuevo récord en importaciones de maíz estadounidense en el año comercial 2023/2024, comprando 23.4 millones de toneladas métricas (924 millones de bushels).
-
-**Fuentes**:
-- [US Corn Exports Data 2024-25: Top Exporters of Corn in the US](https://www.usimportdata.com/blogs/us-corn-exports-2024-25-top-exporters-data-analysis)
-- [Mexico Breaks Record For U.S. Corn Imports](https://grains.org/2024-annual-report/panels/mexico-breaks-record-for-u-s-corn-imports)
+**Modalidad**: trabajo individual o en equipo
 
 Para esta tarea, que también constituye su primer examen parcial, trabajarán con un contrato de suministro de maíz en inglés basado en un contrato de [Cargill](https://www.cargill.com.mx/es/agricultura?language=es), el mayor exportador de maíz en Estados Unidos.
 
@@ -26,11 +18,31 @@ No traducirán el contrato completo. En su lugar, trabajarán en grupos de hasta
 
 Es importante recordar que las personas solicitantes de traducción pueden volver a nosotras como traductores en cualquier momento para que expliquemos nuestras decisiones de traducción, por lo que saber hacerlo es una habilidad importante que deben desarrollar.
 
-## Actividades de la Tarea
+---
 
-### 1. Revisar el Contrato de Suministro de Maíz
+## Contexto
 
-Estudien el contrato con el que trabajarán: [corn-supply-agreement.md](corn-supply-agreement.md)
+Como estudiamos al analizar la traducción comercial en la semana 3, México es el mayor importador de maíz estadounidense, importando más de 25 millones de toneladas en 2024 por un valor de $5.70 mil millones, lo que representa casi el 40% del total de las exportaciones de maíz de Estados Unidos. México estableció un nuevo récord en importaciones de maíz estadounidense en el año comercial 2023/2024, comprando 23.4 millones de toneladas métricas (924 millones de bushels).
+
+**Fuentes**
+- [US Corn Exports Data 2024-25: Top Exporters of Corn in the US](https://www.usimportdata.com/blogs/us-corn-exports-2024-25-top-exporters-data-analysis)
+- [Mexico Breaks Record For U.S. Corn Imports](https://grains.org/2024-annual-report/panels/mexico-breaks-record-for-u-s-corn-imports)
+
+---
+
+## Actividades de la tarea
+
+### 1. Revisar el contrato de suministro de maíz
+
+Estudien el contrato con el que trabajarán (se abrirá la versión publicada en este sitio): [corn-supply-agreement.md](corn-supply-agreement.md)
+
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+**Archivo fuente para traducir**
+
+**Descarga el archivo** [corn-supply-agreement.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/corn-supply-agreement.md) desde el repositorio (vista de código en GitHub) para trabajar con una copia local.
+
+<span class="clear"></span>
 
 **Distribución del trabajo por grupo**:
 - **Grupo de 1 estudiante**: Identificará 1 parte del contrato para trabajar
