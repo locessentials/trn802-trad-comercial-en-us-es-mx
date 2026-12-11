@@ -14,13 +14,23 @@ Después de haber firmado todos los acuerdos necesarios (ICAs, NDAs y sus equiva
 
 **Valor**: 3 puntos
 
-**Modalidad**: Trabajo individual o en equipo
+**Modalidad**: trabajo individual o en equipo
 
 ## Preparación para el proyecto
 
 ### Organización grupal
 - **Tamaño sugerido:** 2 o 3 personas
 - **Asignación:** Asignen roles teniendo en cuenta sus fortalezas y dando la oportunidad de practicar en roles nuevos (investigación terminológica, traducción, revisión)
+
+### Documentos para Revisar
+
+Para esta actividad, examinarás dos versiones de un acuerdo de servicios independientes:
+1. **Versión original en inglés** - contrato estadounidense estándar
+2. **Versión adaptada en español** - versión mexicana del mismo documento
+
+**[Accede a los documentos](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana4/referencias)**.
+
+<span class="clear"></span>
 
 ### Archivo para traducir
 

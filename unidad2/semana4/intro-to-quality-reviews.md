@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Introduction to Quality Reviews
+title: Intro to Quality Reviews
 parent: Semana 4
 grand_parent: Unidad 2
 nav_order: 4
