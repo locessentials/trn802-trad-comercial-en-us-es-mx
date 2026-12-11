@@ -186,11 +186,11 @@ Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials
 
 ### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
+- "¿Cómo aseguro que estos [términos] son verdaderamente equivalentes?"
 - "Ayúdame a analizar este término comercial desde la perspectiva de un diario terminológico: [término específico]"
 - "¿Qué preguntas de investigación debería hacer sobre [término específico] para entender sus problemas de traducción?"
-- "Ayúdame a reflexionar sobre los problemas de traducción potenciales para [término específico] entre inglés y español"
-- "¿Cómo puedo documentar mi proceso de investigación terminológica de manera profesional?"
 - "Analiza las diferencias culturales y regionales que podrían afectar la traducción de [categoría de términos]"
+- "¿Cómo puedo documentar mi proceso de investigación terminológica de manera profesional?"
 
 ---
 
