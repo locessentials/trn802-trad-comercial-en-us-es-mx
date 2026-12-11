@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Terminología y documentación
+title: Documentación para usuarios
 parent: Semana 6
 grand_parent: Unidad 2
 nav_order: 1
 ---
 
-# Exposición: terminología y documentación para usuarios
+# Exposición: documentación para usuarios en el ecosistema comercial
 
 **Tiempo estimado**: 1 hora
 
@@ -14,15 +14,15 @@ nav_order: 1
 
 Esta semana exploraremos los desafíos específicos de traducir documentación para usuarios. A través del análisis de casos reales y la experiencia de profesionales de la industria, exploraremos la competencia clave de la gestión terminológica, una habilidad crucial para traducir efectivamente manuales, guías de usuario y documentación técnica que facilite la experiencia del usuario final.
 
+La **documentación para usuarios** es el conjunto de materiales informativos diseñados para ayudar a la clientela a utilizar un producto de manera efectiva después de haberlo adquirido. Antes de explorar los desafíos específicos que enfrentan las personas traductoras al trabajar con este tipo de contenido, primero examinaremos el contexto más amplio de la gestión terminológica en empresas que producen documentación técnica, ya que el uso correcto de la terminología puede determinar el éxito o el fracaso de la experiencia del usuario al utilizar productos recién adquiridos. En esta lección, este contexto más amplio queda representado por una encuesta de TEKOM y una entrevista a una Arquitecta de Contenido Global.
+
 ---
 
-## Documentación de usuarios en el ecosistema comercial
+## Gestión terminológica exitosa en empresas según TEKOM
 
-La documentación para usuarios es el conjunto de materiales informativos diseñados para ayudar a las clientelas a utilizar un producto de manera efectiva después de haberlo adquirido. Antes de explorar los desafíos específicos que enfrentan las traductoras y traductores al trabajar con este tipo de contenido, primero examinaremos el contexto más amplio de la gestión terminológica en empresas que producen documentación técnica, ya que el uso correcto de la terminología puede determinar el éxito o el fracaso de la experiencia del usuario al utilizar productos recién adquiridos.
+En 2010, TEKOM (European Association for Technical Communication) publicó la primera edición de su estudio "Successful Terminology Management in Companies" basado en una encuesta de 940 profesionales en empresas que trabajan en campos técnicos. Su estudio cubre elementos relacionados con lo que se nominan "productos de información" o los tipos de textos que se escriben para apoyar a las clientelas en su uso de un producto, como los dominios o sectores empresariales, los departamentos que contribuyen terminología, y el número de idiomas a los que las empresas típicamente traducen este contenido, además de complejidades adicionales relacionadas con la gestión terminológica para documentación de usuarios.
 
-### Gestión terminológica exitosa en empresas
-
-En la presentación "TEKOM's Study on Successful Terminology Management in Companies", Alaina Brandt resume hallazgos clave del estudio de TEKOM (European Association for Technical Communication) sobre gestión terminológica en empresas.
+En la presentación "TEKOM's Study on Successful Terminology Management in Companies", Alaina Brandt resume hallazgos clave del estudio de TEKOM sobre gestión terminológica en empresas.
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
@@ -32,11 +32,11 @@ Este video ofrece un resumen de 10 minutos de los puntos clave del estudio de TE
 
 <span class="clear"></span>
 
-En 2010, TEKOM publicó la primera edición de su estudio "Successful Terminology Management in Companies" basado en una encuesta de 940 profesionales en empresas que trabajan en campos técnicos. Su estudio cubre elementos relacionados con lo que se nominan "productos de información" o los tipos de textos que se escriben para apoyar a las clientelas en su uso de un producto, como los dominios o sectores empresariales, los departamentos que contribuyen terminología, y el número de idiomas a los que las empresas típicamente traducen este contenido, además de complejidades adicionales relacionadas con la gestión terminológica para documentación de usuarios.
+### Cita clave del estudio
 
-> **Cita clave del estudio:** "El trabajo terminológico es un requisito de la globalización. El progreso técnico siempre ha dejado su huella en el lenguaje. Para cada nuevo invento, se deben acuñar e introducir nuevas palabras y términos. Lo que es nuevo... es el ritmo cada vez mayor de los desarrollos tecnológicos y la necesidad de nuevos términos."
+> "El trabajo terminológico es un requisito de la globalización. El progreso técnico siempre ha dejado su huella en el lenguaje. Para cada nuevo invento, se deben acuñar e introducir nuevas palabras y términos. Lo que es nuevo... es el ritmo cada vez mayor de los desarrollos tecnológicos y la necesidad de nuevos términos."
 
-#### Hallazgos Clave del Estudio TEKOM
+### Hallazgo clave del estudio
 
 La encuesta de 940 profesionales reveló datos reveladores sobre la gestión terminológica.
 
@@ -48,37 +48,29 @@ La encuesta de 940 profesionales reveló datos reveladores sobre la gestión ter
 
 **Implicación:** profesionales de la traducción y localización tenemos que abogar por la gestión terminológica exitosa dentro de las empresas, tal como tenemos que abogar por la localización en general.
 
-### Documentación de Usuarios en Contexto
+### Tipos de documentación para usuarios según el estudio
 
-Con este entendimiento del ecosistema más amplio de gestión terminológica, ahora podemos apreciar mejor por qué la documentación para usuarios presenta desafíos tan complejos. Este tipo de documentación debe:
-
-- **Facilitar la adopción de productos** eliminando barreras lingüísticas y culturales
-- **Reducir costos de soporte** al proporcionar información clara y accesible
-- **Mantener consistencia terminológica** a través de múltiples productos, departamentos y actualizaciones
-- **Adaptar estructuras informativas** a convenciones culturales de organización de contenido
-- **Balancear precisión técnica** con usabilidad práctica
-
-### Tipos de Documentación para Usuarios
-
-| **Documentación para Consumidores** | **Documentación Técnica Especializada** |
+| **Documentación para consumidores** | **Documentación técnica especializada** |
 |-------------------------------------|-----------------------------------------|
-| - **Manuales de productos**: Electrodomésticos, tecnología personal, automóviles<br>- **Guías de instalación**: Software, aplicaciones móviles, equipos domésticos<br>- **Documentación de seguridad**: Advertencias, precauciones, procedimientos de emergencia | - **Manuales de equipos industriales**: Maquinaria, herramientas profesionales<br>- **Documentación de software empresarial**: Plataformas, sistemas de gestión<br>- **Protocolos de mantenimiento**: Procedimientos técnicos, especificaciones |
+| - **Manuales de productos**: electrodomésticos, tecnología personal, automóviles<br>- **Guías de instalación**: software, aplicaciones móviles, equipos domésticos<br>- **Documentación de seguridad**: advertencias, precauciones, procedimientos de emergencia | - **Manuales de equipos industriales**: maquinaria, herramientas profesionales<br>- **Documentación de software empresarial**: plataformas, sistemas de gestión<br>- **Protocolos de mantenimiento**: procedimientos técnicos, especificaciones |
+
+### Actividad: 
 
 ---
 
-## Actividad 1: Análisis de Experto - Gestión Terminológica Empresarial
+## Entrevista con Monika Aeschbacher, "She Who Names All Things NetApp"
 
-Now that we've had a chance to learn about this type of technical documentation broadly through survey results, escucharemos la experiencia de Monika Aeschbacher, Arquitecta de Contenido Global en NetApp, quien gestiona terminología para esta empresa tecnológica multinacional con más de 10,000 empleados y empleadas. 
+Ahora que hemos tenido la oportunidad de aprender sobre la gestión de terminología en de documentación técnica de manera amplia a través de los resultados de la encuesta, escucharemos la experiencia de **Monika Aeschbacher, Arquitecta de Contenido Global en NetApp**, quien gestiona terminología para esta empresa tecnológica multinacional con más de 10,000 empleadxs.
 
-Ahora que hemos tenido la oportunidad de aprender sobre la gestión de terminología en de documentación técnica de manera amplia a través de los resultados de la encuesta, escucharemos la experiencia de Monika Aeschbacher, Arquitecta de Contenido Global en NetApp, quien gestiona terminología para esta empresa tecnológica multinacional con más de 10,000 empleados y empleadas.
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-### Podcast: Interview with Monika Aeschbacher, "She Who Names All Things NetApp"
+**Postcast: entrevista con Monika Aeschbacher**
 
-> **[Reproducir entrevista en SoundCloud ↗](https://soundcloud.com/locessentials/industry-expert-qa-with-monika-aeschbacher-she-who-names-all-things-netapp-june-28-2018)** | [Transcripción Completa de la Entrevista](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/Aeschbacher_SheWhoNamesAllThingsNetApp_Transcript.md)
-> 
-> *Duración: ~30 minutos | Entrevistadora: Alaina Brandt | Entrevistada: Monika Aeschbacher, NetApp Global Content Architect*
+Esta es una conversación de 30 minutos entre Aeschbacher y su entrevistadora Alaina Brandt, dos expertas en la terminología: **[Reproducir la entrevista en SoundCloud ↗](https://soundcloud.com/locessentials/industry-expert-qa-with-monika-aeschbacher-she-who-names-all-things-netapp-june-28-2018)** \| **[Acceder a la transcripción completa de la entrevista](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/Aeschbacher_SheWhoNamesAllThingsNetApp_Transcript.md)**
 
-### Preguntas de Escucha Dirigida
+<span class="clear"></span>
+
+### Preguntas de escucha dirigida
 Mientras escuchas la entrevista, presta atención específica a estos temas relacionados con la traducción comercial:
 1. ¿Cómo describe Monika la importancia de la consistencia terminológica para los objetivos empresariales?
 2. ¿Qué departamentos y roles participan en las decisiones terminológicas según Monika?
@@ -193,7 +185,9 @@ Basándose en la entrevista y los análisis de los ejemplos, identifiquemos las 
 - Crear procesos reproducibles para proyectos similares
 - Mantener perspectiva del usuario final en decisiones de traducción
 
-## Preguntas de Reflexión
+---
+
+## Reflexión individual
 
 Mientras completas las actividades, considera:
 
@@ -205,7 +199,7 @@ Mientras completas las actividades, considera:
 ---
 
 ## 📥 Descarga este contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/terminología-documentacion-usuarios.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/documentacion-usuarios.md) y descárgalo.
 
 ### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
