@@ -36,7 +36,7 @@ El concepto de un "one pager" en un ámbito de negocios implica que una persona 
 Incluye todos estos elementos al principio del documento:
 - **Título atractivo y profesional** (ej. "Análisis de Voz de Marca y Audiencia: Estrategias de Localización para [Empresa] en el Mercado Mexicano")
 - **Fecha de elaboración**
-- **Nombres del colaboradores**
+- **Nombres de lxs colaboradores**
 - **Empresa analizada**
 - **Contexto académico**: "Preparado para Trn802: Traducción Comercial y Publicitaria (ENG-USA>ESP-MEX)"
 
@@ -162,10 +162,10 @@ Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials
 
 ### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
-- "Ayúdame a estructurar un reporte profesional sobre voz de marca para [empresa específica] dirigido a un Director de Localización"
 - "¿Cómo puedo integrar efectivamente análisis de voz de marca y buyer personas en recomendaciones accionables?"
-- "Crea un esquema detallado para mi Perfil Corporativo de [empresa] incluyendo puntos clave para cada sección"
-- "¿Qué tipo de recomendaciones estratégicas valoraría más un Director de Localización en un reporte como este?"
+- "Ayúdame a planear un reporte profesional sobre voz de marca para [empresa específica] dirigido a un director de localización"
+- "Crea un esquema general para mi perfil corporativo de [empresa] señalando puntos clave para cada sección"
+- "¿Qué tipo de recomendaciones estratégicas valoraría más un director de localización en un reporte como este?"
 - "Revisa mi análisis de [elemento específico] y sugiere mejoras para hacerlo más profesional y estratégico"
 
 ---

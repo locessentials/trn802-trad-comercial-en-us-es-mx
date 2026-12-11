@@ -8,19 +8,44 @@ nav_order: 4
 
 # Tarea: glosario de términos comerciales
 
+**Valor**: 3 puntos
+
+**Modalidad**: trabajo individual o en equipo
+
 Desarrollarás un glosario especializado de términos del comercio internacional siguiendo la metodología de diario terminológico. Este glosario debe demostrar tu comprensión de la terminología comercial especializada y tu habilidad para crear recursos terminológicos de calidad profesional que sirvan como herramienta de referencia tanto para tu propio uso como para otros traductores especializados.
 
 ---
 
+## Trabajo de terminología
 
+En esta actividad realizarás trabajo terminológico. Al comenzar, ten presente el criterio de correspondencia para cualquier par de términos que vincules en una entrada terminológica. También encontrarás enlaces a glosarios institucionales relacionados con el comercio para iniciar tu investigación.
+
+### Criterio de Correspondencia (IMPORTANTE)
+
+Cuando términos en dos idiomas se vinculan en una entrada de un glosario, deben tener una verdadera equivalencia.
+
+#### Equivalencia conceptual
+Las definiciones de los términos españoles e ingleses deben **coincidir** para que los términos se consideren correspondientes. Esto significa:
+- Misma extensión conceptual
+- Mismo nivel de especialización
+- Mismo contexto de uso profesional
+
+#### Verificación de correspondencias
+- Compara las definiciones cuidadosamente
+- Consulta múltiples fuentes para confirmar equivalencias
+- Documenta cualquier diferencia conceptual en las notas
+
+**Puedes tener entradas que no tengan términos correspondientes cuando haya un concepto importante en un idioma que no tenga un equivalente exacto en el otro idioma. Sí es así, no te preocupes, está bien.**
+
+### Recursos Terminológicos Recomendados
+
+- **WIPO Pearl - Organización Mundial de la Propiedad Intelectual:** [www.wipo.int/reference/en/wipopearl/](https://www.wipo.int/reference/en/wipopearl/)
+- **Banco Mundial - Glosario:** [datatopics.worldbank.org/consumption/glosario](https://datatopics.worldbank.org/consumption/glosario)
+- **OMC - Glosario de Términos Comerciales:** [www.wto.org/english/thewto_e/glossary_e/glossary_e.htm](https://www.wto.org/english/thewto_e/glossary_e/glossary_e.htm)
 
 ---
 
 ## Especificaciones para el proyecto
-
-**Valor**: 3 puntos
-
-**Modalidad**: trabajo individual o en equipo
 
 ### Modalidades de trabajo
 
@@ -32,6 +57,10 @@ Desarrollarás un glosario especializado de términos del comercio internacional
 - **Un término especializado por estudiante** (2 términos para equipo de 2, 3 términos para equipo de 3)
 - **Responsabilidad compartida** por el reporte profesional
 
+### Selección del término especializado
+
+Elige **un término especializado** del comercio internacional que haya surgido en las lecciones o lecturas de esta semana. Ejemplos: conceptos vinculados con el **Sistema armonizado** o los **Incoterms**, o de los documentos analizados en clase (**contrato de compraventa internacional**, **factura comercial de exportación**, **conocimiento de embarque** o **certificado de origen**). Prioriza un término relevante para el comercio internacional que te resulte desafiante o genere dudas reales de equivalencia o precisión.
+
 ### Información terminológica en el glosario
 
 Cada entrada del glosario debe unir la información terminológica requirida para un concepto especial y los nombres que se utiliza para denominar este concepto en los idiomas del glosario. Para los propósitos de este proyecto, cada entrada debe incluir:
@@ -40,15 +69,15 @@ Cada entrada del glosario debe unir la información terminológica requirida par
 - **Término en inglés**
 - **Término en español**
 - **Término en francés (o algún otro idioma)** (opcional)
-- **Campo temático**: Area específica que se relaciona con el comercio internacional
-- **Origen del término**: Contexto donde encontraste el concepto (documento, clase, lectura, etc.)
+- **Campo temático**: area específica que se relaciona con el comercio internacional
+- **Origen del término**: contexto donde encontraste el concepto (documento, clase, lectura, etc.)
 
 #### Análisis terminológico
 - **Definición**: precisa y técnicamente correcta
 - **Ejemplo de uso**: oración que demuestre el uso del término en un contexto profesional
 
 #### Análisis crítico
-- **Preguntas e investigaciones**: ¿qué preguntas tuviste sobre el término?, ¿qué investigaste para resolverlas?
+- **Preguntas e investigaciones**: ¿cómo determinaste la equivalencia entre los términos en la entrada? ¿Qué preguntas tuviste sobre el término? ¿Qué investigaste para resolverlas?
 - **Reflexión sobre problemas de traducción**: dificultades potenciales de comprensión, denotación, connotación, variaciones regionales, falsos amigos, implicaciones legales, etc.
 - **Fuentes consultadas**: referencias bibliográficas completas en formato _APA_ de todos los recursos utilizados
 
@@ -57,125 +86,98 @@ Cada entrada del glosario debe unir la información terminológica requirida par
 | Campo | Inglés | Español | Idioma 3 - opcional |
 | ----- | ------ | --------| -------------------|
 | **Campo temático** | Campo temático en inglés | Campo temático en español | Campo temático en idioma 3 |
-| **Término** | Término en inglés | [Término en español] | [Término en idioma 3 - opcional] |
-| **Origen** | [Contexto donde encontraste el término] | [Contexto donde encontraste el término] | [Contexto donde encontraste el término] |
-| **Definición en inglés** | [Definición completa y precisa] | [Definición completa y precisa] | [Definición completa y precisa] |
-| **Ejemplo de uso** | [Oración en inglés] | [Oración en español] | [Oración en idioma 3] | 
-| **Preguntas e investigación** | [Preguntas e investigaciones] | [Preguntas e investigaciones] | [Preguntas e investigaciones] | 
-| **Reflexión sobre problemas de traducción** | [Análisis de dificultades potenciales] | [Análisis de dificultades potenciales] | [Análisis de dificultades potenciales] |
-| **Fuentes consultadas** | [Referencias bibliográficas] | [Referencias bibliográficas] | [Referencias bibliográficas] | 
+| **Término** | Término en inglés | Término en español | Término en idioma 3 - opcional |
+| **Origen** | Contexto donde encontraste el término | Contexto donde encontraste el término | Contexto donde encontraste el término |
+| **Definición en inglés** | Definición completa y precisa | Definición completa y precisa | Definición completa y precisa |
+| **Ejemplo de uso** | Oración en inglés | Oración en español | Oración en idioma 3 | 
+| **Preguntas e investigación** | Preguntas e investigaciones | Preguntas e investigaciones | Preguntas e investigaciones | 
+| **Reflexión sobre problemas de traducción** | Análisis de dificultades potenciales | Análisis de dificultades potenciales | Análisis de dificultades potenciales |
+| **Fuentes consultadas** | Referencias bibliográficas | Referencias bibliográficas | Referencias bibliográficas | 
 
-### Estructura del Documento Final
+### Estructura del documento final
 
-#### Información Administrativa
+#### 1. Información administrativa
 - Título del glosario
-- Nombre(s) de lxs estudiantes
+- Nombres de lxs colaboradores
 - Curso: Trn802: Traducción Comercial y Publicitaria B>A
 - Fecha de entrega
 
-#### Introducción (1 párrafo)
-- **¿Qué términos eligieron?** Lista breve de los términos incluidos
-- **¿Por qué los eligieron?** Relevancia para su formación profesional
-- **¿Cómo organizaron el trabajo?** (Especialmente importante para equipos)
+#### 2. Introducción (1 párrafo)
+- **¿Qué términos eligieron?** lista breve de los términos incluidos
+- **¿Por qué los eligieron?** relevancia para su formación profesional
+- **¿Cómo organizaron el trabajo?** (especialmente importante para equipos)
 
-#### Cuerpo del Glosario (1 tabla)
+#### 3. Glosario y sus entradas (1 tabla)
 - Entradas terminológicas siguiendo el formato requerido
 - Organización alfabética o por categorías temáticas
 - Numeración o separación clara entre entradas
 - **Para equipos**: Identificación clara de quién contribuyó qué entradas
 
-#### Conclusión (1 párrafo)
-- **¿Qué aprendieron?** Reflexiones sobre el proceso terminológico
-- **¿Qué dificultades encontraron?** Desafíos en la investigación o traducción
-- **¿Cómo aplicarán esto profesionalmente?** Relevancia para su carrera traductora
+#### 4. Conclusión (1 párrafo)
+- **¿Qué aprendieron?** reflexiones sobre el proceso terminológico
+- **¿Qué dificultades encontraron?** desafíos en la investigación o traducción
+- **¿Cómo aplicarán esto profesionalmente?** relevancia para su carrera traductora
 
-#### Bibliografía
+#### 5. Bibliografía
 - Todas las fuentes consultadas en formato APA
-- Separar fuentes digitales de fuentes impresas si es relevante
+- Separar fuentes por categorías si quieres
 
 ### Entregables
 
-- **Proyecto individual**: Apellidos_GlosarioComercial.docx
-  - Ejemplo: Brandt_GlosarioComercial.docx
-- **Para equipos**: Apellidos1_Apellidos2_GlosarioComercial.docx
-  - Ejemplo: Brandt_GuerreraFlores_GlosarioComercial.docx
+- **Proyecto individual**: `Apellidos_GlosarioComercial.docx`
+  - Ejemplo: `Brandt_GlosarioComercial.docx`
+- **Para equipos**: `Apellidos1_Apellidos2_GlosarioComercial.docx`
+  - Ejemplo: `Brandt_GuerreraFlores_GlosarioComercial.docx`
 
-### Criterios de Evaluación
+---
 
-| **Criterio** | **Puntos** | **Modalidad** | **Descripción** |
+## Criterios de evaluación
+
+| **Criterio** | **Puntos** | **Descripción** |
 |---|---|---|---|
-| **Una entrada terminológica por estudiante** | 1.0 | Completo/Incompleto | Con todos los campos descritos en estas instrucciones |
-| **El reporte profesional** | 1.0 | Completo/Incompleto | Que demuestra análisis crítica en la introducción, conclusion y bibliografía |
-| **Trabajo profesional** | 1.0 | Completo/Incompleto | Sin errores tipograficas o de ortografía; que refleja una buena organización, especialmente en grupos |
+| **Una entrada terminológica por estudiante** | 1 | Precisa con todos los campos descritos en estas instrucciones |
+| **El reporte profesional** | 1 | Que demuestra análisis crítica en la introducción, conclusion y bibliografía |
+| **Trabajo profesional** | 1 | Sin errores tipograficas o de ortografía; que refleja una buena organización, especialmente en grupos |
 | **Total** | **3.0** | | |
 
 ---
 
-## Recomendaciones para el Éxito
+## Recomendaciones para el éxito
 
-### Para Trabajo en Equipo
+### Para trabajo en equipo
 - **Dividan el trabajo equitativamente** - cada estudiante contribuye una entrada
 - **Coordinen el estilo** - mantengan consistencia en formato y presentación
 - **Revisen el trabajo de otros** - todos son responsables de la calidad final
 - **Identifiquen claramente** quién contribuyó cada entrada
 
-### Tu Trabajo Individual
+### Tu trabajo individual
 - **Dedica tiempo suficiente** a la investigación del término
 - **Documenta tu proceso** - las preguntas y reflexiones son tan importantes como las definiciones
-- **Trabaja con términos que realmente te generen dudas** - esto enriquecerá tu análisis
+- **Trabaja con términos que realmente te generen dudas** - esto enriquecerá tu análisis y fortalecerá tus habilidades para resolver dudas.
 
-### Investigación Terminológica
-- **Comienza con fuentes institucionales** (WIPO, OMC, Banco Mundial)
-- **Verifica consistencia** comparando definiciones de múltiples fuentes confiables
-- **Documenta tus investigaciones** - qué buscaste, dónde, qué encontraste
+### Investigación terminológica
+- **Identifica relaciones conceptuales** para situar los términos en entradas bilingües.
+- **Comienza con fuentes institucionales** (WIPO, OMC, Banco Mundial).
+- **Verifica la consistencia** comparando definiciones de múltiples fuentes confiables.
+- **Documenta tus investigaciones**: qué buscaste, dónde y qué encontraste.
+- **Establece equivalencias precisas** y toma notas sobre las diferencias de vocabulario entre sistemas para tomar decisiones informadas al abordar estos conceptos en la traducción.
 
-### Análisis Crítico
+### Análisis crítico
 - **Piensa como traductor profesional** - ¿qué dificultades enfrentarías en la práctica?
-- **Considera variaciones regionales** (México vs. Argentina vs. España)
+- **Evalúa las implicaciones legales** para establecer cuándo la precisión es crítica.
+- **Considera variaciones regionales** (México vs. Colombia vs. Argentina)
 - **Identifica falsos amigos** o términos que pueden confundirse
-- **Evalúa implicaciones legales** cuando la precisión es crítica
+- **Evita las equivalencias completas falsas** entre conceptos que solo tienen correspondencia parcial.
 
-### Recursos Terminológicos Recomendados
+---
 
-- **WIPO Pearl - Organización Mundial de la Propiedad Intelectual:** [www.wipo.int/reference/en/wipopearl/](https://www.wipo.int/reference/en/wipopearl/)
-- **Banco Mundial - Glosario:** [datatopics.worldbank.org/consumption/glosario](https://datatopics.worldbank.org/consumption/glosario)
-- **OMC - Glosario de Términos Comerciales:** [www.wto.org/english/thewto_e/glossary_e/glossary_e.htm](https://www.wto.org/english/thewto_e/glossary_e/glossary_e.htm)
-
-### Cronograma Sugerido
-
-| **Para Trabajo Individual** | **Para Trabajo en Equipo** |
-| --------------------------- | -------------------------- |
-| - **Lunes-Martes**: Selección de término y investigación inicial<br>- **Miércoles-Jueves**: Redacción completa de la entrada<br>- **Viernes**: Redacción de introducción y conclusión<br>- **Lunes**: Revisión final y entrega del proyecto | - **Lunes**: Formación de equipo y selección de términos<br>- **Martes-Miércoles**: Cada estudiante investiga y redacta su entrada<br>- **Jueves-Viernes**: Intercambio y revisión; Redacción de introducción y conclusión<br>- **Lunes**: Compilación y revisión finales; entrega del proyecto |
-
-### Preguntas Frecuentes
+## Preguntas frecuentes
 
 - **¿Puedo usar términos del análisis de documentos de clase?** Sí, siempre que proporciones investigación y análisis independientes.
 - **¿Qué hago si encuentro definiciones contradictorias?** Perfecto - documenta esta situación en tu sección de "Preguntas e investigación" y explica cómo la resolviste.
 - **¿Las fuentes deben ser académicas?** No necesariamente. Fuentes institucionales y profesionales especializadas son apropiadas y a menudo más actualizadas.
 - **¿Cómo nos organizamos para el trabajo en equipo?** Cada estudiante debe contribuir una entrada completa. Pueden dividir la responsabilidad de introducción, conclusión y formato final.
 - **¿Puedo incluir términos en otros idiomas además del francés?** Sí, debes incluir el inglés y el español, y puedes incluir un tercer idioma como el francés según tus competencias.
-
-### Consejos Finales
-
-**Errores Comunes a Evitar**
-- **No subestimar las reflexiones críticas** - son tan importantes como las definiciones
-- **Evitar definiciones superficiales** - dedica tiempo a entender realmente el concepto
-- **No omitir la documentación del proceso** - el "cómo investigaste" es crucial
-- **Para equipos**: Evitar inconsistencias de formato entre entradas de diferentes estudiantes
-
-**Señales de Calidad Profesional**
-- **Pensamiento crítico** evidente en las reflexiones
-- **Investigación documentada** que muestre proceso real de búsqueda
-- **Análisis práctico** enfocado en problemas reales de traducción
-- **Organización clara** que facilite la consulta del glosario
-
-**Conexión Profesional**
-
-Los glosarios terminológicos son herramientas fundamentales en la traducción especializada. Profesionalmente, los traductores comerciales:
-- **Mantienen glosarios personalizados** por cliente y sector industrial
-- **Colaboran en bases terminológicas** de equipos y agencias
-- **Consultan recursos especializados** para verificar equivalencias
-- **Actualizan terminología** constantemente según evolución del sector
 
 ---
 
