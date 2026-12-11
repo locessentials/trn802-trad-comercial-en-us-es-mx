@@ -32,7 +32,7 @@ La literatura académica raramente ofrece definiciones directas de "voz de marca
 
 **📚 Referencias para la lección**
 
-Las investigaciones señaladas en esta lección están disponibles aquí: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
+Las investigaciones señaladas en esta lección están disponibles aquí: **[Semana 2 - referencias](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)**
 
 <span class="clear"></span>
 

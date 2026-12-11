@@ -113,7 +113,13 @@ Muchos de los sistemas y procesos del comercio internacional en los que operamos
 
 ### Pregunta 2: análisis de estadísticas comerciales México-EE.UU.
 
-**Contexto**: antes de responder, explora las estadísticas comerciales entre México y Estados Unidos en: [https://oec.world/en/profile/bilateral-country/mex/partner/usa](https://oec.world/en/profile/bilateral-country/mex/partner/usa)
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+**Contexto: Intercambio comercial entre México y Estados Unidos**
+
+Para responder a la pregunta, explora las estadísticas del intercambio comercial entre México y Estados Unidos: **[OEC - Trade Report MX-US](https://oec.world/en/profile/bilateral-country/mex/partner/usa)**
+
+<span class="clear"></span>
 
 **🗳️ Encuesta en Poll Everywhere**: basándote en las estadísticas del Observatory of Economic Complexity, ¿qué dato sobre el comercio bilateral entre México-EUA te resulta más sorprendente o significativo, y cómo crees que este dato influiría en las oportunidades de traducción comercial?
 
