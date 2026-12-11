@@ -54,7 +54,9 @@ La encuesta de 940 profesionales reveló datos reveladores sobre la gestión ter
 |-------------------------------------|-----------------------------------------|
 | - **Manuales de productos**: electrodomésticos, tecnología personal, automóviles<br>- **Guías de instalación**: software, aplicaciones móviles, equipos domésticos<br>- **Documentación de seguridad**: advertencias, precauciones, procedimientos de emergencia | - **Manuales de equipos industriales**: maquinaria, herramientas profesionales<br>- **Documentación de software empresarial**: plataformas, sistemas de gestión<br>- **Protocolos de mantenimiento**: procedimientos técnicos, especificaciones |
 
-### Actividad: 
+### Actividad: aprendizaje de la presentación
+
+
 
 ---
 
@@ -66,7 +68,7 @@ Ahora que hemos tenido la oportunidad de aprender sobre la gestión de terminolo
 
 **Postcast: entrevista con Monika Aeschbacher**
 
-Esta es una conversación de 30 minutos entre Aeschbacher y su entrevistadora Alaina Brandt, dos expertas en la terminología: **[Reproducir la entrevista en SoundCloud ↗](https://soundcloud.com/locessentials/industry-expert-qa-with-monika-aeschbacher-she-who-names-all-things-netapp-june-28-2018)** \| **[Acceder a la transcripción completa de la entrevista](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/Aeschbacher_SheWhoNamesAllThingsNetApp_Transcript.md)**
+Una conversación de 30 minutos entre dos expertas en la terminología, Aeschbacher y su entrevistadora Alaina Brandt: **[reproducir la entrevista en SoundCloud ↗](https://soundcloud.com/locessentials/industry-expert-qa-with-monika-aeschbacher-she-who-names-all-things-netapp-june-28-2018)** \| **[acceder a su transcripción completa](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/Aeschbacher_SheWhoNamesAllThingsNetApp_Transcript.md)**
 
 <span class="clear"></span>
 
