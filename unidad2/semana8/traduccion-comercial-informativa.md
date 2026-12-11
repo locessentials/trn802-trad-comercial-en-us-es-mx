@@ -30,11 +30,11 @@ En las últimas semanas, has explorado cinco contextos comunicativos distintos d
 
 | **Semana** | **Tipo de Audiencia** | **Contexto Comunicativo** | **Características Clave** | **Tu Trabajo** |
 |---|---|---|---|---|
-| **Semana 3** | **Profesionales de comercio internacional** | Fundamentos teóricos y documentación comercial básica | • Terminología técnica estandarizada<br>• Precisión en clasificaciones y procesos<br>• Enfoque en marcos regulatorios | Glosario de Términos Comerciales |
-| **Semana 4** | **Personal interno (empleados actuales y candidatos)** | Employer branding y comunicaciones corporativas | • Tono inspiracional y motivacional<br>• Refuerzo de cultura organizacional<br>• Lenguaje inclusivo y de pertenencia | Traducción de "Life at NetApp" |
-| **Semana 5** | **Partes contractuales (empresas y asesores legales)** | Contratos y acuerdos comerciales | • Precisión legal absoluta<br>• Lenguaje formulario específico<br>• Equivalencias entre sistemas jurídicos | Análisis de Contrato Comercial |
-| **Semana 6** | **Proveedores y contratistas independientes** | Documentación de onboarding y términos de servicio | • Claridad en obligaciones y derechos<br>• Balance entre formalidad y accesibilidad<br>• Adaptación jurisdiccional | Traducción de Contractor Onboarding |
-| **Semana 7** | **Usuarios finales de productos/servicios** | Manuales, guías y documentación técnica | • Lenguaje claro según ISO 24495<br>• Enfoque en usabilidad práctica<br>• Consistencia terminológica técnica | Documentación de Usuarios - Lilt |
+| **Semana 3** | **Profesionales de comercio internacional** | Fundamentos teóricos y documentación comercial básica | - Terminología técnica estandarizada<br>- Precisión en clasificaciones y procesos<br>- Enfoque en marcos regulatorios | Glosario de Términos Comerciales |
+| **Semana 4** | **Personal interno (empleados actuales y candidatos)** | Employer branding y comunicaciones corporativas | - Tono inspiracional y motivacional<br>- Refuerzo de cultura organizacional<br>- Lenguaje inclusivo y de pertenencia | Traducción de "Life at NetApp" |
+| **Semana 5** | **Partes contractuales (empresas y asesores legales)** | Contratos y acuerdos comerciales | - Precisión legal absoluta<br>- Lenguaje formulario específico<br>- Equivalencias entre sistemas jurídicos | Análisis de Contrato Comercial |
+| **Semana 6** | **Proveedores y contratistas independientes** | Documentación de onboarding y términos de servicio | - Claridad en obligaciones y derechos<br>- Balance entre formalidad y accesibilidad<br>- Adaptación jurisdiccional | Traducción de Contractor Onboarding |
+| **Semana 7** | **Usuarios finales de productos/servicios** | Manuales, guías y documentación técnica | - Lenguaje claro según ISO 24495<br>- Enfoque en usabilidad práctica<br>- Consistencia terminológica técnica | Documentación de Usuarios - Lilt |
 
 ## Actividad: Análisis Comparativo de Audiencias
 

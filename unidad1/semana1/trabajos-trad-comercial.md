@@ -88,10 +88,10 @@ Descripción breve:
 [2-3 líneas sobre las responsabilidades principales y el tipo de empresa]  
 
 Competencias/habilidades necesarias:
-• [Competencia 1]
-• [Competencia 2]  
-• [Competencia 3]
-• [Etc.]
+- [Competencia 1]
+- [Competencia 2]  
+- [Competencia 3]
+- [Etc.]
 
 Enlace: [URL del trabajo]
 
@@ -113,11 +113,11 @@ Localización de contenido de e-commerce y marketing digital para mercados hispa
 Empresa startup con presencia en 12 países que busca expandir su reach en Latinoamérica.  
 
 Competencias/habilidades necesarias:
-• Inglés-Español nativo/bilingüe
-• 2+ años experiencia en marketing digital
-• Conocimiento de SEO y palabras clave
-• Experiencia con Figma y herramientas CAT
-• Comprensión de diferencias culturales regionales
+- Inglés-Español nativo/bilingüe
+- 2+ años experiencia en marketing digital
+- Conocimiento de SEO y palabras clave
+- Experiencia con Figma y herramientas CAT
+- Comprensión de diferencias culturales regionales
 
 Enlace: https://compañia.com/trabajo
 

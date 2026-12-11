@@ -56,7 +56,7 @@ Con este entendimiento del ecosistema más amplio de gestión terminológica, ah
 
 | **Documentación para Consumidores** | **Documentación Técnica Especializada** |
 |-------------------------------------|-----------------------------------------|
-| • **Manuales de productos**: Electrodomésticos, tecnología personal, automóviles<br>• **Guías de instalación**: Software, aplicaciones móviles, equipos domésticos<br>• **Documentación de seguridad**: Advertencias, precauciones, procedimientos de emergencia | • **Manuales de equipos industriales**: Maquinaria, herramientas profesionales<br>• **Documentación de software empresarial**: Plataformas, sistemas de gestión<br>• **Protocolos de mantenimiento**: Procedimientos técnicos, especificaciones |
+| - **Manuales de productos**: Electrodomésticos, tecnología personal, automóviles<br>- **Guías de instalación**: Software, aplicaciones móviles, equipos domésticos<br>- **Documentación de seguridad**: Advertencias, precauciones, procedimientos de emergencia | - **Manuales de equipos industriales**: Maquinaria, herramientas profesionales<br>- **Documentación de software empresarial**: Plataformas, sistemas de gestión<br>- **Protocolos de mantenimiento**: Procedimientos técnicos, especificaciones |
 
 ---
 
@@ -107,7 +107,7 @@ La próxima semana traducirás contenido dirigido a empleados potenciales y actu
 
 | **Documentación para Consumidores** | **Documentación Técnica Especializada** |
 |-------------------------------------|-----------------------------------------|
-| • Manual de usuario de electrodoméstico (refrigerador, lavadora, microondas)<br>• Guía de instalación de software (aplicación móvil, programa de computadora)<br>• Instructivo de producto tecnológico (smartphone, tablet, smart TV) | • Manual de equipo industrial (herramientas, maquinaria)<br>• Documentación de software empresarial (plataformas de gestión, CRM)<br>• Protocolos de mantenimiento técnico (equipos médicos, sistemas de seguridad) |
+| - Manual de usuario de electrodoméstico (refrigerador, lavadora, microondas)<br>- Guía de instalación de software (aplicación móvil, programa de computadora)<br>- Instructivo de producto tecnológico (smartphone, tablet, smart TV) | - Manual de equipo industrial (herramientas, maquinaria)<br>- Documentación de software empresarial (plataformas de gestión, CRM)<br>- Protocolos de mantenimiento técnico (equipos médicos, sistemas de seguridad) |
 
 **Valor agregado**: Si encuentras un par inglés/español del mismo manual, será especialmente valioso para el análisis comparativo.
 

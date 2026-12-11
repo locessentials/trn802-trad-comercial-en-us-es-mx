@@ -30,11 +30,11 @@ En las últimas semanas, has explorado cinco contextos publicitarios distintos. 
 
 | **Semana** | **Formato Publicitario** | **Características Clave** | **Tu Trabajo** |
 |---|---|---|---|
-| **Semana 9** | **Campañas Internacionales** | • Análisis del buyer's journey<br>• Comparación entre mercados (B2C/B2B)<br>• Identificación de adaptaciones culturales | Análisis de Campaña Internacional |
-| **Semana 10** | **Publicidad Impresa y Digital** | • Restricciones de espacio fijo<br>• Integración texto-imagen<br>• Permanencia del mensaje | Transcreación de Folleto |
-| **Semana 11** | **Redes Sociales y Web** | • Optimización SEO y hashtags<br>• Interactividad y engagement<br>• Restricciones de carácter por plataforma | Adaptación de Campaña Digital |
-| **Semana 12** | **Email Marketing** | • Coherencia de campaña multi-email<br>• Líneas de asunto + CTAs<br>• Balance información-persuasión | Transcreación de Newsletter |
-| **Semana 13** | **Eslóganes y Lemas** | • Máxima concisión (3-7 palabras)<br>• Recursos retóricos concentrados<br>• Memorabilidad y repetición | Transcreación de Eslóganes |
+| **Semana 9** | **Campañas Internacionales** | - Análisis del buyer's journey<br>- Comparación entre mercados (B2C/B2B)<br>- Identificación de adaptaciones culturales | Análisis de Campaña Internacional |
+| **Semana 10** | **Publicidad Impresa y Digital** | - Restricciones de espacio fijo<br>- Integración texto-imagen<br>- Permanencia del mensaje | Transcreación de Folleto |
+| **Semana 11** | **Redes Sociales y Web** | - Optimización SEO y hashtags<br>- Interactividad y engagement<br>- Restricciones de carácter por plataforma | Adaptación de Campaña Digital |
+| **Semana 12** | **Email Marketing** | - Coherencia de campaña multi-email<br>- Líneas de asunto + CTAs<br>- Balance información-persuasión | Transcreación de Newsletter |
+| **Semana 13** | **Eslóganes y Lemas** | - Máxima concisión (3-7 palabras)<br>- Recursos retóricos concentrados<br>- Memorabilidad y repetición | Transcreación de Eslóganes |
 
 ## Actividad: Análisis Comparativo de Formatos
 

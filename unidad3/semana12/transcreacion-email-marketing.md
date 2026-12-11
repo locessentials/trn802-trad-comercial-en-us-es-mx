@@ -40,10 +40,10 @@ Los botones de CTA deben motivar clics mientras suenan naturales en el contexto 
 
 | **English CTA** | **Traducción Literal** | **Consideración Cultural** | **Opciones Transcreadas** |
 |-----------------|------------------------|----------------------------|---------------------------|
-| Shop Now | Compra Ahora | Muy directo; puede sonar agresivo | • Ver Productos<br>• Descubrir Colección<br>• Explorar Tienda |
-| Learn More | Aprende Más | "Aprende" implica educación formal | • Descubre Más<br>• Conoce Más<br>• Ver Detalles |
-| Get Started | Empieza | Funciona pero puede mejorarse | • Comenzar Ahora<br>• Iniciar Prueba<br>• Empieza Gratis |
-| Claim Your Offer | Reclama Tu Oferta | "Reclamar" puede sonar legal/confrontacional | • Aprovechar Oferta<br>• Obtener Beneficio<br>• Ver Mi Oferta |
+| Shop Now | Compra Ahora | Muy directo; puede sonar agresivo | - Ver Productos<br>- Descubrir Colección<br>- Explorar Tienda |
+| Learn More | Aprende Más | "Aprende" implica educación formal | - Descubre Más<br>- Conoce Más<br>- Ver Detalles |
+| Get Started | Empieza | Funciona pero puede mejorarse | - Comenzar Ahora<br>- Iniciar Prueba<br>- Empieza Gratis |
+| Claim Your Offer | Reclama Tu Oferta | "Reclamar" puede sonar legal/confrontacional | - Aprovechar Oferta<br>- Obtener Beneficio<br>- Ver Mi Oferta |
 
 **Longitud y diseño**: Los botones de CTA tienen espacio limitado físico. "Download Free Guide" (19 chars) se convierte en "Descargar Guía Gratuita" (26 chars), lo que puede romper el diseño del botón. Soluciones: "Descargar Guía" (14 chars) o "Ver Guía Gratis" (15 chars).
 
