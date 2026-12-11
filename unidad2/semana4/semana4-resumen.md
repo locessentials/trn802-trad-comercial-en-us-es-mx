@@ -20,7 +20,7 @@ Esta semana nos enfocamos en la traducción de correspondencia con proveedores, 
 - Introducción a la correspondencia con proveedores
 - Análisis grupal: documentación para proveedores en diferentes sectores empresariales
 - Taller colaborativo: identificación de la voz y la terminología específica de una organización en la correspondencia con proveedores
-- Presentación del trabajo: documento de incorporación de proveedores
+- Presentación de la tarea: documento de incorporación de proveedores
 
 ## Tareas asignadas y evaluaciones
 - **Documento de incorporación de oroveedores** (3 puntos)

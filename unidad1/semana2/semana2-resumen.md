@@ -21,7 +21,7 @@ Esta semana nos enfocamos en los conceptos fundamentales que guían la traducci�
 - Presentación sobre voz de marca y perfiles de audiencia: conceptos y aplicaciones
 - Análisis grupal: ejemplos de voz de marca en empresas internacionales con presencia hispanohablante
 - Ejercicios prácticos: creación de buyer personas para diferentes sectores empresariales
-- Presentación del trabajo: perfil corporativo (proyecto de la semana)
+- Presentación de la tarea: perfil corporativo (proyecto de la semana)
 
 ## Tareas asignadas y evaluaciones
 - **Perfil corporativo** (3 puntos)
@@ -35,6 +35,9 @@ Esta semana nos enfocamos en los conceptos fundamentales que guían la traducci�
 
 ## Recursos para el aprendizaje
 - [Generador de buyer personas](https://www.hubspot.es/make-my-persona) de HubSpot
+- "Dimensions of Brand Personality in Mexico" por Toldes Romero (2012)
+- "Comunidades de marca: otra manera de sostener conversaciones y generar relaciones públicas" por Pérez Chavarría y Rodríguez (2012)
+- "The Effects of Language on Attitudes Toward Advertisements and Brands Trust in Mexico" por Alonso García, González y Chelminski (2013)
 
 ---
 

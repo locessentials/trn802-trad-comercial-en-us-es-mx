@@ -22,7 +22,7 @@ Esta semana integramos todos los conocimientos adquiridos durante la Unidad 2, r
 - Repaso de conceptos clave de la unidad
 - Discusión grupal: problemas recurrentes y estrategias efectivas en traducción comercial informativa
 - Taller colaborativo: guía sobre cómo resolver los desafíos de la comunicación informativa comercial
-- Presentación del trabajo: proyecto de traducción comercial
+- Presentación de la tarea: proyecto de traducción comercial
 
 ## Tareas asignadas y evaluaciones
 - **Proyecto de traducción comercial** (3 puntos)

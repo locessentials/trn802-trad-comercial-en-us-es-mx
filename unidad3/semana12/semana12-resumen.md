@@ -21,7 +21,7 @@ Esta semana nos enfocamos en las características específicas de los boletines 
 - Introducción a los boletines y correos electrónicos promocionales
 - Análisis grupal: campañas de email marketing en inglés y español
 - Taller colaborativo: creación de contenido persuasivo para comunicaciones digitales
-- Presentación del trabajo: transcreación de campaña de email marketing
+- Presentación de la tarea: transcreación de campaña de email marketing
 
 ### Tareas asignadas y evaluaciones
 - **Transcreación de campaña de email marketing** (3 puntos)

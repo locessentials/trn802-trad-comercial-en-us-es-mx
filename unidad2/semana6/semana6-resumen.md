@@ -21,7 +21,7 @@ Esta semana nos enfocamos en la traducción de documentación técnica y comunic
 - Introducción a la documentación técnica y servicio al cliente
 - Análisis grupal: guías de usuario y manuales técnicos en diferentes sectores
 - Ejercicios prácticos: lenguaje claro y guías de estilo para documentación técnica
-- Presentación del trabajo: traducción de manual de usuario
+- Presentación de la tarea: traducción de manual de usuario
 
 ## Tareas asignadas y evaluaciones
 - **Traducción de manual de usuario** (3 puntos)

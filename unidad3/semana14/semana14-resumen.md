@@ -23,7 +23,7 @@ Esta semana consolidamos los conocimientos de toda la unidad, enfocándonos en l
 - Repaso de conceptos clave de la unidad
 - Discusión grupal: problemas recurrentes y estrategias efectivas en traducción comercial persuasiva
 - Taller colaborativo: guía sobre cómo resolver los desafíos de la traducción de textos publicitarios
-- Presentación del trabajo: proyecto de transcreación publicitaria
+- Presentación de la tarea: proyecto de transcreación publicitaria
 
 ## Tareas asignadas y evaluaciones
 - **Proyecto de transcreación publicitaria** (3 puntos)

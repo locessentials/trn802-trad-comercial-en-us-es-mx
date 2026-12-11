@@ -23,7 +23,7 @@ Esta semana nos enfocamos en los fundamentos teóricos de la publicidad y el mar
 - Presentación sobre fundamentos de la publicidad y el marketing
 - Análisis grupal: el recorrido del comprador y su impacto en la creación de contenidos
 - Ejercicios prácticos: la diferencia entre traducción convencional y transcreación
-- Presentación del trabajo: análisis de campaña publicitaria internacional
+- Presentación de la tarea: análisis de campaña publicitaria internacional
 
 ## Tareas asignadas y evaluaciones
 - **Análisis de campaña publicitaria internacional** (3 puntos)

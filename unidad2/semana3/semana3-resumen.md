@@ -11,12 +11,10 @@ has_children: true
 Esta semana nos enfocamos en los fundamentos teóricos del comercio internacional que son esenciales para la traducción comercial especializada. Exploraremos los principios empresariales, actividades económicas, tipos de mercado y la regulación del comercio internacional, estableciendo la base terminológica y conceptual necesaria para traducir documentos comerciales con precisión y coherencia.
 
 ## Temas de la semana
+- **Comercio internacional**: definición, evolución y modelos
 - **Principios empresariales y comerciales** fundamentales
-- **Actividades económicas y sectores de ocupación** en el contexto global
+- **Actividades económicas y sectores** en el contexto global
 - **Bienes y servicios** como elementos centrales del comercio
-- **Actividad o giro empresarial** y su clasificación
-- **Tipos de mercado y comercio** en diferentes contextos económicos
-- **Comercio internacional**: Definición, evolución y modelos
 - **Exportación e importación** como procesos comerciales clave
 - **Regulación del comercio internacional** y marcos normativos
 - **Sistema armonizado e incoterms** como herramientas de estandarización
@@ -25,7 +23,7 @@ Esta semana nos enfocamos en los fundamentos teóricos del comercio internaciona
 - Presentación sobre fundamentos del comercio internacional
 - Discusión grupal: análisis de la relación entre comercio internacional y traducción
 - Taller colaborativo: análisis de ejemplos reales de textos comerciales y construcción de una tipología de textos comerciales
-- Presentación del trabajo: glosario de términos comerciales
+- Presentación de la tarea: glosario de términos comerciales
 
 ## Tareas asignadas y evaluaciones
 - **Glosario de términos comerciales** (3 puntos)
@@ -34,10 +32,9 @@ Esta semana nos enfocamos en los fundamentos teóricos del comercio internaciona
   - Identificar posibles dificultades de traducción
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el a
-prendizaje
-- "[Caveat Translator: Understanding the Legal Consequences of Errors in Professional Translation](https://www.jostrans.org/article/view/7291/6601)" por Jody Byrne
+## Recursos para el aprendizaje
 - [Bilateral Trade Statistics for Mexico/United States](https://oec.world/en/profile/bilateral-country/mex/partner/usa) por OEC
+- "[Caveat Translator: Understanding the Legal Consequences of Errors in Professional Translation](https://www.jostrans.org/article/view/7291/6601)" por Jody Byrne (2007)
 
 ---
 

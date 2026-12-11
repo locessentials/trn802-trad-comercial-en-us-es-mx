@@ -20,7 +20,7 @@ Esta semana nos enfocamos en las características distintivas de la publicidad i
 - Introducción a textos publicitarios impresos y digitales
 - Análisis grupal: contrastivo de publicidad impresa y marketing digital en inglés y español
 - Taller colaborativo: adaptación de mensajes para diferentes formatos
-- Presentación del trabajo: transcreación de material publicitario
+- Presentación de la tarea: transcreación de material publicitario
 
 ## Tareas asignadas y evaluaciones
 - **Transcreación de material publicitario** (3 puntos)

@@ -24,7 +24,7 @@ Esta semana nos enfocamos en la transcreación de eslóganes, lemas y textos cre
 - Introducción a los eslóganes, lemas y textos creativos
 - Análisis grupal: eslóganes internacionales y sus adaptaciones
 - Taller creativo: creación de propuestas alternativas para eslóganes
-- Presentación del trabajo: transcreación de eslóganes
+- Presentación de la tarea: transcreación de eslóganes
 
 ## Tareas asignadas y evaluaciones
 - **Transcreación de eslóganes** (3 puntos)

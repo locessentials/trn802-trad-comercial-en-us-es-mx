@@ -22,7 +22,7 @@ Esta semana nos enfocamos en la traducción de comunicaciones internas empresari
 - Introducción a comunicaciones internas empresariales
 - Análisis contrastivo: comunicaciones internas en inglés y español
 - Ejercicios prácticos: la traducción de políticas, memorandos y correos electrónicos corporativos
-- Presentación del trabajo: traducción de comunicación interna
+- Presentación de la tarea: traducción de comunicación interna
 
 ## Tareas asignadas y evaluaciones
 - **Traducción de comunicación interna** (3 puntos)
