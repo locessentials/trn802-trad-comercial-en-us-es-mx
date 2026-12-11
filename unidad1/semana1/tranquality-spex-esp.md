@@ -14,7 +14,7 @@ Estas especificaciones de **[Tranquality](https://www.tranquality.info/)** será
 
 **Las especificaciones estandarizadas de Transquality**
 
-Puedes acceder a **[la plantilla de las especificaciones en formato Word](referencias/Tranquality_Especificaciones-Plantilla_ES-MX.zip)**.
+Esta recreación de las especificaciones de Tranquality también está disponible en un formato más tradicional. Accede a **[la plantilla de las especificaciones en formato Word](referencias/Tranquality_Especificaciones-Plantilla_ES-MX.zip)**.
 
 <span class="clear"></span>
 
