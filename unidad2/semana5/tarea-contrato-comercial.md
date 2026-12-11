@@ -45,9 +45,9 @@ Estudien el contrato con el que trabajarán (se abrirá la versión publicada en
 <span class="clear"></span>
 
 **Distribución del trabajo por grupo**:
-- **Grupo de 1 estudiante**: Identificará 1 parte del contrato para trabajar
-- **Grupo de 2 estudiantes**: Cada estudiante trabajará con una parte diferente (2 partes total)
-- **Grupo de 3 estudiantes**: Cada estudiante trabajará con una parte diferente (3 partes total)
+- **Grupo de 1 estudiante**: identificará 1 parte del contrato para trabajar
+- **Grupo de 2 estudiantes**: cada estudiante trabajará con una parte diferente (2 partes total)
+- **Grupo de 3 estudiantes**: cada estudiante trabajará con una parte diferente (3 partes total)
 
 ### 2. Identificar sus secciones de texto
 
