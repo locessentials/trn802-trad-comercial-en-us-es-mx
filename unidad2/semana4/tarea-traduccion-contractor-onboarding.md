@@ -40,7 +40,7 @@ Después de haber firmado todos los acuerdos necesarios (ICAs, NDAs y sus equiva
 
 **Nota importante:** durante todo el proceso, registren su tiempo dedicado y vayan recopilando terminología especializada que encuentren. Esta información será necesaria para completar la tabla de tiempo y el glosario que incluirán en su reflexión final.
 
-### Fase 1: análisis colaborativo del texto fuente
+#### Fase 1: análisis colaborativo del texto fuente
 1. **Revisión grupal:** analicen juntos el contenido de "Introduction to Quality Reviews"
 2. **Identificación de desafíos:** detecten elementos terminológicos especializados de la industria de localización
 3. **Planificación estratégica:** acuerden enfoques para términos técnicos específicos (quality reviews, workflows, rework, etc.)
@@ -54,19 +54,19 @@ Después de haber firmado todos los acuerdos necesarios (ICAs, NDAs y sus equiva
 > relacionan con conceptos importantes no mencionados en el documento (como "cohesion" y 
 >"coherence"), para nombrar todo de una manera complementaria.
 
-### Fase 2: Traducción colaborativa
-1. **Investigación terminológica:** Investiguen términos especializados de control de calidad en traducción y localización
-2. **Traducción inicial:** Traduzcan el contenido aplicando la terminología acordada
-3. **Revisión inicial:** Revisen el contenido traducido para consistencia y calidad
+#### Fase 2: traducción colaborativa
+1. **Investigación terminológica:** investiguen términos especializados de control de calidad en traducción y localización
+2. **Traducción inicial:** traduzcan el contenido aplicando la terminología acordada
+3. **Revisión inicial:** revisen el contenido traducido para consistencia y calidad
 
-### Fase 3: Revisión final y documentación
+#### Fase 3: revisión final y documentación
 1. **Revisión final:** Lean la traducción completa en voz alta para verificar fluidez
 2. **Correcciones finales:** Ajusten inconsistencias y errores detectados
 3. **Documentación del proceso:** Completen el registro de tiempo, reflexión grupal y glosario
 
-## Entregables
+### Entregables
 
-### 1. Traducción completa (Archivo .md)
+#### 1. Traducción completa (archivo .md)
 
 **Archivo:** `Apellidos_intro-to-quality-reviews.md`
 
@@ -75,13 +75,13 @@ Después de haber firmado todos los acuerdos necesarios (ICAs, NDAs y sus equiva
 - **Decisiones de traducción** aplicadas consistentemente por todo el equipo
 - **Calidad profesional** apropiada para capacitación de contratistas
 
-### 2. Documentación del proceso grupal (Documento MS Word)
-**Archivo:** `Apellidos_reflexión-quality-reviews.docx`
+#### 2. Documentación del proceso grupal (documento Word)
 
-#### Información del equipo
-Los nombres completos de todas las traductoras y traductores, con roles específicos asignados durante el proyecto.
+**Archivo:** `Apellidos_reflexión-quality-reviews.docx`  
 
-#### Registro detallado de tiempo y tareas
+**Nombres:** Hay que incluir los nombres completos de todas las traductoras y traductores, con roles específicos asignados durante el proyecto.  
+
+**Registro detallado de tiempo y tareas**
 
 | **Fase del Proyecto** | **Completada por** | **Tiempo dedicado / persona** | **Desafíos encontrados** |
 |----------------------|--------------------|-----------------------------|--------------------------|
@@ -95,7 +95,7 @@ Los nombres completos de todas las traductoras y traductores, con roles específ
 
 **Total de horas del proyecto:** [Suma total]
 
-#### Glosario especializado
+**Glosario especializado**
 
 | **English Term** | **English Definition** | **Spanish Term** | **Spanish Definition** | **Sources** | **Notes** |
 |------------------|------------------------|------------------|------------------------|-------------|-----------|
@@ -105,7 +105,7 @@ Los nombres completos de todas las traductoras y traductores, con roles específ
 
 *Incluye un mínimo de 5-10 términos especializados*
 
-#### Reflexión grupal
+**Reflexión grupal**
 Párrafo de 150-200 palabras que incluya:
 - **Principales desafíos** enfrentados en la traducción de terminología especializada de localización
 - **Estrategias de colaboración** más efectivas durante el proyecto
@@ -113,13 +113,15 @@ Párrafo de 150-200 palabras que incluya:
 - **Aprendizajes** sobre traducción de documentos técnicos de capacitación
 - **Cómo mejoraría el equipo** su proceso en futuros proyectos similares
 
-### Formato de entrega
+#### Formato de entrega
 - **Archivos:** 
   - `Apellidos_intro-to-quality-reviews.md`
   - `Apellidos_reflexión-quality-reviews.docx`
-- **Nomenclatura:** Apellidos de cada integrante, separados por guiones
+- **Nomenclatura:** apellidos de cada integrante, separados por guiones bajos
 - **Ejemplo:** `Brandt_GuerreraFlores_intro-to-quality-reviews.md`
-- **Entrega:** Una sola persona del equipo entrega ambos archivos
+- **Entrega:** una sola persona del equipo entrega ambos archivos
+
+---
 
 ## Criterios de evaluación
 
@@ -128,16 +130,16 @@ Párrafo de 150-200 palabras que incluya:
 La traducción será evaluada usando criterios adaptados del **Marco MQM (Multidimensional Quality Metrics)**. Después de evaluar los errores individuales en la traducción, tu texto recibirá una puntuación de **correspondencia general** y de **legibilidad general**.
 
 #### Correspondencia general (4 puntos máximo)
-- **4 - Excelente:** Transmite completamente el significado y propósito del texto original
-- **3 - Buena:** Comunica efectivamente la mayoría del contenido con diferencias menores
-- **2 - Aceptable:** Transmite la información básica con algunas pérdidas de significado
-- **1 - Deficiente:** Diferencias importantes que afectan la comprensión del mensaje
+- **4 - Excelente:** transmite completamente el significado y propósito del texto original
+- **3 - Buena:** comunica efectivamente la mayoría del contenido con diferencias menores
+- **2 - Aceptable:** transmite la información básica con algunas pérdidas de significado
+- **1 - Deficiente:** diferencias importantes que afectan la comprensión del mensaje
 
 #### Legibilidad general (4 puntos máximo)
-- **4 - Excelente:** Se lee de forma completamente natural en español mexicano
-- **3 - Buena:** Fluidez natural con mínimas interferencias del inglés
-- **2 - Aceptable:** Comprensible pero con algunos problemas de naturalidad
-- **1 - Deficiente:** Difícil de leer, calco evidente del inglés
+- **4 - Excelente:** se lee de forma completamente natural en español mexicano
+- **3 - Buena:** fluidez natural con mínimas interferencias del inglés
+- **2 - Aceptable:** comprensible pero con algunos problemas de naturalidad
+- **1 - Deficiente:** difícil de leer, calco evidente del inglés
 
 #### Efectividad comunicativa global
 
@@ -145,9 +147,9 @@ Considerando tus puntuaciones de correspondencia y legibilidad, puedes determina
 
 | **Nivel** | **Correspondencia** | **Legibilidad** | **Descripción** |
 |-----------|-------------------|-----------------|-----------------|
-| **Efectiva** | 4 | 3-4 | Funciona plenamente como documento de capacitación en español |
-| **Mayormente efectiva** | 3 | 2-3 | Comunica efectivamente los conceptos técnicos con mínimos ajustes necesarios |
-| **Algo inefectiva** | 2 | 2-3 | Transmite la información básica pero requiere mejoras significativas |
+| **Efectiva** | 4 | 4 | Funciona plenamente como documento de capacitación en español |
+| **Mayormente efectiva** | 3 | 3 | Comunica efectivamente los conceptos técnicos con mínimos ajustes necesarios |
+| **Algo inefectiva** | 2 | 2 | Transmite la información básica pero requiere mejoras significativas |
 | **Inefectiva** | 1 | 1 | No cumple la función de capacitación técnica |
 
 ---
