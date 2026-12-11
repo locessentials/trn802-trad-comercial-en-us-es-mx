@@ -194,4 +194,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Tarea: análisis de contrato comercial](tarea-analisis-contrato-comercial.md)
+**Próxima actividad**: [Tarea: traducción de contrato comercial](tarea-contrato-comercial.md)

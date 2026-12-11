@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Tarea - glosario de términos comerciales
+title: Tarea - glosario comercial
 parent: Semana 3
 grand_parent: Unidad 2
 nav_order: 4

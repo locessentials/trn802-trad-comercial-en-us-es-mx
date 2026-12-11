@@ -107,4 +107,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Tarea: traducción de contractor onboarding](tarea-traduccion-contractor-onboarding.md)
+**Próxima actividad**: [Tarea: traducción de contractor onboarding](tarea-contractor-onboarding.md)
