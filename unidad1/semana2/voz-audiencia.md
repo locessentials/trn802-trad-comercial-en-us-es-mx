@@ -37,7 +37,7 @@ Las investigaciones señaladas en esta lección están disponibles aquí: [seman
 <span class="clear"></span>
 
 #### Estudio 1: dimensiones de personalidad de marca en México
-El estudio de Toldos Romero (2012) identifica siete dimensiones de personalidad de marca específicas para el contexto mexicano: *éxito, dinamismo/vitalidad, sofisticación, sinceridad, domesticidad/emocionalidad, rudeza y profesionalismo*. La investigación demuestra que diferentes audiencias perciben estas dimensiones de manera distinta, lo que tiene implicaciones directas para la traducción.
+El estudio de **Toldos Romero (2012)** identifica siete dimensiones de personalidad de marca específicas para el contexto mexicano: *éxito, dinamismo/vitalidad, sofisticación, sinceridad, domesticidad/emocionalidad, rudeza y profesionalismo*. La investigación demuestra que diferentes audiencias perciben estas dimensiones de manera distinta, lo que tiene implicaciones directas para la traducción.
 
 - **Sinónimos identificados**: personalidad de marca, carácter corporativo
 - **Implicaciones para traducción**: las dimensiones culturalmente específicas requieren adaptación local
@@ -45,7 +45,7 @@ El estudio de Toldos Romero (2012) identifica siete dimensiones de personalidad 
 **Fuente:** *Toldes Romero, M.P. (2012). "Dimensions of Brand Personality in Mexico", Global Journal of Business Research, 6:5.*
 
 #### Estudio 2: comunidades de marca y relaciones públicas
-Pérez Chavarría y Rodríguez Ruiz (2012) exploran cómo las comunidades de marca sostienen conversaciones que generan relaciones públicas, enfatizando que "la idea de comunidad remite a aspectos afectivos, emocionales y culturales propios de una solidaridad social más amplia que el mero cumplimiento de los términos de un contrato o un interés común" (citando García).
+**Pérez Chavarría y Rodríguez Ruiz (2012)** exploran cómo las comunidades de marca sostienen conversaciones que generan relaciones públicas, enfatizando que "la idea de comunidad remite a aspectos afectivos, emocionales y culturales propios de una solidaridad social más amplia que el mero cumplimiento de los términos de un contrato o un interés común" (citando García).
 
 - **Sinónimos identificados**: identidad comunicativa, presencia emocional
 - **Implicaciones para traducción**: la voz debe generar conexión emocional transcultural
@@ -53,7 +53,7 @@ Pérez Chavarría y Rodríguez Ruiz (2012) exploran cómo las comunidades de mar
 **Fuente:** *Pérez Chavarría, M. and Rodríguez, A.A. (2012). Comunidades de marca: otra manera de sostener conversaciones y generar relaciones públicas", Revista internacional de relaciones públicas, II:3.*
 
 #### Estudio 3: efectos del idioma en actitudes hacia marcas
-Alonso García, González Hernández y Chelminski (2013) demuestran que el uso de elementos en inglés versus español afecta diferentemente la percepción de marcas locales versus globales en México, sugiriendo que la voz de marca debe alinearse con las expectativas culturales del origen de la marca.
+**Alonso García, González Hernández y Chelminski (2013)** demuestran que el uso de elementos en inglés versus español afecta diferentemente la percepción de marcas locales versus globales en México, sugiriendo que la voz de marca debe alinearse con las expectativas culturales del origen de la marca.
 
 - **Sinónimos identificados**: personalidad comunicativa, presencia lingüística
 - **Implicaciones para traducción**: el idioma elegido comunica identidad de marca

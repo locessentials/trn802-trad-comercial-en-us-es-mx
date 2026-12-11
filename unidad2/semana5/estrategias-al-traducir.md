@@ -28,13 +28,13 @@ Al completar esta actividad, podrás:
 
 ### Definición de binomios contractuales
 
-Los **binomios contractuales** son secuencias de dos palabras de la misma categoría gramatical, conectadas por conjunciones como "and" u "or", que constituyen una característica distintiva del lenguaje jurídico en inglés. Según Hernández García y Rodríguez Muñoz (2024), estos binomios son "uno de los principales rasgos léxicos de los documentos jurídicos privados redactados en inglés" y presentan desafíos específicos de traducción debido a su función legal precisa.
+Los **binomios contractuales** son secuencias de dos palabras de la misma categoría gramatical, conectadas por conjunciones como "and" u "or", que constituyen una característica distintiva del lenguaje jurídico en inglés. Según **Hernández García y Rodríguez Muñoz (2024)**, estos binomios son "uno de los principales rasgos léxicos de los documentos jurídicos privados redactados en inglés" y presentan desafíos específicos de traducción debido a su función legal precisa.
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-### Clasificación y traducción de los binomios contractuales
+**Referencia con glosario bilingüe de binomios**
 
-En este estudio, Hernández García y Rodríguez Muñoz (2024) clasifican binomios en inglés y comparten un glosario bilingüe de binomios.
+Esta lección se basa en gran parte en el estudio de Hernández García y Rodríguez Muñoz (2024).
 
 **[Accede al estudio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/Hernandez_Rodriguez_TraduccionDeBinomiosContractualesEEUU_2024.pdf)**
 

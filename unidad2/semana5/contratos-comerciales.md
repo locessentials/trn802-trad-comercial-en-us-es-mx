@@ -46,7 +46,7 @@ Según la investigación de **Socorro Trujillo (2016)**, los textos comerciales 
 
 ## Convenciones textuales de contratos comerciales
 
-### Estructura Híbrida de Documentos Mercantiles
+### Estructura híbrida de documentos mercantiles
 
 Como escribe **Socorro Trujillo**, los contratos comerciales presentan una naturaleza textual compleja que combina diferentes registros lingüísticos.
 
