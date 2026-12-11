@@ -10,20 +10,6 @@ nav_order: 1
 
 Esta lección introduce los fundamentos de la traducción de contratos comerciales, explorando las complejidades terminológicas, tipologías textuales y convenciones específicas que caracterizan estos documentos. Comprenderás los desafíos únicos que presenta este tipo de traducción especializada y las competencias necesarias para abordarla profesionalmente.
 
-<div markdown="1" class="tip-box">
-
-![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }})
-
-<div>
-
-**📚 Referencias para la lección**
-
-Las investigaciones señaladas en esta lección están disponibles aquí: [semana5/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana5/referencias)
-
-</div>
-
-</div>
-
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
 **📚 Referencias para la lección**
