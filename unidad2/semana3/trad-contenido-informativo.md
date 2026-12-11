@@ -132,10 +132,10 @@ Publiquen su investigación en el **canal "Documentos Comerciales"** con la sigu
 ```
 Línea de asunto: "Análisis: [tipo de documento] - [Nombres del equipo]"
 
-1. Documento analizado y justificación de la categoría tipológica asignada
-2. 3 desafíos principales de traducción identificados con ejemplos específicos
-3. 2 estrategias concretas que recomendarían para traducir este tipo de documento
-4. 1 recurso especializado (diccionario, glosario, base de datos) que sería esencial para traducir documentos similares
+- Documento analizado y justificación de la categoría tipológica asignada
+- Three (3) desafíos principales de traducción identificados con ejemplos específicos
+- Two (2) estrategias concretas que recomendarían para traducir este tipo de documento
+- One (1) recurso especializado (diccionario, glosario, base de datos) que sería esencial para traducir documentos similares
 
 ```
 
@@ -159,7 +159,7 @@ Desafíos identificados
 
 Como clase, ubiquen los cuatro documentos de la selección (**contrato de compraventa internacional**, **factura comercial de exportación**, **conocimiento de embarque** y **certificado de origen**) dentro de las categorías de la **Tipología de documentos comerciales**, usando los ejemplos como apoyo.
 
-### Tipología de Documentos Comerciales
+### Tipología de documentos comerciales
 
 | Categoría | Características | Ejemplos |
 |---|---|---|
@@ -176,7 +176,7 @@ Como clase, ubiquen los cuatro documentos de la selección (**contrato de compra
 
 ---
 
-## Reflexión post-Análisis
+## Reflexión post-análisis
 
 Después del diálogo entre todos los grupos, considera:
 

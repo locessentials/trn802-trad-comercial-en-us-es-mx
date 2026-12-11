@@ -1,48 +1,52 @@
 ---
 layout: default
-title: Presentación - Documentación con Proveedores
+title: Exposición - documentación con proveedores
 parent: Semana 4
 grand_parent: Unidad 2
 nav_order: 1
 ---
 
-# Presentación: Documentación con Proveedores
+# Exposición: documentación con proveedores
 
-**Tiempo estimado**: 50 minutos
+**Tiempo estimado**: 45 minutos
 
-**Modalidad**: Presentación interactiva con análisis documental
+**Modalidad**: presentación interactiva con análisis documental
 
 Esta presentación te introduce al ecosistema de documentación que rige las relaciones comerciales entre empresas y sus proveedores de servicios. Exploraremos los tipos principales de documentos utilizados, desde acuerdos de confidencialidad hasta órdenes de compra, y cómo estos textos reflejan las dinámicas de poder y expectativas profesionales en el entorno empresarial. En el contexto global moderno, estas relaciones contractuales frecuentemente involucran partes ubicadas en diferentes países, lo que añade complejidad jurisdiccional y cultural a la interpretación y aplicación de los términos acordados
 
-## Introducción: El Ecosistema Contractual
+---
+
+## El ecosistema contractual
 
 Las relaciones comerciales modernas requieren documentación específica que establece marcos legales, protege intereses mutuos y define expectativas claras. En el contexto de servicios profesionales, esta documentación forma un sistema interconectado que debe entenderse como conjunto.
 
-### Características de la Documentación Comercial
+### Características de la documentación comercial
 
-**Función Dual**: Los documentos comerciales sirven tanto para proteger como para controlar
-- **Protección legítima**: Salvaguardar información confidencial y definir responsabilidades
-- **Control contractual**: Establecer términos favorables y transferir riesgos
+**Función dual**: los documentos comerciales sirven tanto para proteger como para controlar
+- **Protección legítima**: salvaguardar información confidencial y definir responsabilidades
+- **Control contractual**: establecer términos favorables y transferir riesgos
 
-**Evolución Histórica**: Los documentos han evolucionado de simples acuerdos a complejos instrumentos legales
-- **Tradicionales**: Enfoque en necesidades específicas y mutuas
-- **Modernos**: Tendencia hacia términos más extensos y unilaterales
+**Evolución histórica**: los documentos han evolucionado de simples acuerdos a complejos instrumentos legales
+- **Tradicionales**: enfoque en necesidades específicas y mutuas
+- **Modernos**: tendencia hacia términos más extensos y unilaterales
 
-## Tipología Principal de Documentos
+---
 
-### Tabla de Documentos Comerciales Fundamentales
+## Una tipología básica de documentos legales asociados con trabajo como proveedor
 
-| **Tipo de Documento** | **Propósito Principal** | **Momento de Firma** | **Elementos Clave** | **Duración Típica** |
+### Tabla de documentos comerciales fundamentales
+
+| **Tipo de documento** | **Propósito principal** | **Momento de firma** | **Elementos clave** | **Duración típica** |
 |---|---|---|---|---|
-| **Acuerdo de Confidencialidad (NDA)** | Proteger información sensible | Antes de compartir datos | Definición de información confidencial, obligaciones de protección | Perpetua o por período específico |
-| **Contrato de Servicios Independientes (ICA)** | Establecer relación laboral | Después de evaluación inicial | Derechos, responsabilidades, propiedad intelectual | 6 meses a varios años |
-| **Orden de Compra (PO)** | Definir proyecto específico | Para cada asignación | Alcance, fechas, pago, entregables | Por proyecto individual |
+| **Acuerdo de confidencialidad (NDA en inglés)** | Proteger información sensible | Antes de compartir datos | Definición de información confidencial, obligaciones de protección | Perpetua o por período específico |
+| **Contrato de servicios independientes (ICA en inglés)** | Establecer relación laboral | Después de evaluación inicial | Derechos, responsabilidades, propiedad intelectual | 6 meses a varios años |
+| **Orden de compra (PO en inglés)** | Definir proyecto específico | Para cada asignación | Alcance, fechas, pago, entregables | Por proyecto individual |
 
-### Análisis por Tipo de Documento
+### Más información sobre cada tipo de documento
 
-#### 1. Acuerdos de Confidencialidad (NDA)
+#### 1. Acuerdos de confidencialidad (NDA, non-disclosure agreement)
 
-**Función legítima**: Proteger secretos comerciales, datos de clientes e información estratégica
+**Función legítima**: proteger secretos comerciales, datos de clientes e información estratégica
 
 **Características estándar**:
 - Definición clara de información confidencial
@@ -55,9 +59,9 @@ Las relaciones comerciales modernas requieren documentación específica que est
 - Transferencia de derechos de propiedad intelectual
 - Restricciones que van más allá de la protección de información
 
-#### 2. Contratos de Servicios Independientes (ICA)
+#### 2. Contratos de servicios independientes (ICA, independent contractor agreement)
 
-**Función legítima**: Establecer términos claros para la prestación de servicios profesionales
+**Función legítima**: establecer términos claros para la prestación de servicios profesionales
 
 **Características estándar**:
 - Definición de servicios y expectativas de calidad
@@ -71,9 +75,9 @@ Las relaciones comerciales modernas requieren documentación específica que est
 - Transferencia total de derechos morales y autorales
 - Obligaciones de trabajo adicional sin compensación
 
-#### 3. Órdenes de Compra (PO)
+#### 3. Órdenes de compra (PO, purchase order)
 
-**Función legítima**: Especificar términos exactos para proyectos individuales
+**Función legítima**: especificar términos exactos para proyectos individuales
 
 **Características estándar**:
 - Descripción detallada del trabajo solicitado
@@ -87,7 +91,9 @@ Las relaciones comerciales modernas requieren documentación específica que est
 - Requisitos tecnológicos costosos a cargo del proveedor
 - Procedimientos de facturación confusos o restrictivos
 
-## Actividad: Reconocimiento de Documentos
+---
+
+## Actividad: reconocimiento del documento
 
 Para entender mejor la documentación con proveedores, puedes:
 
@@ -95,35 +101,37 @@ Para entender mejor la documentación con proveedores, puedes:
 2. **Analizar la estructura** y elementos principales de cada documento
 3. **Identificar patrones** comunes en el lenguaje y organización
 
-### Criterios de Análisis Estructural
+### Criterios de análisis estructural
 
 Para cada documento que encuentres, observa:
 
-#### Elementos de Organización
-- **Estructura de secciones**: ¿Cómo se organizan las cláusulas?
-- **Jerarquía de información**: ¿Qué se presenta primero y qué al final?
-- **Uso de numeración**: ¿Cómo se organizan las subsecciones?
+#### Elementos de organización
+- **Estructura de secciones**: ¿cómo se organizan las cláusulas?
+- **Jerarquía de información**: ¿qué se presenta primero y qué al final?
+- **Uso de numeración**: ¿cómo se organizan las subsecciones?
 
-#### Características Lingüísticas
-- **Registro y tono**: ¿Formal, técnico, accesible?
-- **Terminología específica**: ¿Qué términos legales o comerciales se repiten?
-- **Estructura de oraciones**: ¿Frases largas y complejas o más directas?
+#### Características lingüísticas
+- **Registro y tono**: ¿formal, técnico, accesible?
+- **Terminología específica**: ¿qué términos legales o comerciales se repiten?
+- **Estructura de oraciones**: ¿frases largas y complejas o más directas?
 
-#### Elementos de Contenido
-- **Definiciones**: ¿Cómo se definen términos clave?
-- **Obligaciones**: ¿Cómo se expresan las responsabilidades de cada parte?
-- **Consecuencias**: ¿Cómo se describen las penalizaciones o remedios?
+#### Elementos de contenido
+- **Definiciones**: ¿cómo se definen términos clave?
+- **Obligaciones**: ¿cómo se expresan las responsabilidades de cada parte?
+- **Consecuencias**: ¿cómo se describen las penalizaciones o remedios?
 
-### Publicación de Hallazgos
+### Publicación de hallazgos
 
-Publica tu análisis en el canal "Documentación Proveedores" de Teams:
+Publica tu análisis en el **canal "Documentación Proveedores"**:
 
-**Línea de asunto**: "Análisis Estructural - [Tipo de Documento] - [Tu nombre]"
+```
+Línea de asunto: "Análisis estructural: [tipo de documento] - [Nombres del equipo]"
 
-- **Tipo de documento** analizado y fuente (sin violar confidencialidad)
-- **Una característica estructural** notable
-- **Un elemento lingüístico**
-- **Una observación** sobre claridad o complejidad del documento
+- Tipo de documento analizado y fuente (sin violar confidencialidad)
+- Una característica estructural notable
+- Un elemento lingüístico
+- Una observación sobre claridad o complejidad del documento
+```
 
 ---
 
@@ -142,4 +150,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Análisis de Acuerdos de Onboarding](analisis-acuerdos-onboarding.md)
+**Próxima actividad**: [Análisis de acuerdos de onboarding](analisis-acuerdos-onboarding.md)
