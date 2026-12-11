@@ -5,15 +5,9 @@ published: false
 
 # 🎧 Interview with Monika Aeschbacher, "She Who Names All Things NetApp"
 
-![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
-
-**Interview with Monika Aeschbacher, "She Who Names All Things NetApp"**
-
-**[Listen to the interview on SoundClound ↗](https://soundcloud.com/locessentials/industry-expert-qa-with-monika-aeschbacher-she-who-names-all-things-netapp-june-28-2018)**
-
 *Length: ~30 minutos | Interviewer: Alaina Brandt | Interviewee: Monike Aeschabacher, NetApp Global Content Architect*
 
-<span class="clear"></span>
+**[Listen to the interview on SoundClound ↗](https://soundcloud.com/locessentials/industry-expert-qa-with-monika-aeschbacher-she-who-names-all-things-netapp-june-28-2018)**
 
 ## 📝 Full Transcript of the Interview
 
