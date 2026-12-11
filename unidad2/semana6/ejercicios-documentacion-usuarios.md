@@ -6,7 +6,7 @@ grand_parent: Unidad 2
 nav_order: 2
 ---
 
-# Ejercicios: documentación para usuarios
+# Más ejercicios: documentación para usuarios
 
 **Tiempo estimado**: 60 minutos
 
