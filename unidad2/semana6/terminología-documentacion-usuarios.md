@@ -26,31 +26,27 @@ En la presentación "TEKOM's Study on Successful Terminology Management in Compa
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-**Ver el video en YouTube**
+**Resumen del estudio de TEKOM en YouTube**
 
-**Descarga el archivo** [corn-supply-agreement.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/corn-supply-agreement.md) desde el repositorio en GitHub para trabajar con una copia local del código fuente.
+Este video ofrece un resumen de 10 minutos de los puntos clave del estudio de TEKOM sobre la gestión de terminología: **[ver la conferencia en YouTube ↗](https://www.youtube.com/watch?v=hlf4MRD_tjE&list=PLwdpu8genXZanCIWP2mY6p-G8lk7KodIY&index=10&t=8s)**
 
 <span class="clear"></span>
 
-> **[Ver conferencia en YouTube ↗](https://www.youtube.com/watch?v=hlf4MRD_tjE&list=PLwdpu8genXZanCIWP2mY6p-G8lk7KodIY&index=10&t=8s)**
-> 
-> *Duración: ~12 minutos | Presentadora: Maestra Brandt*
->
-> Este video resume hallazgos clave del estudio de TEKOM (European Association for Technical Communication) sobre gestión terminológica en empresas. En 2010, TEKOM publicó la primera edición de su estudio "Successful Terminology Management in Companies" basado en una encuesta de 940 profesionales en empresas que trabajan en campos técnicos. Su estudio cubre elementos relacionados con lo que se nominan "productos de información" o los tipos de textos que se escriben para apoyar a las clientelas en su uso de un producto, como los dominios o sectores empresariales, los departamentos que contribuyen terminología, y el número de idiomas a los que las empresas típicamente traducen este contenido, además de complejidades adicionales relacionadas con la gestión terminológica para documentación de usuarios.
->
-> **Cita del estudio:** *"El trabajo terminológico es un requisito de la globalización. El progreso técnico siempre ha dejado su huella en el lenguaje. Para cada nuevo invento, se deben acuñar e introducir nuevas palabras y términos. Lo que es nuevo... es el ritmo cada vez mayor de los desarrollos tecnológicos y la necesidad de nuevos términos."*
+En 2010, TEKOM publicó la primera edición de su estudio "Successful Terminology Management in Companies" basado en una encuesta de 940 profesionales en empresas que trabajan en campos técnicos. Su estudio cubre elementos relacionados con lo que se nominan "productos de información" o los tipos de textos que se escriben para apoyar a las clientelas en su uso de un producto, como los dominios o sectores empresariales, los departamentos que contribuyen terminología, y el número de idiomas a los que las empresas típicamente traducen este contenido, además de complejidades adicionales relacionadas con la gestión terminológica para documentación de usuarios.
+
+> **Cita clave del estudio:** "El trabajo terminológico es un requisito de la globalización. El progreso técnico siempre ha dejado su huella en el lenguaje. Para cada nuevo invento, se deben acuñar e introducir nuevas palabras y términos. Lo que es nuevo... es el ritmo cada vez mayor de los desarrollos tecnológicos y la necesidad de nuevos términos."
 
 #### Hallazgos Clave del Estudio TEKOM
 
-La encuesta de 940 profesionales reveló datos reveladores sobre la gestión terminológica:
+La encuesta de 940 profesionales reveló datos reveladores sobre la gestión terminológica.
 
-**Reconocimiento de beneficios vs. valoración organizacional:**
-- 88% de profesionales ven que la terminología estandarizada reduce su carga de trabajo significativamente
-- 84% creen que mejora mucho la calidad de los productos
-- 79% piensan que simplifica mucho el flujo de trabajo para las clientelas
-- **PERO** solo 8% reportan que sus empresas le dan gran importancia a la gestión terminológica
+> **Reconocimiento de beneficios vs. valoración organizacional**
+> - 88% de profesionales ven que la terminología estandarizada reduce su carga de trabajo significativamente
+> - 84% creen que mejora mucho la calidad de los productos
+> - 79% piensan que simplifica mucho el flujo de trabajo para las clientelas
+> - **PERO** solo 8% reportan que sus empresas le dan gran importancia a la gestión terminológica
 
-**Implicación:** Profesionales de la traducción y localización tenemos que abogar por la gestión terminológica exitosa dentro de las empresas, tal como tenemos que abogar por la localización en general.
+**Implicación:** profesionales de la traducción y localización tenemos que abogar por la gestión terminológica exitosa dentro de las empresas, tal como tenemos que abogar por la localización en general.
 
 ### Documentación de Usuarios en Contexto
 

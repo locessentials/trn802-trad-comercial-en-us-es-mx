@@ -74,8 +74,6 @@ Date: January 15, 2025<br>
 
 ---
 
-## Source Attribution
-
 **Note**: This is an educational document created for translation practice. It should not be used for actual commercial purposes.
 
 **Contract Adaptation**: This educational contract is adapted from the Ethanol Supply Agreement between VeraSun Energy Corporation and Cargill, Incorporated, filed with the SEC on August 11, 2006. The original agreement has been substantially modified for educational purposes, changing the commodity from ethanol to corn and updating terms to reflect current market conditions and regulatory environment.
