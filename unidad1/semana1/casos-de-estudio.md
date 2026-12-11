@@ -74,6 +74,14 @@ Busquen y seleccionen **un ejemplo de comunicación persuasiva** de la misma emp
 
 En esta actividad, y a lo largo del curso y tu carrera, tendrás que basar tu trabajo en la traducción en especificaciones. Para esta parte de nuestra actividad, utilizarás las [Especificaciones de traducción estandarizadas de Tranquality](tranquality-spex-esp.md) para guiar tu análisis y entender cómo los requisitos de traducción cambian dependiendo del objetivos del contenido.
 
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+**Las especificaciones estandarizadas de Transquality**
+
+Puedes acceder a **[las especificaciones en formato web](tranquality-spex-esp.md)** o a **[la plantilla de las especificaciones en formato Word](../unidad1/semana2/referencias/Tranquality_Especificaciones-Plantilla_ES-MX.zip)**.
+
+<span class="clear"></span>
+
 Utilizando los parámetros del marco, analicen las diferencias en:
 
 **Para comunicación informativa:**
@@ -155,7 +163,7 @@ Después de revisar todas las publicaciones, considera:
 ---
 
 ## 📥 Descarga este contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana1/trad-comercial-case-studies.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana1/casos-de-estudio.md) y descárgalo.
 
 ### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado de la semana y prueba estos prompts:

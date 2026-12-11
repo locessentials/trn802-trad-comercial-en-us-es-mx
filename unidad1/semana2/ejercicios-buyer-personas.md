@@ -30,9 +30,9 @@ Al completar este ejercicio, podrás:
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-### HubSpot Buyer Persona Maker
+**HubSpot Buyer Persona Maker**
 
-En esta actividad, trabajarás con el **HubSpot Buyer Persona Maker** para imaginar la audiencia de tu empresa. **Accede al Maker**: [HubSpot Make My Persona](https://www.hubspot.es/make-my-persona)
+En esta actividad, trabajarás con el **HubSpot Buyer Persona Maker** para imaginar la audiencia de tu empresa. Accede al Maker: **[HubSpot Make My Persona](https://www.hubspot.es/make-my-persona)**
 
 <span class="clear"></span>
 

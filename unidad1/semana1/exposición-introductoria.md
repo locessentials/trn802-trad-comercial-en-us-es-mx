@@ -98,4 +98,4 @@ Copia el contenido descargado de la semana y prueba estos prompts:
 
 ---
 
-**Próxima actividad:** [Casos de estudio de traducción comercial](trad-comercial-case-studies.md) donde analizaremos las diferencias prácticas entre comunicaciones informativas y persuasivas.
+**Próxima actividad:** [Casos de estudio de traducción comercial](casos-de-estudio.md) donde analizaremos las diferencias prácticas entre comunicaciones informativas y persuasivas.
