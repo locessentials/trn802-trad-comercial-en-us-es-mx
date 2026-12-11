@@ -72,7 +72,7 @@ Busquen y seleccionen **un ejemplo de comunicación persuasiva** de la misma emp
 
 ### Paso 3: Especificaciones de traducción (15 minutos)
 
-En esta actividad, y a lo largo del curso y tu carrera, tendrás que basar tu trabajo en la traducción en especificaciones. Para esta parte de nuestra actividad, utilizarás las [Especificaciones de traducción estandarizadas de Tranquality](tranquality-spex-esp.md) para guiar tu análisis y entender cómo los requisitos de traducción cambian dependiendo del objetivos del contenido.
+En esta actividad, y a lo largo del curso y tu carrera, tendrás que basar tu trabajo en la traducción en especificaciones. Para esta parte de nuestra actividad, utilizarás las **Especificaciones de traducción estandarizadas de Tranquality** para guiar tu análisis y entender cómo los requisitos de traducción cambian dependiendo del objetivos del contenido.
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 

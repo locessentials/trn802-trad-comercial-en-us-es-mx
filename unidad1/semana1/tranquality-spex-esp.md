@@ -8,15 +8,13 @@ nav_order: 3
 
 # Especificaciones de traducción estandarizadas de Tranquality
 
-Estas [especificaciones de Tranquality](https://www.tranquality.info/specs/) serán nuestro marco de trabajo durante todo el semestre para establecer parámetros claros en cada proyecto de traducción. Es fundamental que comprendas cada sección a fondo, ya que aplicaremos estos 21 parámetros consistentemente para definir audiencia, propósito, registro, y todos los aspectos técnicos de nuestras traducciones profesionales.
+Estas especificaciones de **[Tranquality](https://www.tranquality.info/)** serán nuestro marco de trabajo durante todo el semestre para establecer parámetros claros en cada proyecto de traducción. Es fundamental que comprendas cada sección a fondo, ya que aplicaremos estos 21 parámetros consistentemente para definir audiencia, propósito, registro, y todos los aspectos técnicos de nuestras traducciones profesionales.
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-*Esta página es una recreación de las especificaciones estandarizadas encontradas aquí: [https://www.tranquality.info/specs/](https://www.tranquality.info/specs/). La recreación de las especificaciones de Tranquality también está disponible en formato de una plantilla de Word.*
+**Las especificaciones estandarizadas de Transquality**
 
-***[Accede a la plantilla de las especificaciones de Tranquality en formato Word](referencias/Tranquality_Especificaciones-Plantilla_ES-MX.zip)***
-
-
+Puedes acceder a **[la plantilla de las especificaciones en formato Word](referencias/Tranquality_Especificaciones-Plantilla_ES-MX.zip)**.
 
 <span class="clear"></span>
 
