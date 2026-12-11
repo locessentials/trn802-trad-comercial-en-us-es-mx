@@ -16,7 +16,7 @@ Estas [especificaciones de Tranquality](https://www.tranquality.info/specs/) ser
 
 ***[Accede a la plantilla de las especificaciones de Tranquality en formato Word](referencias/Tranquality_Especificaciones-Plantilla_ES-MX.zip)***
 
-*Contenido traducido por Alaina Brandt y Adela Campos Espinosa de los Monteros.*
+
 
 <span class="clear"></span>
 
@@ -123,12 +123,6 @@ La siguiente lista de parámetros está adaptada de *ASTM F2575: Guía Estándar
 
 ---
 
-## 📥 Descarga este contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana2/tranquality-spex-esp.md) y descárgalo.
+**Nota:** Contenido traducido por Alaina Brandt y Adela Campos Espinosa de los Monteros.
 
-### 🤖 Prompts de estudio con IAG
-Copia el contenido descargado y prueba estos prompts:
-- "Explica cómo aplicar los parámetros de Tranquality [1-5] al análisis de [texto específico que estés traduciendo]"
-- "¿Cómo se diferencia el parámetro 7 (audiencia meta) del parámetro 3 (audiencia fuente) en proyectos de localización?"
-- "Analiza la importancia del parámetro 10 (registro) en la traducción de documentos oficiales vs. contenido de marketing"
-- "Crea un ejemplo de especificaciones completas usando los 21 parámetros para un proyecto de traducción específico"
+**Descarga este contenido:** Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad1/semana1/tranquality-spex-esp.md) y descárgalo.

@@ -26,13 +26,13 @@ Al completar este análisis comparativo, podrás:
 
 ## Instrucciones para el análisis
 
+En esta actividad, examinarás dos versiones de un acuerdo de servicios independientes: **la versión original en inglés** (es decir, el contrato estadounidense estándar) y **la versión adaptada en español** (la traducción mexicana del documento).
+
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-### Documentos para revisar
+**Documentos para la comparación**
 
-Para esta actividad, examinarás dos versiones de un acuerdo de servicios independientes: **la versión original en inglés** (es decir, el contrato estadounidense estándar) y **la versión adaptada en español** (la traducción mexicana del documento).
-
-**[Accede a los documentos](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana4/referencias)**
+El contrato estadounidense estándar y la traducción mexicana del documento están disponibles aquí: **[Semana 4 - Referencias](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana4/referencias)**
 
 <span class="clear"></span>
 

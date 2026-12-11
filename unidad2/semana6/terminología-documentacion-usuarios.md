@@ -1,26 +1,36 @@
 ---
 layout: default
-title: Terminología y documentación para usuarios
+title: Terminología y documentación
 parent: Semana 6
 grand_parent: Unidad 2
 nav_order: 1
 ---
 
-# Terminología y documentación para usuarios
+# Exposición: terminología y documentación para usuarios
 
 **Tiempo estimado**: 1 hora
 
-**Modalidad**: Un video interactivo, un podcast y ejercicios prácticos
+**Modalidad**: un video interactivo, un podcast y ejercicios prácticos
 
 Esta semana exploraremos los desafíos específicos de traducir documentación para usuarios. A través del análisis de casos reales y la experiencia de profesionales de la industria, exploraremos la competencia clave de la gestión terminológica, una habilidad crucial para traducir efectivamente manuales, guías de usuario y documentación técnica que facilite la experiencia del usuario final.
 
 ---
 
-## Introducción: Documentación de Usuarios en el Ecosistema Comercial
+## Documentación de usuarios en el ecosistema comercial
 
 La documentación para usuarios es el conjunto de materiales informativos diseñados para ayudar a las clientelas a utilizar un producto de manera efectiva después de haberlo adquirido. Antes de explorar los desafíos específicos que enfrentan las traductoras y traductores al trabajar con este tipo de contenido, primero examinaremos el contexto más amplio de la gestión terminológica en empresas que producen documentación técnica, ya que el uso correcto de la terminología puede determinar el éxito o el fracaso de la experiencia del usuario al utilizar productos recién adquiridos.
 
-### Video: Gestión Terminológica Exitosa en Empresas
+### Gestión terminológica exitosa en empresas
+
+En la presentación "TEKOM's Study on Successful Terminology Management in Companies", Alaina Brandt resume hallazgos clave del estudio de TEKOM (European Association for Technical Communication) sobre gestión terminológica en empresas.
+
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+**Ver el video en YouTube**
+
+**Descarga el archivo** [corn-supply-agreement.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/corn-supply-agreement.md) desde el repositorio en GitHub para trabajar con una copia local del código fuente.
+
+<span class="clear"></span>
 
 > **[Ver conferencia en YouTube ↗](https://www.youtube.com/watch?v=hlf4MRD_tjE&list=PLwdpu8genXZanCIWP2mY6p-G8lk7KodIY&index=10&t=8s)**
 > 

@@ -59,7 +59,7 @@ A partir de los marcos de las investigaciones académicas que compartiremos a co
 
 ### 📚 Referencias académicas
 
-Las investigaciones señaladas en esta sección están disponibles aquí: [semana2/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)
+Las investigaciones señaladas en esta sección están disponibles aquí: **[Semana 2 - Referencias](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad1/semana2/referencias)**
 
 <span class="clear"></span>
 

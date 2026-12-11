@@ -14,7 +14,7 @@ Esta lección introduce los fundamentos de la traducción de contratos comercial
 
 **📚 Referencias para la lección**
 
-Las investigaciones señaladas en esta lección están disponibles aquí: [semana5/referencias/](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana5/referencias)
+Las investigaciones señaladas en esta lección están disponibles aquí: **[Semana 5 - Referencias](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/tree/main/unidad2/semana5/referencias)**
 
 <span class="clear"></span>
 
