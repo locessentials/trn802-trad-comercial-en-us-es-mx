@@ -34,9 +34,7 @@ Los **binomios contractuales** son secuencias de dos palabras de la misma catego
 
 **Referencia con glosario bilingüe de binomios**
 
-Esta lección se basa en gran parte en el estudio de Hernández García y Rodríguez Muñoz (2024).
-
-**[Accede al estudio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/Hernandez_Rodriguez_TraduccionDeBinomiosContractualesEEUU_2024.pdf)**
+Esta lección se basa en gran parte en el estudio de Hernández García y Rodríguez Muñoz (2024). Accede al estudio: **[Traducción de Binomios Contractuales](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/referencias/Hernandez_Rodriguez_TraduccionDeBinomiosContractualesEEUU_2024.pdf)**
 
 <span class="clear"></span>
 
