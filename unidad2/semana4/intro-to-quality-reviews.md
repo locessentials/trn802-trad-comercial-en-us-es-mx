@@ -80,4 +80,6 @@ The best way to overcome these challenges is to ask the PM/Quality Team Lead for
 
 ---
 
-*Source: Adapted from Iverson Language Associates Quality Reviewer Training Materials*
+**Source:** Adapted from Iverson Language Associates Quality Reviewer Training Materials
+
+**Descarga este contenido:** encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/intro-to-quality-reviews.md) y descárgalo.

@@ -46,6 +46,8 @@ EDF Renewables operates predominantly in Europe and North America but continues 
 
 ## Source Attribution
 
+**Note**: This is an educational document created for translation practice in commercial and advertising translation courses. Content has been reorganized and synthesized to provide students with realistic corporate press release material for English-to-Spanish translation.
+
 **Press Release Adaptation**: This educational press release has been adapted and synthesized from three official EDF Renewables press releases for translation practice purposes. The content combines information from multiple announcements to create a comprehensive overview of EDF's renewable energy operations in Mexico.
 
 **Original Sources**:
@@ -53,4 +55,4 @@ EDF Renewables operates predominantly in Europe and North America but continues 
 - [EDF Energies Nouvelles' Latin American pipeline close to 1.4 gigawatt (GW)](https://france.edf-powersolutions.com/communiques/edf-energies-nouvelles-latin-american-pipeline-close-to-1-4-gigawatt-gw) (Published: October 11, 2016)
 - [EDF Renewables announces the commissioning of its very first solar power plant in Mexico](https://france.edf-powersolutions.com/communiques/edf-renewables-announces-the-commissioning-of-its-very-first-solar-power-plant-in-mexico) (Published: July 4, 2019)
 
-**Note**: This is an educational document created for translation practice in commercial and advertising translation courses. Content has been reorganized and synthesized to provide students with realistic corporate press release material for English-to-Spanish translation.
+**Descarga este contenido:** encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana8/edf-press-release.md) y descárgalo.

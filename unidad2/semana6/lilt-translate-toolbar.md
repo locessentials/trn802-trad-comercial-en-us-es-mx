@@ -143,4 +143,6 @@ The `Settings` tab contains a variety of ways for you to customize the behavior 
 
 ---
 
-*Source: Adapted from [LILT Support Documentation](https://support.lilt.com/kb/introduction-to-lilt-translate)*
+**Source:** Adapted from [LILT Support Documentation](https://support.lilt.com/kb/introduction-to-lilt-translate)
+
+**Descarga este contenido:** encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/lilt-translate-toolbar.md) y descárgalo.

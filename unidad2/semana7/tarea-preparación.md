@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Traducción de comunicaciones internas
+title: Preparación para la tarea
 parent: Semana 7
 grand_parent: Unidad 2
 nav_order: 2
 ---
 
-# Traducción de comunicaciones internas
+# Preparación para la tarea: traducción de comunicaciones internas
 
 **Tiempo estimado**: 40 minutos
 
@@ -143,7 +143,7 @@ Publica tu análisis preliminar en el canal **"Comunicaciones Internas"** de Tea
 ---
 
 ## 📥 Descarga este contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/traduccion-comunicaciones-internas.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana7/tarea-preparación.md) y descárgalo.
 
 ### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
@@ -155,4 +155,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Tarea: Traducción de Comunicación Interna](tarea-traduccion-comunicacion-interna.md) donde aplicarás este análisis a tu proyecto de traducción de NetApp.
+**Próxima actividad**: [Tarea: traducción de comunicación interna](tarea-comunicacion-interna.md) donde aplicarás este análisis a tu proyecto de traducción de NetApp.

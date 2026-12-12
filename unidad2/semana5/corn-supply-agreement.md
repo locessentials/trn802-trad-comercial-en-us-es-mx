@@ -81,3 +81,5 @@ Date: January 15, 2025<br>
 **Sources Consulted**:
 - [Original SEC Filing - VeraSun Energy Corp Ethanol Supply Agreement](https://www.sec.gov/Archives/edgar/data/1370183/000119312506191648/dex109.htm)
 - [AP News: "US wins trade dispute with Mexico over genetically modified corn"](https://apnews.com/article/us-mexico-gm-corn-trade-dispute-051270d89070b5536b6b8b6349160b74) (December 14, 2024)
+
+**Descarga este contenido:** encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana5/corn-supply-agreement.md) y descárgalo.

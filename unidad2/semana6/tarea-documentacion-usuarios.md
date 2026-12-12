@@ -195,4 +195,4 @@ Copia el contenido descargado y prueba estos prompts para preparación grupal:
 
 ---
 
-**¡Semana 6 completa!** La próxima semana exploraremos: [Comunicaciones Internas](../semana7/semana7-resumen.md)
+**¡Semana 6 completa!** La próxima semana exploraremos: [Comunicaciones internas](../semana7/semana7-resumen.md)

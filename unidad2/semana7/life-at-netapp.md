@@ -86,4 +86,6 @@ Connect with us on [LinkedIn](https://www.linkedin.com/company/netapp/), [Facebo
 
 ---
 
-*Source: [NetApp Careers - Life at NetApp](https://careers.netapp.com/life-at-netapp)*
+**Source:** [NetApp Careers - Life at NetApp](https://careers.netapp.com/life-at-netapp)
+
+**Descarga este contenido:** encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana7/life-at-netapp.md) y descárgalo.

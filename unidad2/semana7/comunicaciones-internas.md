@@ -14,7 +14,9 @@ nav_order: 1
 
 Esta presentación te introduce al concepto de comunicaciones internas como herramienta estratégica de *employer branding*. Exploraremos cómo las empresas utilizan comunicaciones dirigidas a empleadas y empleados no solo para informar, sino también para reforzar la cultura organizacional, mantener el compromiso del talento y proyectar una imagen atractiva como lugar de trabajo.
 
-## Introducción: Comunicaciones Internas como Marketing Interno
+---
+
+## Contexto: comunicaciones internas como marketing interno
 
 Las comunicaciones internas han evolucionado más allá de simples anuncios o políticas. En el contexto empresarial moderno, estas comunicaciones funcionan como:
 
@@ -23,39 +25,37 @@ Las comunicaciones internas han evolucionado más allá de simples anuncios o po
 - **Vehículos de cultura corporativa** que transmiten valores y expectativas
 - **Instrumentos de marketing interno** que "venden" la visión empresarial a quienes trabajan en la organización
 
-### Tipología de Comunicaciones Internas
+### Tipología de comunicaciones internas
 
 Las empresas utilizan diversos formatos para comunicarse internamente:
 
-#### Comunicaciones Informativas
-- **Anuncios corporativos**: Cambios organizacionales, nuevas políticas, actualizaciones estratégicas
-- **Boletines internos (newsletters)**: Resúmenes regulares de noticias corporativas y logros
-- **Actualizaciones de políticas**: Modificaciones a procedimientos, beneficios, y lineamientos
+#### Comunicaciones informativas
+- **Anuncios corporativos**: cambios organizacionales, nuevas políticas, actualizaciones estratégicas
+- **Boletines internos (newsletters)**: resúmenes regulares de noticias corporativas y logros
+- **Actualizaciones de políticas**: modificaciones a procedimientos, beneficios, y lineamientos
 
-#### Comunicaciones de Cultura y Compromiso
-- **Programas de reconocimiento**: Celebración de logros individuales y de equipo
-- **Iniciativas de diversidad e inclusión**: Comunicación sobre programas de equidad y pertenencia
-- **Historias de empleados**: Testimonios y experiencias que refuerzan la narrativa corporativa
+#### Comunicaciones de cultura y compromiso
+- **Programas de reconocimiento**: celebración de logros individuales y de equipo
+- **Iniciativas de diversidad e inclusión**: comunicación sobre programas de equidad y pertenencia
+- **Historias de empleados**: testimonios y experiencias que refuerzan la narrativa corporativa
 
-## Actividad 1: Fundamentos del Employer Branding
+Cada comunicación de una empresa, a través de los tipos de texto señalados, representa una oportunidad para mantener el vínculo de confianza y buena voluntad con las personas empleadas.
 
-### Recurso Principal
+---
+
+## Actividad 1: fundamentos del employer branding
+
+### Punto de vista personal
 
 Antes de profundizar en ejemplos específicos, queremos conocer tu perspectiva inicial.
 
-**🗳️ Encuestas en Poll Everywhere**: [pollev.com/alainabrandt831](https://pollev.com/alainabrandt831)
-
-**Preguntas**: 
+**🗳️ Preguntas de encuesta en Poll Everywhere**  
 - ¿Cómo definirías "employer branding" y por qué crees que es importante para las empresas?
 -  Después de leer el artículo, ¿cuál consideran que es el hallazgo más importante sobre employer branding para su futura práctica como traductores especializados?
 
-### Lectura Guiada: Employee Branding 101
+### Lectura guiada: employee branding 101
 
-**Artículo principal**: [Employee branding 101: Attract top talent & become the employer of choice in 2024](https://www.culturemonkey.io/employee-engagement/employee-branding/) por CultureMonkey
-
-#### Puntos Clave del Artículo
-
-Mientras revisen el artículo, identifiquen:
+En grupos pequeños identifiquen y lean un artículo de calidad que explica los fundamentos del employer branding. Mientras revisan su artículo, identifiquen:
 
 1. **Definición de employer branding** según la fuente
 2. **Beneficios específicos** mencionados para las organizaciones
@@ -63,58 +63,66 @@ Mientras revisen el artículo, identifiquen:
 4. **Métricas de éxito** sugeridas para evaluar efectividad
 5. **Conexión con employee experience** y retención de talento
 
-**Temas a considerar en las respuestas**
+#### Publicación
+
+Después de su lectura, comparten sus hallazgos en una publicación.
+
+**Dónde:** el canal "Employer branding"
+
+**Formato:** sigan el formato de siempre (asunto ilustrativo, sus nombres y hallazgos en un formato que sea fácil de leer)
+
+**Ejemplos de conclusiones claves que podrían compartir**  
 - Las comunicaciones internas requieren el mismo cuidado estratégico que las externas
 - El employer branding afecta directamente la reputación externa de la empresa
 - La consistencia del mensaje es crucial entre comunicaciones internas y externas
 - Los empleados y empleadas son embajadores de marca tan importantes como los clientes
 
-## Actividad 2: Análisis de Casos de Employer Branding
+---
 
-### Instrucciones de Investigación
+## Actividad 2: análisis de casos de employer branding
 
-**Trabajando en grupos pequeños**, cada equipo debe:
+### Instrucciones de investigación
+
+Trabajando en grupos pequeños, cada equipo debe:
 
 1. **Seleccionar una empresa** (estadounidense o mexicana) conocida por su excelente employer branding
 2. **Investigar ejemplos específicos** de sus comunicaciones internas o iniciativas para empleados
 3. **Analizar el lenguaje y comunicación** utilizados en estos ejemplos
 
-### Empresas Sugeridas para Análisis
+### Ideas de empresas para análisis
 
-#### Empresas Estadounidenses Reconocidas
-- **Google**: Programas de bienestar y cultura de innovación
-- **Patagonia**: Alineación de valores ambientales y cultura corporativa
-- **Dr. Bronners:** Iniciativas de bienestar y responsabilidad social
+#### Empresas estadounidenses reconocidas
+- **Google**: programas de bienestar y cultura de innovación
+- **Patagonia**: alineación de valores ambientales y cultura corporativa
+- **Dr. Bronners:** iniciativas de bienestar y responsabilidad social
 
-#### Empresas Mexicanas Destacadas
-- **Grupo Bimbo**: Iniciativas de bienestar familiar y crecimiento profesional
-- **Pemex**: Programas de seguridad industrial y desarrollo técnico
-- **Cemex**: Enfoque en innovación y desarrollo sustentable
+#### Empresas mexicanas destacadas
+- **Grupo Bimbo**: iniciativas de bienestar familiar y crecimiento profesional
+- **Pemex**: programas de seguridad industrial y desarrollo técnico
+- **Cemex**: enfoque en innovación y desarrollo sustentable
 
-### Criterios de Análisis
+### Criterios de análisis
 
 Para cada ejemplo que encuentren, evalúen:
 
-#### Elementos Lingüísticos
-- **Tono y registro**: ¿Formal, casual, inspiracional?
-- **Terminología específica**: ¿Qué palabras clave usan consistentemente?
-- **Estructura del mensaje**: ¿Cómo organizan la información?
+#### Elementos lingüísticos
+- **Tono y registro**: ¿formal, casual, inspiracional?
+- **Terminología específica**: ¿qué palabras clave usan consistentemente?
+- **Estructura del mensaje**: ¿cómo organizan la información?
 
-#### Elementos Culturales
-- **Valores reflejados**: ¿Qué principios corporativos se comunican?
-- **Inclusividad**: ¿Cómo se dirigen a audiencias diversas?
-- **Autenticidad**: ¿El mensaje parece genuino o fabricado?
+#### Elementos culturales
+- **Valores reflejados**: ¿qué principios corporativos se comunican?
+- **Inclusividad**: ¿cómo se dirigen a audiencias diversas?
+- **Autenticidad**: ¿el mensaje parece genuino o fabricado?
 
-#### Elementos Estratégicos
-- **Call-to-action**: ¿Qué acciones esperan de quienes trabajan ahí?
-- **Diferenciación**: ¿Qué los distingue como lugar de trabajo?
-- **Consistencia**: ¿Cómo se alinea con su comunicación externa?
+#### Elementos estratégicos
+- **Call-to-action**: ¿qué acciones esperan de quienes trabajan ahí?
+- **Diferenciación**: ¿qué los distingue como lugar de trabajo?
+- **Consistencia**: ¿cómo se alinea con su comunicación externa?
 
 ### Publicación Grupal
 
-Cada grupo publicará su análisis en el canal "Comunicaciones Internas" de nuestro Teams con la siguiente información:
-
-**Línea de asunto:** "Employer Branding de [Nombre de Empresa] - [Nombres del equipo]"
+Cada grupo publicará su análisis en el canal "Employer branding", cubriendo la siguiente información:
 
 - Empresa seleccionada y sector empresarial
 - Ejemplo específico de comunicación interna encontrado (con enlace si es posible)
@@ -122,15 +130,17 @@ Cada grupo publicará su análisis en el canal "Comunicaciones Internas" de nues
 - Por lo menos un elemento culturale que refleja valores corporativos
 - 1 recomendación para mejorar su employer branding desde una perspectiva de traducción
 
-## Actividad 3: Sistemas de Comunicación Interna
+---
 
-### Recurso de Análisis: Plataformas Profesionales
+## Actividad 3: sistemas de comunicación interna
 
-**Artículo de referencia**: [Internal Communications](https://nectarhr.com/internal-communications) por Nectar HR
+### Recurso de análisis: plataformas profesionales
 
 Nectar es un software especializado en comunicación y reconocimiento de empleados, lo que nos permite entender cómo se gestionan las comunicaciones internas en organizaciones con sistemas maduros.
 
-### Gestión en Empresas con Sistemas Maduros
+**Artículo de referencia**: [Internal Communications](https://nectarhr.com/internal-communications) por Nectar HR
+
+### Gestión en empresas con sistemas maduros
 
 **Características identificadas**
 - Plataformas integradas para múltiples tipos de comunicación
@@ -144,7 +154,7 @@ Nectar es un software especializado en comunicación y reconocimiento de emplead
 - Terminología corporativa estandarizada
 - Múltiples formatos (correos, notificaciones push, dashboards)
 
-### Gestión en Empresas con Sistemas Menos Maduros
+### Gestión en empresas con sistemas menos maduros
 
 **Posibles características**
 - Comunicaciones ad-hoc sin plataforma centralizada
@@ -158,7 +168,7 @@ Nectar es un software especializado en comunicación y reconocimiento de emplead
 - Gestión de proyectos más compleja y variable
 - Oportunidad de agregar valor estratégico al proceso
 
-#### 🗳️ Encuesta Final - Poll Everywhere
+#### 🗳️ Encuesta - Poll Everywhere
 
 **Pregunta**: Como futuro traductor especializado, ¿qué aspecto de la gestión de comunicaciones internas te parece más desafiante?
 
@@ -168,18 +178,22 @@ Nectar es un software especializado en comunicación y reconocimiento de emplead
 - Gestionar múltiples formatos y plataformas simultáneamente
 - Balancear velocidad de entrega con calidad estratégica
 
-## Síntesis: Comunicaciones Internas como Especialización
+---
 
-### Competencias Clave para Traductores
+## Síntesis: comunicaciones internas como especialización
+
+### Competencias clave para traductores
 
 Basándose en nuestro análisis, las comunicaciones internas requieren:
 
-1. **Comprensión de cultura organizacional**: Más allá de la cultura nacional, entender la personalidad específica de cada empresa
-2. **Sensibilidad a audiencias múltiples**: Desde liderazgo ejecutivo hasta personal operativo
-3. **Consistencia estratégica**: Mantener coherencia con la marca empleadora y valores corporativos
-4. **Adaptabilidad de sistemas**: Trabajar efectivamente tanto en entornos tecnológicos maduros como en desarrollo
+1. **Comprensión de cultura organizacional**: más allá de la cultura nacional, entender la personalidad específica de cada empresa
+2. **Sensibilidad a audiencias múltiples**: desde liderazgo ejecutivo hasta personal operativo
+3. **Consistencia estratégica**: mantener coherencia con la marca empleadora y valores corporativos
+4. **Adaptabilidad de sistemas**: trabajar efectivamente tanto en entornos tecnológicos maduros como en desarrollo
 
-## Preguntas de Reflexión
+---
+
+## Preguntas de reflexión
 
 Mientras avanzas en las actividades, considera:
 
@@ -191,7 +205,7 @@ Mientras avanzas en las actividades, considera:
 ---
 
 ## 📥 Descarga este contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/presentacion-comunicaciones-internas.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana7/comunicaciones-internas.md) y descárgalo.
 
 ### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
@@ -203,4 +217,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Traducción de Comunicaciones Internas](traduccion-comunicaciones-internas.md)
+**Próxima actividad**: [Preparación para la tarea](tarea-preparación.md)
