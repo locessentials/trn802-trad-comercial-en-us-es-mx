@@ -134,43 +134,16 @@ Cada grupo publicará su análisis en el canal "Employer branding", cubriendo la
 
 ## Actividad 3: sistemas de comunicación interna
 
-### Recurso de análisis: plataformas profesionales
+Un componente práctico del trabajo en comunicaciones internas consiste en encontrar tu lugar como persona traductora dentro de sistemas con distintos niveles de madurez organizacional.
 
-Nectar es un software especializado en comunicación y reconocimiento de empleados, lo que nos permite entender cómo se gestionan las comunicaciones internas en organizaciones con sistemas maduros.
-
-**Artículo de referencia**: [Internal Communications](https://nectarhr.com/internal-communications) por Nectar HR
-
-### Gestión en empresas con sistemas maduros
-
-**Características identificadas**
-- Plataformas integradas para múltiples tipos de comunicación
-- Métricas de engagement y participación de empleados
-- Automatización de comunicaciones rutinarias
-- Personalización basada en roles y departamentos
-
-**Implicaciones para traducción**
-- Flujos de trabajo estructurados con tiempos definidos
-- Sistemas de revisión y aprobación establecidos
-- Terminología corporativa estandarizada
-- Múltiples formatos (correos, notificaciones push, dashboards)
-
-### Gestión en empresas con sistemas menos maduros
-
-**Posibles características**
-- Comunicaciones ad-hoc sin plataforma centralizada
-- Documentos dispersos en múltiples ubicaciones
-- Falta de consistencia en terminología y tono
-- Procesos de traducción reactivos en lugar de proactivos
-
-**Implicaciones para traducción**
-- Mayor responsabilidad del traductor en establecer consistencia
-- Necesidad de crear glosarios y guías de estilo desde cero
-- Gestión de proyectos más compleja y variable
-- Oportunidad de agregar valor estratégico al proceso
+| | Características identificadas | Implicaciones para traducción |
+| ----- | -------------------------- | -------------------------- |
+| **Gestión en empresas con sistemas maduros** | - Plataformas integradas para múltiples tipos de comunicación<br>- Métricas de engagement y participación de empleados<br>- Automatización de comunicaciones rutinarias<br>- Personalización basada en roles y departamentos | - Flujos de trabajo estructurados con tiempos definidos<br>- Sistemas de revisión y aprobación establecidos<br>- Terminología corporativa estandarizada<br>- Múltiples formatos (correos, notificaciones push, dashboards) |
+| **Gestión en empresas con sistemas menos maduros** | - Comunicaciones ad-hoc sin plataforma centralizada<br>- Documentos dispersos en múltiples ubicaciones<br>- Falta de consistencia en terminología y tono<br>- Procesos de traducción reactivos en lugar de proactivos | - Mayor responsabilidad del traductor en establecer consistencia<br>- Necesidad de crear glosarios y guías de estilo desde cero<br>- Gestión de proyectos más compleja y variable<br>- Oportunidad de agregar valor estratégico al proceso |
 
 #### 🗳️ Encuesta - Poll Everywhere
 
-**Pregunta**: Como futuro traductor especializado, ¿qué aspecto de la gestión de comunicaciones internas te parece más desafiante?
+**Pregunta**: ¿como futuro traductor especializado, ¿qué aspecto de la gestión de comunicaciones internas te parece más desafiante?
 
 **Temas a considerar en las respuestas**:
 - Mantener consistencia sin guías de estilo establecidas
