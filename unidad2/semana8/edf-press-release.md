@@ -44,8 +44,6 @@ EDF Renewables operates predominantly in Europe and North America but continues 
 
 ---
 
-## Source Attribution
-
 **Note**: This is an educational document created for translation practice in commercial and advertising translation courses. Content has been reorganized and synthesized to provide students with realistic corporate press release material for English-to-Spanish translation.
 
 **Press Release Adaptation**: This educational press release has been adapted and synthesized from three official EDF Renewables press releases for translation practice purposes. The content combines information from multiple announcements to create a comprehensive overview of EDF's renewable energy operations in Mexico.
