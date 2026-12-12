@@ -10,31 +10,42 @@ nav_order: 3
 
 **Valor**: 3 puntos
 
-**Modalidad**: Trabajo individual o en equipo
-
-## Descripción del proyecto
+**Modalidad**: trabajo individual o en equipo
 
 En esta asignación traducirás documentación de base de conocimientos para el software de traducción Lilt. Este contenido representa un ejemplo excelente para estudiantes de traducción, ya que presenta desafíos comunes al localizar documentación de ayuda para usuarios.
 
-La documentación de software presenta varios retos únicos que las personas traductoras deben navegar. Uno de los principales es la necesidad de hacer coincidir los nombres de botones y elementos de la interfaz de usuario en la traducción con lo que realmente aparece en la interfaz, a pesar de no siempre tener acceso a ella durante el proceso de traducción.
+---
 
-Adicionalmente, las limitaciones de caracteres representan un desafío significativo. El español tiende a expandirse en comparación con el inglés, ocupando más espacio en la página, y esto debe gestionarse cuidadosamente. Tu traducción debe evitar expandirse demasiado para mantener la funcionalidad de la interfaz.
+## Desafíos y ventajas
+
+### Desafíos de trabajar con este contenido
+
+La documentación de software presenta varios retos únicos que las personas traductoras deben navegar, como:
+
+- La necesidad de hacer coincidir los nombres de botones y elementos de la interfaz de usuario en la traducción con lo que realmente aparece en la interfaz, a pesar de no siempre tener acceso a ella durante el proceso de traducción.
+- Las limitaciones de caracteres representan un desafío significativo. El español tiende a expandirse en comparación con el inglés, ocupando más espacio en la página, y esto debe gestionarse cuidadosamente. Tu traducción debe evitar expandirse demasiado para mantener la funcionalidad de la interfaz.
+- El uso de imágenes con texto alternativo significa que hay que determinar qué hacer con ellos: primero, ¿dónde acceder a las imágenes? y después, ¿mantener la misma imagen? y ¿localizar o reescribir el texto alternativo?
 
 ### Ventajas de trabajar con este contenido
 
-- **Terminología especializada familiar**: El contenido utiliza terminología del campo de tecnología de traducción que ya conoces de tus estudios
-- **Formato markdown moderno**: Siguiendo la recomendación de Andrej Karpathy en su [charla de Y Combinator 2025](https://youtu.be/LCEmiRjPEtQ?si=lGnOZHMBDka3Dnx0), escribir contenido instruccional en formato markdown se está convirtiendo en una mejor práctica en la era de la IA
-- **Implementación de mejores prácticas**: Lilt ha implementado esta mejor práctica en su contenido instruccional, como puedes observar en la [página fuente original](https://support.lilt.com/kb/introduction-to-lilt-translate), que incluye un botón para copiar el contenido en formato markdown
+- **Terminología especializada familiar**: el contenido utiliza terminología del campo de tecnología de traducción que ya conoces de tus estudios.
+- **Formato markdown moderno**: según Andrej Karpathy en su [charla de Y Combinator 2025](https://youtu.be/LCEmiRjPEtQ?si=lGnOZHMBDka3Dnx0), escribir contenido instruccional en formato markdown se está convirtiendo en una mejor práctica en la era de la IA. Lilt ha implementado esta mejor práctica en su contenido instruccional, como puedes observar en la [página fuente original](https://support.lilt.com/kb/introduction-to-lilt-translate), que incluye un botón para copiar el contenido en formato markdown.
 
-## Preparación para el proyecto
+---
+
+## Indicaciones para el proyecto
 
 ### Organización grupal
 - **Tamaño sugerido:** 2 o 3 personas
 - **Asignación de roles:** Deben cambiar su rol del que tuvieron en la asignación anterior
 
-### Archivo para traducir
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-**Descarga el archivo** [lilt-translate-toolbar.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana7/lilt-translate-toolbar.md) para trabajar con una copia local
+**Archivo fuente para traducir**
+
+**Descarga el archivo** [lilt-translate-toolbar.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana7/lilt-translate-toolbar.md) desde el repositorio en GitHub para trabajar con una copia local del código fuente.
+
+<span class="clear"></span>
 
 #### Análisis del formato markdown
 
@@ -46,9 +57,10 @@ Antes de comenzar la traducción, es esencial que comprendas cómo el formato ma
 Hay que descargar el archivo .md y abrirlo para ver el markdown crudo.
 
 ```
-NOTA SOBRE LA GESTIÓN DE ESTE PROYECTO: Normalmente, las tareas de esta clase tienen
-un límite de entre 800 y 900 palabras. Este proyecto requiere aproximadamente 1200 palabras.
-Esta extensión mayor toma en cuenta las repeticiones presentes en el contenido; por lo tanto,
+NOTA SOBRE LA GESTIÓN DE ESTE PROYECTO
+A lo largo de este cursos, las tareas han tenido un límite de entre 800 y 900 palabras.
+Este proyecto requiere aproximadamente 1200 palabras. 
+Esta extensión mayor toma en cuenta las repeticiones presentes en el contenido; por lo tanto, 
 gestionar eficazmente estas repeticiones constituye un elemento clave del proyecto.
 Pueden completar el trabajo aprovechando las repeticiones estratégicamente,
 lo cual compensa el conteo más amplio sin incrementar la carga de trabajo.
@@ -149,6 +161,8 @@ Párrafo de 150-200 palabras que incluya:
 - **Nomenclatura:** Primer apellido de cada integrante, separados por guiones
 - **Ejemplo:** `HernándezMartínez_Brandt_lilt-translate-toolbar.md`
 - **Entrega:** Una sola persona del equipo entrega ambos archivos
+
+---
 
 ## Criterios de evaluación
 

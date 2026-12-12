@@ -34,6 +34,13 @@ Cuando abres un enlace a una página del curso, ves la **versión publicada** (y
 
 <span class="clear"></span>
 
+Antes de comenzar la traducción, es esencial que comprendas cómo el formato markdown se convierte en la página web final. Realiza una comparación detallada entre:
+
+- **Página en nuestro wiki:** [semana4/intro-to-quality-reviews.md](intro-to-quality-reviews.md)
+- **Archivo markdown crudo:** [https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/intro-to-quality-reviews.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana4/intro-to-quality-reviews.md)
+
+Hay que descargar el archivo .md y abrirlo para ver el markdown crudo.
+
 ### Instrucciones de formato
 
 - **Mantén el formato** [markdown original](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) en tu traducción.
