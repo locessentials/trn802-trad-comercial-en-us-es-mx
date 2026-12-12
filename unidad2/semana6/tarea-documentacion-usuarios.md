@@ -37,7 +37,10 @@ La documentación de software presenta varios retos únicos que las personas tra
 
 ### Organización grupal
 - **Tamaño sugerido:** 2 o 3 personas
-- **Asignación de roles:** Deben cambiar su rol del que tuvieron en la asignación anterior
+- **Asignación de roles:** deben cambiar su rol del que tuvieron en las asignaciones anterior
+
+### Texto para traducir
+Para este proyecto, el texto fuente es una adaptación del contenido del [Lilt Support Documentation](https://support.lilt.com/kb/introduction-to-lilt-translate). De varias páginas, tenemos una página adaptada para traducir. La página se llama: [LILT Translate Toolbar](lilt-translate-toolbar.md).
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
@@ -47,24 +50,9 @@ La documentación de software presenta varios retos únicos que las personas tra
 
 <span class="clear"></span>
 
-#### Análisis del formato markdown
-
-Antes de comenzar la traducción, es esencial que comprendas cómo el formato markdown se convierte en la página web final. Realiza una comparación detallada entre:
-
-- **Página en nuestro wiki:** [http://trn802.locessentials.com/unidad2/semana6/lilt-translate-toolbar.html](http://trn802.locessentials.com/unidad2/semana6/lilt-translate-toolbar.html)
-- **Archivo markdown crudo:** [https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/lilt-translate-toolbar.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/lilt-translate-toolbar.md)
-
-Hay que descargar el archivo .md y abrirlo para ver el markdown crudo.
-
-```
-NOTA SOBRE LA GESTIÓN DE ESTE PROYECTO
-A lo largo de este cursos, las tareas han tenido un límite de entre 800 y 900 palabras.
-Este proyecto requiere aproximadamente 1200 palabras. 
-Esta extensión mayor toma en cuenta las repeticiones presentes en el contenido; por lo tanto, 
-gestionar eficazmente estas repeticiones constituye un elemento clave del proyecto.
-Pueden completar el trabajo aprovechando las repeticiones estratégicamente,
-lo cual compensa el conteo más amplio sin incrementar la carga de trabajo.
-```
+> **NOTA IMPORTANTE SOBRE LA GESTIÓN DE ESTE PROYECTO**
+>
+> A lo largo de este cursos, las tareas han tenido un límite de entre 800 y 900 palabras. Este proyecto requiere aproximadamente 1200 palabras. Esta extensión mayor toma en cuenta las repeticiones presentes en el contenido; por lo tanto, gestionar eficazmente estas repeticiones constituye un elemento clave del proyecto. Pueden completar el trabajo aprovechando las repeticiones estratégicamente, lo cual compensa el conteo más amplio sin incrementar la carga de trabajo.
 
 #### Instrucciones de formato críticas
 
@@ -74,34 +62,34 @@ lo cual compensa el conteo más amplio sin incrementar la carga de trabajo.
 - **NO modifiques** los enlaces a archivos de imagen (esos se actualizarían posteriormente)
 - **Preserva todas las etiquetas** y elementos de código
 
-## Proceso del proyecto
+### Proceso del proyecto
 
-**Nota importante:** Registra el tiempo dedicado durante todo el proceso. Esta información será necesaria para la tabla de tiempo en tu documentación final.
+**Nota importante:** registra el tiempo dedicado durante todo el proceso. Esta información será necesaria para la tabla de tiempo en tu documentación final.
 
-### Fase 1: Análisis colaborativo del texto fuente
-1. **Revisión del formato**: Analicen juntos cómo funciona el formato markdown comparando la página web con el archivo crudo
-2. **Identificación de terminología**: Detecten términos especializados de tecnología de traducción
-3. **Análisis de limitaciones**: Identifiquen elementos donde la expansión del texto podría ser problemática
-4. **Planificación de coherencia**: Acuerden enfoques para mantener consistencia terminológica
+#### Fase 1: análisis colaborativo del texto fuente
+1. **Revisión del formato**: analicen juntos cómo funciona el formato markdown comparando la página web con el archivo crudo
+2. **Identificación de terminología**: detecten términos especializados de tecnología de traducción
+3. **Análisis de limitaciones**: identifiquen elementos donde la expansión del texto podría ser problemática
+4. **Planificación de coherencia**: acuerden enfoques para mantener consistencia terminológica
 
-### Fase 2: Desarrollo de guías de estilo
-1. **Creación de guías específicas**: Desarrollen aproximadamente 5 guías de estilo específicas para este tipo de documentación
-2. **Decisiones de localización**: Determinen cómo manejarán elementos de interfaz, atajos de teclado, y referencias técnicas
-3. **Criterios de expansión**: Establezcan límites para evitar expansión excesiva del texto
+#### Fase 2: desarrollo de guía de estilo
+1. **Creación de guía de estilo**: desarrollen aproximadamente 5 reglas para su guía de estilo para este proyecto
+2. **Decisiones de localización**: determinen cómo manejarán elementos de interfaz, atajos de teclado, y referencias técnicas
+3. **Criterios de expansión**: establezcan límites para evitar expansión excesiva del texto
 
-### Fase 3: Traducción y revisión
-1. **Traducción inicial**: Apliquen las guías de estilo desarrolladas de manera consistente
-2. **Revisión de formato**: Verifiquen que el markdown se mantenga intacto
-3. **Control de calidad**: Revisen terminología y coherencia
+#### Fase 3: traducción y revisión
+1. **Traducción inicial**: apliquen las guías de estilo desarrolladas de manera consistente
+2. **Revisión de formato**: verifiquen que el markdown se mantenga intacto
+3. **Control de calidad**: revisen terminología y coherencia
 
-### Fase 4: Corrección de estilo final y documentación
-1. **Prueba de formato**: Verifiquen que el markdown funcione correctamente
-2. **Revisión de expansión**: Confirmen que el texto no se haya expandido excesivamente
-3. **Documentación del proceso**: Completen el registro de tiempo y la reflexión grupal
+#### Fase 4: corrección de estilo final y documentación
+1. **Prueba de formato**: verifiquen que el markdown funcione correctamente
+2. **Revisión de expansión**: confirmen que el texto no se haya expandido excesivamente
+3. **Documentación del proceso**: completen el registro de tiempo y la reflexión grupal
 
-## Entregables
+### Entregables (3)
 
-### 1. Traducción completa (Archivo .md)
+#### 1. Traducción completa (archivo .md)
 
 **Archivo:** `Apellidos_lilt-translate-toolbar.md`
 
@@ -111,32 +99,9 @@ lo cual compensa el conteo más amplio sin incrementar la carga de trabajo.
 - **Enlaces a imágenes** mantenidos sin modificar
 - **Calidad profesional** apropiada para documentación de usuario
 
-### 2. Documentación del proceso grupal (Documento MS Word)
+#### 2. Guía de estilo con reglas aplicadas
 
-**Archivo:** `Apellidos_lilt-toolbar-reflexión.docx`
-
-#### Información del equipo
-Nombres completos de todas las personas traductoras, con roles específicos asignados durante el proyecto.
-
-#### Registro detallado de tiempo y tareas
-
-| **Fase del Proyecto** | **Completada por** | **Tiempo dedicado / persona** | **Desafíos encontrados** |
-|----------------------|--------------------|-----------------------------|--------------------------|
-| Análisis del texto fuente y formato | | | |
-| Desarrollo de guías de estilo | | | |
-| Traducción inicial | | | |
-| Revisión de formato markdown | | | |
-| Corrección de estilo final | | | |
-| Documentación y entrega | | | |
-
-**Total de horas del Team Member 1:**<br>
-**Total de horas del Team Member 2:**<br>
-**Total de horas del Team Member 3:**<br>
-**Total de horas del proyecto:** [Suma total]
-
-#### Guías de estilo aplicadas
-
-En lugar del glosario especializado, incluye una lista de aproximadamente 5 guías de estilo específicas que siguieron al traducir este contenido. Por ejemplo:
+En lugar del glosario especializado, incluye una lista de las aproximadamente 5 reglas que establecieron en su guía de estilo y que siguieron al traducir este contenido. Por ejemplo:
 
 | **Categoría** | **Guía de Estilo** | **Ejemplo de Aplicación** | **Justificación** |
 |-------------------|-----------------|---------------------------|-------------------|
@@ -146,21 +111,43 @@ En lugar del glosario especializado, incluye una lista de aproximadamente 5 guí
 | | | | |
 | | | | |
 
-#### Reflexión grupal
-Párrafo de 150-200 palabras que incluya:
+#### 3. Documentación del proceso grupal (Documento MS Word)
+
+**Archivo:** `Apellidos_lilt-toolbar-reflexión.docx`
+
+**Información del equipo:** nombres completos de todas las personas traductoras, con roles específicos asignados durante el proyecto.
+
+**Registro detallado de tiempo y tareas**
+
+| **Fase del proyecto** | **Completada por** | **Tiempo dedicado / persona** | **Desafíos encontrados** |
+|----------------------|--------------------|-----------------------------|--------------------------|
+| Análisis del texto fuente y formato | | | |
+| Desarrollo de guías de estilo | | | |
+| Traducción inicial | | | |
+| Revisión de formato markdown | | | |
+| Corrección de estilo final | | | |
+| Documentación y entrega | | | |
+
+**Total de horas del team member 1:**<br>
+**Total de horas del team member 2:**<br>
+**Total de horas del team member 3:**<br>
+**Total de horas del proyecto:** [suma total]
+
+**Reflexión grupal**  
+Párrafo de 150-200 palabras que incluya:  
 - **Principales desafíos** al traducir documentación técnica con formato markdown
 - **Estrategias utilizadas** para mantener el equilibrio entre precisión terminológica y limitaciones de espacio
 - **Decisiones de localización** más complejas relacionadas con elementos de interfaz de usuario
 - **Aprendizajes** sobre la importancia del formato markdown en documentación técnica moderna
 - **Cómo mejoraría el equipo** su proceso en futuros proyectos de documentación de software
 
-### Formato de entrega
+#### Formato de entrega
 - **Archivos:** 
   - `Apellidos_lilt-translate-toolbar.md`
   - `Apellidos_lilt-toolbar-reflexión.docx`
-- **Nomenclatura:** Primer apellido de cada integrante, separados por guiones
+- **Nomenclatura:** primer apellido de cada integrante, separados por guiones
 - **Ejemplo:** `HernándezMartínez_Brandt_lilt-translate-toolbar.md`
-- **Entrega:** Una sola persona del equipo entrega ambos archivos
+- **Entrega:** una sola persona del equipo entrega ambos archivos
 
 ---
 

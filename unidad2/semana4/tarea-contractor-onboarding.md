@@ -41,7 +41,7 @@ Antes de comenzar la traducción, es esencial que comprendas cómo el formato ma
 
 Hay que descargar el archivo .md y abrirlo para ver el markdown crudo.
 
-### Instrucciones de formato
+#### Instrucciones de formato
 
 - **Mantén el formato** [markdown original](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) en tu traducción.
 - **Conserva la estructura** de encabezados, listas y tablas.
