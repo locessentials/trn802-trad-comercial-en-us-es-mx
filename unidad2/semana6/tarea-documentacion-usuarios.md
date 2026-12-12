@@ -46,7 +46,7 @@ Para este proyecto, el texto fuente es una adaptación del contenido del [Lilt S
 
 **Archivo fuente para traducir**
 
-**Descarga el archivo** [lilt-translate-toolbar.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana7/lilt-translate-toolbar.md) desde el repositorio en GitHub para trabajar con una copia local del código fuente.
+**Descarga el archivo** [lilt-translate-toolbar.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana6/lilt-translate-toolbar.md) desde el repositorio en GitHub para trabajar con una copia local del código fuente.
 
 <span class="clear"></span>
 

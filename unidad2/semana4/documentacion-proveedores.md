@@ -8,7 +8,7 @@ nav_order: 1
 
 # Exposición: documentación con proveedores
 
-**Tiempo estimado**: 45 minutos
+**Tiempo estimado**: 1 hora
 
 **Modalidad**: presentación interactiva con análisis documental
 

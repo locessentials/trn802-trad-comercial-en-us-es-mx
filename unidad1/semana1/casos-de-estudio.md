@@ -8,7 +8,7 @@ nav_order: 2
 
 # Casos de estudio de traducción comercial
 
-**Tiempo estimado**: 60 minutos
+**Tiempo estimado**: 1 hora
 
 **Modalidad**: Actividad en grupos pequeños
 
@@ -26,7 +26,7 @@ Al completar esta actividad, podrás:
 
 ## Instrucciones del caso de estudio
 
-### Paso 1: selección de empresa (5-10 minutos)
+### Paso 1: selección de empresa
 
 **Trabajando en grupos pequeños**, seleccionen una empresa que cumpla estos criterios:
 - **Presencia internacional** con comunicación en inglés y español
@@ -36,7 +36,7 @@ Al completar esta actividad, podrás:
 **Empresas sugeridas:**
 - Netflix, Mercado Libre, Coca-Cola, etc.
 
-### Paso 2: identificación de comunicaciónes (10 minutos)
+### Paso 2: identificación de comunicaciónes
 
 #### Comunicación informativa
 
@@ -70,7 +70,7 @@ Busquen y seleccionen **un ejemplo de comunicación persuasiva** de la misma emp
 - **Audiencia objetivo** (clientes potenciales, segmento específico, etc.)
 - **Propósito principal** (persuadir, vender, generar interés, etc.)
 
-### Paso 3: Especificaciones de traducción (15 minutos)
+### Paso 3: Especificaciones de traducción
 
 En esta actividad, y a lo largo del curso y tu carrera, tendrás que basar tu trabajo en la traducción en especificaciones. Para esta parte de nuestra actividad, utilizarás las **Especificaciones de traducción estandarizadas de Tranquality** para guiar tu análisis y entender cómo los requisitos de traducción cambian dependiendo del objetivos del contenido.
 
@@ -94,7 +94,7 @@ Utilizando los parámetros del marco, analicen las diferencias en:
 - **Corespondencia**: ¿Cuánta libertad para adaptar o transcreear?
 - **Riesgos principales**: ¿Pérdida de impacto? ¿Inadecuación cultural?
 
-### Paso 4: análisis comparativo (15 minutos)
+### Paso 4: análisis comparativo
 
 **Pregunta clave:** ¿cómo cambiarían las especificaciones para tu trabajo como traductor entre estos dos tipos de comunicación?
 

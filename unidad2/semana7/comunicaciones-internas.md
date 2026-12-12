@@ -8,7 +8,7 @@ nav_order: 1
 
 # Exposición: comunicaciones internas y employer branding
 
-**Tiempo estimado**: 45 minutos
+**Tiempo estimado**: 1 hora
 
 **Modalidad**: Presentación interactiva con encuestas y análisis
 

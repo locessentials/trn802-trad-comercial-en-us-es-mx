@@ -8,13 +8,13 @@ nav_order: 2
 
 # Preparación para la tarea: traducción de comunicaciones internas
 
-**Tiempo estimado**: 40 minutos
+**Tiempo estimado**: 1 hora
 
-**Modalidad**: Análisis del texto fuente para traducción
+**Modalidad**: análisis del texto fuente para traducción
 
 Esta actividad te permite analizar en detalle el contenido de NetApp que traducirás esta semana, identificando elementos clave como audiencia, propósito, terminología especializada y tono corporativo que influirán en tus decisiones de traducción.
 
-## Objetivos de la actividad
+**Objetivos de la actividad**
 
 Al completar este análisis, podrás:
 - **Identificar** la audiencia específica y propósito comunicativo del texto
@@ -22,27 +22,38 @@ Al completar este análisis, podrás:
 - **Evaluar** el tono y registro apropiados para la traducción
 - **Planificar** estrategias de traducción basadas en el análisis del texto fuente
 
-## Contexto: Recursos sobre Traducción Corporativa
+---
 
-### Perspectivas Profesionales (Lectura Rápida)
+## Contexto: recursos sobre traducción corporativa
+
+### Perspectivas profesionales (lectura rápida)
 
 **[Bureau Works](https://www.bureauworks.com/blog/how-to-translate-corporate-communication-while-staying-true-to-company-culture-fc)** enfatiza que mantener la cultura corporativa en traducción requiere entender profundamente los valores organizacionales y adaptar el mensaje sin perder la autenticidad de la marca empleadora. Bureau Works es una plataforma de gestión de traducción que trabaja con empresas multinacionales en proyectos de localización corporativa.
 
 **[ILS Translations](https://www.ilstranslations.com/wp-content/uploads/2018/11/ILS-internal.pdf)** destaca que las comunicaciones internas requieren consideraciones específicas de audiencia (empleados actuales vs. candidatos potenciales) y que el tono debe reflejar tanto la personalidad corporativa como las expectativas culturales del mercado objetivo. ILS Translations es una empresa especializada en traducción corporativa con enfoque en comunicaciones internas y materiales de recursos humanos.
 
-## Análisis del Texto Fuente: Life at NetApp
+---
 
-### Contexto empresarial
+## Análisis del texto fuente: Life at NetApp
 
-**NetApp** es una compañía multinacional con sede en California que desarrolla soluciones de gestión de datos híbridos y multicloud. Su enfoque en cultura corporativa inclusiva y programas de diversidad los ha posicionado como un empleador de elección en el sector tecnológico. Para esta tarea, trabajarás con contenido dirigido a su fuerza laboral actual y candidatos potenciales.
+**NetApp** es una compañía multinacional con sede en California que desarrolla soluciones de gestión de datos híbridos y multicloud. Su enfoque en cultura corporativa inclusiva y programas de diversidad los ha posicionado como un empleador de elección en el sector tecnológico. 
 
-**Conexión con el semestre:** Volveremos a trabajar con contenido de NetApp en la **Semana 7** cuando nos enfoquemos en *Documentación Técnica y Servicio al Cliente*. Esto te permitirá comparar las estrategias comunicativas de NetApp cuando se dirige a audiencias internas versus externas, observando cómo adaptan su tono, terminología y enfoque según el público objetivo.
+### Texto para traducir
+Para la tarea de esta semana, el texto fuente es una página del sitio web de NetApp dirigida a su fuerza laboral actual y candidatos potenciales. La página se llama **[Life at NetApp](https://careers.netapp.com/life-at-netapp)**, y su recreación para el wiki de nuestro curso está disponible aquí: [Life at NetApp](life-at-netapp.md).
+
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+**Archivo fuente para traducir**
+
+**Descarga el archivo** [life-at-netapp.md](https://github.com/locessentials/trn802-trad-comercial-en-us-es-mx/blob/main/unidad2/semana7/life-at-netapp.md) desde el repositorio en GitHub para trabajar con una copia local del código fuente.
+
+<span class="clear"></span>
 
 ### Instrucciones de Análisis
 
-Revisa el contenido de [Life at NetApp](life-at-netapp.md) y completa la siguiente tabla de análisis:
+Revisa el contenido de Life at NetApp y completa la siguiente tabla de análisis.
 
-#### Tabla de Análisis Textual
+#### Tabla de análisis textual
 
 | **Elemento** | **Análisis** | **Implicaciones para Traducción** |
 |---|---|---|
@@ -114,11 +125,21 @@ Completa esta tabla con tus planes iniciales:
 | **Estadísticas de Impacto** | [¿Cómo presentarás los números?] | [¿Contexto mexicano?] | [¿Formato de tabla?] |
 | **Sección de Conexión Social** | [¿Adaptar redes/mantener enlaces?] | [¿Audiencia mexicana?] | [¿Hashtags en inglés/español?] |
 
-## Actividad Opcional: Comunicaciones Internas Relacionadas
+### Publicación de Análisis
 
-### Pregunta de Reflexión
+Publica tu análisis preliminar en el canal **"Comunicaciones Internas"** de Teams:
 
-Basándote en el contenido de "Life at NetApp", **imagina qué otros tipos de comunicaciones internas** relacionadas con estos temas se publicarían y traducirían en una empresa como NetApp:
+**Línea de asunto**: "Análisis Pre-Traducción NetApp - [Tu nombre]"
+
+1. **3 términos más desafiantes** identificados y tu estrategia inicial para cada uno
+2. **1 elemento cultural** que requiere adaptación y tu propuesta
+3. **1 pregunta específica** sobre el texto que te gustaría discutir antes de traducir
+
+---
+
+## Reflexión
+
+Basándote en el contenido de «Life at NetApp», **imagina otros tipos de comunicaciones internas** que se publicarían y traducirían en una empresa como NetApp.
 
 **Ejemplos a considerar:**
 - Anuncios sobre nuevos miembros en los business resource groups
@@ -128,17 +149,7 @@ Basándote en el contenido de "Life at NetApp", **imagina qué otros tipos de co
 - Reportes trimestrales de progreso en iniciativas ESG
 - Comunicados sobre cambios de liderazgo o estructura organizacional
 
-**Pregunta de discusión**: ¿Cómo cambiarían las consideraciones de traducción entre este texto de reclutamiento y las comunicaciones internas dirigidas a empleados actuales?
-
-## Publicación de Análisis
-
-Publica tu análisis preliminar en el canal **"Comunicaciones Internas"** de Teams:
-
-**Línea de asunto**: "Análisis Pre-Traducción NetApp - [Tu nombre]"
-
-1. **3 términos más desafiantes** identificados y tu estrategia inicial para cada uno
-2. **1 elemento cultural** que requiere adaptación y tu propuesta
-3. **1 pregunta específica** sobre el texto que te gustaría discutir antes de traducir
+**Preguntas:** ¿cómo cambia la estrategia de traducción al trabajar con otro tipo de contenido? ¿cómo cambia la forma de dirigirse a cada público: empleadxs actuales y candidatxs potenciales?
 
 ---
 

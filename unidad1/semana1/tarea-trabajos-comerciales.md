@@ -8,7 +8,7 @@ nav_order: 4
 
 # Búsqueda de trabajos en traducción comercial
 
-**Tiempo estimado**: 30-45 minutos
+**Tiempo estimado**: 30-60 minutos
 
 **Modalidad**: actividad individual (opcional)
 

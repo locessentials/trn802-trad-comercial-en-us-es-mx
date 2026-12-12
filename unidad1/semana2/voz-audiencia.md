@@ -8,7 +8,7 @@ nav_order: 1
 
 # Exposición: voz de marca y perfiles de audiencia
 
-**Tiempo estimado**: 15 minutos
+**Tiempo estimado**: 30 minutos
 
 **Modalidad**: exposición interactiva con encuestas
 

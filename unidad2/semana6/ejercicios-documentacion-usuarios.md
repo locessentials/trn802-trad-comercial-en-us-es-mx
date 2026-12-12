@@ -8,7 +8,7 @@ nav_order: 2
 
 # Ejercicios: documentación para usuarios
 
-**Tiempo estimado**: 60 minutos
+**Tiempo estimado**: 1 hora
 
 **Modalidad**: individual + discusión grupal
 
