@@ -39,7 +39,7 @@ Al completar este análisis, podrás:
 **NetApp** es una compañía multinacional con sede en California que desarrolla soluciones de gestión de datos híbridos y multicloud. Su enfoque en cultura corporativa inclusiva y programas de diversidad los ha posicionado como un empleador de elección en el sector tecnológico. 
 
 ### Texto para traducir
-Para la tarea de esta semana, el texto fuente es una página del sitio web de NetApp dirigida a su fuerza laboral actual y candidatos potenciales. La página se llama **[Life at NetApp](https://careers.netapp.com/life-at-netapp)**, y su recreación para el wiki de nuestro curso está disponible aquí: [Life at NetApp](life-at-netapp.md).
+La tarea de esta semana es traducir una página del sitio web de NetApp dirigida a su fuerza laboral actual y candidatos potenciales. La página se llama **[Life at NetApp](https://careers.netapp.com/life-at-netapp)**, y su recreación para el wiki de nuestro curso está disponible aquí: [Life at NetApp](life-at-netapp.md).
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 

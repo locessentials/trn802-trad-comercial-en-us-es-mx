@@ -75,7 +75,7 @@ Hay que descargar el archivo .md y abrirlo para ver el markdown crudo.
 2. **Correcciones finales:** Ajusten inconsistencias y errores detectados
 3. **Documentación del proceso:** Completen el registro de tiempo, reflexión grupal y glosario
 
-### Entregables
+### Entregables (3)
 
 #### 1. Traducción completa (archivo .md)
 
@@ -86,7 +86,19 @@ Hay que descargar el archivo .md y abrirlo para ver el markdown crudo.
 - **Decisiones de traducción** aplicadas consistentemente por todo el equipo
 - **Calidad profesional** apropiada para capacitación de contratistas
 
-#### 2. Documentación del proceso grupal (documento Word)
+#### 2. Glosario especializado (base de datos, documento Word)
+
+**Archivo:** `Apellidos_glosario-quality-reviews.xlsx`
+
+| **English Term** | **English Definition** | **Spanish Term** | **Spanish Definition** | **Sources** | **Notes** |
+|------------------|------------------------|------------------|------------------------|-------------|-----------|
+| | | | | | |
+| | | | | | |
+| | | | | | |
+
+*Incluye un mínimo de 5-10 términos especializados*
+
+#### 3. Documentación del proceso grupal (documento Word)
 
 **Archivo:** `Apellidos_reflexión-quality-reviews.docx`  
 
@@ -106,16 +118,6 @@ Hay que descargar el archivo .md y abrirlo para ver el markdown crudo.
 
 **Total de horas del proyecto:** [Suma total]
 
-**Glosario especializado**
-
-| **English Term** | **English Definition** | **Spanish Term** | **Spanish Definition** | **Sources** | **Notes** |
-|------------------|------------------------|------------------|------------------------|-------------|-----------|
-| | | | | | |
-| | | | | | |
-| | | | | | |
-
-*Incluye un mínimo de 5-10 términos especializados*
-
 **Reflexión grupal**  
 Párrafo de 150-200 palabras que incluya:
 - **Principales desafíos** enfrentados en la traducción de terminología especializada de localización
@@ -127,6 +129,7 @@ Párrafo de 150-200 palabras que incluya:
 #### Formato de entrega
 - **Archivos:** 
   - `Apellidos_intro-to-quality-reviews.md`
+  - `Apellidos_glosario-quality-reviews.xlsx`
   - `Apellidos_reflexión-quality-reviews.docx`
 - **Nomenclatura:** apellidos de cada integrante, separados por guiones bajos
 - **Ejemplo:** `Brandt_GuerreraFlores_intro-to-quality-reviews.md`
