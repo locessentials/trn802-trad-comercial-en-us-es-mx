@@ -12,8 +12,6 @@ nav_order: 1
 
 **Modalidad**: un video interactivo, un podcast y ejercicios prácticos
 
-Esta semana exploraremos los desafíos específicos de traducir documentación para usuarios. A través del análisis de casos reales y la experiencia de profesionales de la industria, exploraremos la competencia clave de la gestión terminológica, una habilidad crucial para traducir efectivamente manuales, guías de usuario y documentación técnica que facilite la experiencia del usuario final.
-
 La **documentación para usuarios** es el conjunto de materiales informativos diseñados para ayudar a la clientela a utilizar un producto de manera efectiva después de haberlo adquirido. Antes de explorar los desafíos específicos que enfrentan las personas traductoras al trabajar con este tipo de contenido, primero examinaremos el contexto más amplio de la gestión terminológica en empresas que producen documentación técnica, ya que el uso correcto de la terminología puede determinar el éxito o el fracaso de la experiencia del usuario al utilizar productos recién adquiridos. En esta lección, este contexto más amplio queda representado principalmente por una encuesta de TEKOM y una entrevista a una Arquitecta de Contenido Global.
 
 ---
@@ -164,4 +162,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Más ejercicios de documentación para usuarios](ejercicios-documentacion-usuarios.md)
+**Próxima actividad**: [Ejercicios de documentación para usuarios](ejercicios-documentacion-usuarios.md)
