@@ -49,62 +49,25 @@ Para la tarea de esta semana, el texto fuente es una página del sitio web de Ne
 
 <span class="clear"></span>
 
-### Instrucciones de Análisis
+### Preguntas guiatorias para el análisis
 
-Revisa el contenido de Life at NetApp y completa la siguiente tabla de análisis.
-
-#### Tabla de análisis textual
-
-| **Elemento** | **Análisis** | **Implicaciones para Traducción** |
-|---|---|---|
-| **Audiencia Primaria** | [¿Quién leería este contenido?] | [¿Cómo adaptar para audiencia mexicana?] |
-| **Propósito Comunicativo** | [¿Qué busca lograr el texto?] | [¿Qué función debe cumplir en español?] |
-| **Tono Corporativo** | [¿Formal, inspiracional, casual?] | [¿Qué tono funciona en español mexicano?] |
-| **Terminología de Valores** | [Lista 5 términos clave] | [¿Traducción directa o adaptación?] |
-| **Terminología de HR/Diversidad** | [Lista 5 términos especializados] | [¿Equivalencias establecidas en español?] |
-| **Elementos Culturales** | [Referencias culturales específicas] | [¿Qué adaptar para contexto mexicano?] |
-
-### Preguntas de Análisis Específico
-
-#### 1. Audiencia Objetivo
+#### 1. Audiencia objetivo
 **¿Quién específicamente aplicaría para trabajar en NetApp?**
 
 Considera estos factores:
-- **Perfil profesional**: ¿Qué tipo de experiencia y formación buscan?
-- **Valores personales**: ¿Qué características personales valoran?
-- **Etapa de carrera**: ¿Se dirigen a profesionales junior, senior, o ambos?
-- **Diversidad demográfica**: ¿Cómo se refleja su compromiso con la inclusión?
+- **Perfil profesional**: ¿qué tipo de experiencia y formación buscan?
+- **Valores personales**: ¿qué características personales valoran?
+- **Etapa de carrera**: ¿se dirigen a profesionales junior, senior, o ambos?
+- **Diversidad demográfica**: ¿cómo se refleja su compromiso con la inclusión?
 
-#### 2. Terminología Crítica
-**Identifica y analiza estos tipos de términos:**
+#### 2. Terminología crítica
+**Identifica y analiza los siguientes grupos de términos.**
 
-##### Nombres de Programas
-- NetAbled
-- VIBE (Visionaries Inspiring Black Excellence)
-- Proud @ NetApp
-- UNIDOS @ NetApp
-- Women in Technology
-- NetApp Cares
-
-**Pregunta**: ¿Qué estrategia usarás para cada nombre de programa? ¿Traducción, adaptación, o mantenimiento del original con explicación?
-
-##### Conceptos de Valores Corporativos
-- "high-achieving culture"
-- "own their careers"
-- "build belonging"
-- "growth mindset"
-- "fixed-mindset quicksand"
-
-**Pregunta**: ¿Cómo traducirás estos conceptos manteniendo su impacto motivacional en español?
-
-##### Terminología de Diversidad e Inclusión
-- "inclusion and belonging"
-- "business resource groups"
-- "invisible and visible disabilities"
-- "LGBTQIA+ community and allies"
-- "operational excellence"
-
-**Pregunta**: ¿Qué terminología está ya establecida en español mexicano para estos conceptos? ¿Dónde necesitas investigar más?
+| | Términos | Pregunta |
+| ----- | ----- | ----- |
+| **Nombres de programas** | - NetAbled<br>- VIBE (Visionaries Inspiring Black Excellence)<br>- Proud @ NetApp<br>- UNIDOS @ NetApp<br>- Women in Technology<br>- NetApp Cares | ¿Qué estrategia usarás para cada nombre de programa? ¿Traducción, adaptación, o mantenimiento del original con explicación? |
+| **Referencias a valores corporativos** | - "high-achieving culture"<br>- "own their careers"<br>- "build belonging"<br>- "growth mindset"<br>- "fixed-mindset quicksand" | ¿Cómo traducirás estos conceptos manteniendo su impacto motivacional en español? |
+| **Terminología de diversidad e inclusión** | - "inclusion and belonging"<br>- "business resource groups"<br>- "invisible and visible disabilities"<br>- "LGBTQIA+ community and allies"<br>- "operational excellence" | ¿Qué terminología está ya establecida en español mexicano para estos conceptos? ¿Dónde necesitas investigar más? |
 
 #### 3. Adaptación Cultural
 **Elementos culturales a considerar:**
