@@ -67,7 +67,7 @@ Tu análisis debe enfocarse en cuatro áreas principales:
 
 ### Publicación
 
-Publica tu análisis en el **canal "Documentación proveedores"**:
+Publica tu análisis en el canal **«Documentación proveedores»**:
 
 **Línea de asunto**: "Análisis contractual - [Tu nombre]"
 

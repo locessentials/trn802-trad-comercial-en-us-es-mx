@@ -120,7 +120,7 @@ Como traductor comercial, ¿qué elementos de voz de marca prioritizarían al tr
 
 ### Publicación
 
-Publiquen su investigación en el **canal "Voz y Personas"** con la siguiete información.
+Publiquen su investigación en el canal **«Voz y Personas»** con la siguiete información.
 
 #### Contenido del Post
 

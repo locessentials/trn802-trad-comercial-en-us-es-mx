@@ -113,7 +113,7 @@ Comparen ambos estilos, ampliando tu analisis en:
 
 ### Paso 5: publicación
 
-Publica tu investigación en **el canal "Case Studies"** de nuestra plataforma de chat con el siguiente formato:
+Publica tu investigación en el canal **«Case Studies»** de nuestra plataforma de chat con el siguiente formato:
 
 #### Contenido del post
 

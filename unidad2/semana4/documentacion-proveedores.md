@@ -122,7 +122,7 @@ Para cada documento que encuentres, observa:
 
 ### Publicación de hallazgos
 
-Publica tu análisis en el **canal "Documentación Proveedores"**:
+Publica tu análisis en el canal **«Documentación proveedores»**:
 
 ```
 Línea de asunto: "Análisis estructural: [tipo de documento] - [Nombres del equipo]"

@@ -209,7 +209,7 @@ No existen respuestas fáciles, pero la conciencia crítica es el primer paso pa
 
 ### Actividad 1: Especificaciones de Contenido por Plataforma
 
-Selecciona una plataforma de redes sociales y completa la siguiente tabla investigando sus especificaciones actuales. Comparte tus hallazgos en el canal "Social Media Campaigns" de Teams.
+Selecciona una plataforma de redes sociales y completa la siguiente tabla investigando sus especificaciones actuales. Comparte tus hallazgos en el canal **«Social Media Campaigns»**.
 
 #### Ejemplo: LinkedIn Content Specifications
 
@@ -244,7 +244,7 @@ Selecciona una marca con presencia activa en múltiples plataformas. Analiza có
 4. Si existe versión en inglés y español, ¿cómo se adapta el contenido culturalmente?
 5. ¿Qué lecciones puedes aplicar a tu propio trabajo de transcreación?
 
-**Entrega**: Publica un análisis breve (300-400 palabras) con capturas de pantalla de ejemplo en el canal de Teams.
+**Entrega**: Publica un análisis breve (300-400 palabras) con capturas de pantalla de ejemplo.
 
 ## Síntesis
 

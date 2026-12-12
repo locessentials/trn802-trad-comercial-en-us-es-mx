@@ -52,7 +52,7 @@ Para la tarea de esta semana, el texto fuente es una página del sitio web de Ne
 ### Preguntas guiatorias para el análisis
 
 #### 1. Audiencia objetivo
-**¿Quién específicamente aplicaría para trabajar en NetApp?**
+**¿Quiénes exactamente se postularían para trabajar en NetApp?**
 
 Considera estos factores:
 - **Perfil profesional**: ¿qué tipo de experiencia y formación buscan?
@@ -69,34 +69,37 @@ Considera estos factores:
 | **Referencias a valores corporativos** | - "high-achieving culture"<br>- "own their careers"<br>- "build belonging"<br>- "growth mindset"<br>- "fixed-mindset quicksand" | ¿Cómo traducirás estos conceptos manteniendo su impacto motivacional en español? |
 | **Terminología de diversidad e inclusión** | - "inclusion and belonging"<br>- "business resource groups"<br>- "invisible and visible disabilities"<br>- "LGBTQIA+ community and allies"<br>- "operational excellence" | ¿Qué terminología está ya establecida en español mexicano para estos conceptos? ¿Dónde necesitas investigar más? |
 
-#### 3. Adaptación Cultural
-**Elementos culturales a considerar:**
+#### 3. Adaptación cultural
+**Aspectos culturales a considerar:**
 
-- **Referencia al CEO**: ¿Cómo se presenta el liderazgo en culturas corporativas mexicanas?
-- **Voluntariado corporativo**: ¿Cómo se perciben estos programas en México?
-- **Diversidad e inclusión**: ¿Qué diferencias hay en cómo se comunican estos temas?
-- **"Work-life balance"**: ¿Cómo se expresa este concepto en español empresarial mexicano?
+- **Referencia al CEO**: ¿cómo se presenta el liderazgo en culturas corporativas mexicanas?
+- **Voluntariado corporativo**: ¿cómo se perciben estos programas en México?
+- **Diversidad e inclusión**: ¿qué diferencias hay en cómo se comunican estos temas?
+- **"Work-life balance"**: ¿cómo se expresa este concepto en español empresarial mexicano?
 
-### Tabla de Estrategias de Traducción
+#### 4. Elementos misceláneos
+**Aspectos de localización a considerar:**
 
-Completa esta tabla con tus planes iniciales:
+- **Estadísticas y métricas**: ¿cómo adaptarás los formatos numéricos al español y a la audiencia meta?
+- **Enlaces a redes sociales**: ¿mantendrás los enlaces originales en inglés, los redirigirás a cuentas locales o explicarás qué ocurre al abrirlos?
+- **Hashtags**: ¿conservarás los hashtags originales en inglés, los traducirás o combinarás ambos según su función?
 
-| **Sección del Texto** | **Estrategia Principal** | **Justificación** | **Posibles Desafíos** |
-|---|---|---|---|
-| **Introducción/Valores** | [Adaptación/Traducción directa] | [¿Por qué esta estrategia?] | [¿Qué dificultades prevés?] |
-| **Nombres de Programas BRG** | [¿Mantener/Adaptar/Explicar?] | [¿Cuál es tu lógica?] | [¿Cómo resolver ambigüedades?] |
-| **Estadísticas de Impacto** | [¿Cómo presentarás los números?] | [¿Contexto mexicano?] | [¿Formato de tabla?] |
-| **Sección de Conexión Social** | [¿Adaptar redes/mantener enlaces?] | [¿Audiencia mexicana?] | [¿Hashtags en inglés/español?] |
+#### 5. Hallazgos específicos de tu análisis
+**¿Qué elemento particular encontraste en la página que requiere atención de localización?**
 
-### Publicación de Análisis
+- **Elemento detectado**: ¿qué palabra, expresión, diseño, testimonio o referencia llamó tu atención por no tener una equivalencia directa?
+- **Desafío de traducción o localización**: ¿por qué resulta complejo resolverlo en español?
+- **Propuesta de solución**: ¿cómo lo resolverías y qué criterio justifica tu decisión?
 
-Publica tu análisis preliminar en el canal **"Comunicaciones Internas"** de Teams:
+### Publicación de análisis
 
-**Línea de asunto**: "Análisis Pre-Traducción NetApp - [Tu nombre]"
+Publica tu análisis preliminar en el canal **«Comunicaciones Internas»** respondiendo al menos a una pregunta o término de **cada sección** de la guía:
 
-1. **3 términos más desafiantes** identificados y tu estrategia inicial para cada uno
-2. **1 elemento cultural** que requiere adaptación y tu propuesta
-3. **1 pregunta específica** sobre el texto que te gustaría discutir antes de traducir
+1. **Audiencia objetivo:** indica al menos un factor de la audiencia y explica cómo influye en la traducción.
+2. **Terminología crítica:** selecciona **3 términos desafiantes** de la tabla y presenta tu estrategia inicial para cada un (traducción, adaptación o mantenimiento con explicación).
+3. **Adaptación cultural:** elige **1 aspecto cultural** y comparte tu propuesta para el contexto meta.
+4. **Elementos misceláneos:** aborda al menos **1 elemento de localización** y explica cómo lo manejarás.
+5. **Hallazgos específicos:** comparte **1 elemento particular** que hayas detectado en la página, el reto que plantea y una pregunta específica sobre el texto que te gustaría discutir antes de traducir.
 
 ---
 

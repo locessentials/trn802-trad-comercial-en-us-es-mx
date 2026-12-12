@@ -123,7 +123,7 @@ En esta actividad, enfóquense principalmente en **identificar los términos dif
 
 ### Paso 3: publicación
 
-Publiquen su investigación en el **canal "Documentos Comerciales"** con la siguiente información.
+Publiquen su investigación en el canal **«Documentos Comerciales»** con la siguiente información.
 
 **Volumen**: máximo 600-900 palabras (alrededor de 3 párrafos), con ejemplos específicos del documento analizado.
 

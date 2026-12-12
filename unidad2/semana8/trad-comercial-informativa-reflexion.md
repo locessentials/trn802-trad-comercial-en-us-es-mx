@@ -117,7 +117,7 @@ Reflexiona sobre la efectividad de tu traducción:
 
 ## Publicación en Teams
 
-Comparte tu análisis en el canal **"Unidad 2 - Reflexión"** de Teams:
+Comparte tu análisis en el canal **«Unidad 2 - Reflexión»**.
 
 ### Formato de Publicación
 

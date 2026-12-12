@@ -182,7 +182,7 @@ Lista todas las fuentes consultadas en formato consistente:
 
 #### 1. Crea una carpeta que luego puedes compartir en el plataforma de chat del grupo
 
-En un canal como **Proyecto finales**, crea una carpeta con el siguiente formato de nombre:
+En el canal **Proyecto finales**, crea una carpeta con el siguiente formato de nombre:
 
 ```
 Empresa Proyecto - Apellidos

@@ -67,7 +67,7 @@ En grupos pequeños identifiquen y lean un artículo de calidad que explica los 
 
 Después de su lectura, comparten sus hallazgos en una publicación.
 
-**Dónde:** el canal "Employer branding"
+**Dónde:** en el canal "Employer branding"
 
 **Formato:** sigan el formato de siempre (asunto ilustrativo, sus nombres y hallazgos en un formato que sea fácil de leer)
 
@@ -122,7 +122,7 @@ Para cada ejemplo que encuentren, evalúen:
 
 ### Publicación Grupal
 
-Cada grupo publicará su análisis en el canal "Employer branding", cubriendo la siguiente información:
+Cada grupo publicará su análisis en el canal **«Employer branding»**, cubriendo la siguiente información:
 
 - Empresa seleccionada y sector empresarial
 - Ejemplo específico de comunicación interna encontrado (con enlace si es posible)

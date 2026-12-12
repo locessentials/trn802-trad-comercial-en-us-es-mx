@@ -72,7 +72,7 @@ Analiza la oportunidad identificando:
 
 ### Paso 4: publicación
 
-Publica tu hallazgo en el **canal "Jobs"** de nuestra plataforma de chat con el siguiente formato:
+Publica tu hallazgo en el canal **«Jobs»** de nuestra plataforma de chat con el siguiente formato:
 
 #### Contenido del post
 

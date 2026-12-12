@@ -112,7 +112,7 @@ Conecten su buyer persona con el análisis de voz de marca de la actividad anter
 
 ### Paso 5: publicación
 
-Publiquen su investigación en el **canal "Voz y Personas"** con la siguiente información.
+Publiquen su investigación en el canal **«Voz y Personas»** con la siguiente información.
 
 #### Contenido del Post
 

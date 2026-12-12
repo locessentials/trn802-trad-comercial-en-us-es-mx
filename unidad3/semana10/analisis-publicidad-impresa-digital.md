@@ -24,7 +24,7 @@ El sitio **[Campaigns of the World](https://campaignsoftheworld.com/)** recopila
 
 1. **Explora el sitio** [Campaigns of the World](https://campaignsoftheworld.com/)
 2. **Selecciona una campaña** que incluya los tipos de publicidad impresa o digital que exploramos esta semana (anuncios impresos, comerciales, banners digitales, etc.)
-3. **Publica tu análisis** en el canal "Ad Campaigns" de Teams usando la plantilla de abajo
+3. **Publica tu análisis** en el canal **«Ad Campaigns»** de Teams usando la plantilla de abajo
 
 ### 📝 Plantilla para tu Publicación en Teams
 

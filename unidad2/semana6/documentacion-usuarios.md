@@ -118,7 +118,7 @@ Para el ejemplo que selecciones, analiza los siguientes elementos:
 
 ### Publicación del análisis
 
-**Dónde**: canal "Documentación para usuarios"
+**Dónde**: en el canal «Documentación para usuarios»
 
 **Formato de publicación:**
 

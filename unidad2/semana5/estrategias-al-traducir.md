@@ -131,7 +131,7 @@ Cada grupo seleccionará **uno** de los siguientes fragmentos:
 
 ### Publicación
 
-Publicarán su análisis en el **canal "Contractos Comerciales"**. Para el fragmento seleccionado, proporcionen:
+Publicarán su análisis en el canal **«Contratos comerciales»**. Para el fragmento seleccionado, proporcionen:
 
 **Línea de asunto**: "Análisis: [tipo de contrato] - [Nombres del equipo]"
 
