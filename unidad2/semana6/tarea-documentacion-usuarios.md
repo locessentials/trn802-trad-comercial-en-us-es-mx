@@ -155,39 +155,29 @@ Párrafo de 150-200 palabras que incluya:
 
 ### Evaluación de la traducción
 
-La traducción será evaluada usando criterios adaptados del **Marco MQM (Multidimensional Quality Metrics)**, con especial atención a las características únicas de la documentación técnica.
+La traducción será evaluada usando criterios adaptados del **Marco MQM (Multidimensional Quality Metrics)**. Después de evaluar los errores individuales en la traducción, tu texto recibirá una puntuación de **correspondencia general** y de **legibilidad general**.
 
 #### Correspondencia general (4 puntos máximo)
-- **4 - Excelente:** Transmite completamente el significado técnico y funcional del original
-- **3 - Buena:** Comunica efectivamente la información técnica con diferencias menores
-- **2 - Aceptable:** Transmite la información básica con algunas pérdidas de precisión técnica
-- **1 - Deficiente:** Diferencias importantes que afectan la comprensión de la funcionalidad
+- **4 - Excelente:** transmite completamente el significado y propósito del texto original
+- **3 - Buena:** comunica efectivamente la mayoría del contenido con diferencias menores
+- **2 - Aceptable:** transmite la información básica con algunas pérdidas de significado
+- **1 - Deficiente:** diferencias importantes que afectan la comprensión del mensaje
 
 #### Legibilidad general (4 puntos máximo)
-- **4 - Excelente:** Se lee naturalmente en español mexicano sin expansión excesiva
-- **3 - Buena:** Fluidez natural con expansión controlada y mínimas interferencias
-- **2 - Aceptable:** Comprensible pero con algunos problemas de naturalidad o longitud
-- **1 - Deficiente:** Difícil de leer, expansión problemática o calco evidente del inglés
-
-#### Criterios específicos para documentación técnica
-
-**Preservación del formato markdown**
-- Formato markdown mantenido correctamente
-- Enlaces y referencias preservados
-- Estructura visual intacta
-
-**Localización apropiada de elementos de interfaz**
-- Texto alternativo de imágenes localizado apropiadamente
-- Terminología de interfaz consistente y apropiada
-- Referencias técnicas adaptadas al contexto mexicano
+- **4 - Excelente:** se lee de forma completamente natural en español mexicano
+- **3 - Buena:** fluidez natural con mínimas interferencias del inglés
+- **2 - Aceptable:** comprensible pero con algunos problemas de naturalidad
+- **1 - Deficiente:** difícil de leer, calco evidente del inglés
 
 #### Efectividad comunicativa global
 
+Considerando tus puntuaciones de correspondencia y legibilidad, puedes determinar si tu traducción es efectiva, mayormente efectiva, algo inefectiva o inefectiva/incompleta.
+
 | **Nivel** | **Correspondencia** | **Legibilidad** | **Descripción** |
 |-----------|-------------------|-----------------|-----------------|
-| **Efectiva** | 4 | 3-4 | Funciona plenamente como documentación técnica en español |
-| **Mayormente efectiva** | 3 | 2-3 | Comunica efectivamente la información técnica con mínimos ajustes necesarios |
-| **Algo inefectiva** | 2 | 2-3 | Transmite la información básica pero requiere mejoras significativas |
+| **Efectiva** | 4 | 4 | Funciona plenamente como documentación técnica en español |
+| **Mayormente efectiva** | 3 | 3 | Comunica efectivamente los conceptos técnicos con mínimos ajustes necesarios |
+| **Algo inefectiva** | 2 | 2 | Transmite la información básica pero requiere mejoras significativas |
 | **Inefectiva** | 1 | 1 | No cumple la función de documentación técnica funcional |
 
 ---
