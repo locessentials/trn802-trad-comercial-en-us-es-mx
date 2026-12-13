@@ -24,7 +24,7 @@ Traducirás un comunicado de prensa sobre la expansión de EDF Renewables en el 
 
 Los comunicados de prensa son textos comerciales informativos altamente demandados profesionalmente. Cada empresa que opera internacionalmente necesita estos documentos traducidos constantemente, haciendo de esta una competencia directamente aplicable al mercado laboral.
 
-### Consideración crítica: Traducciones de pivote
+### Consideración crítica: traducciones de pivote
 
 **Importante**: El texto fuente en inglés fue adaptado de comunicados de prensa originalmente publicados en francés e inglés por EDF Renewables. Esto significa que podrías estar trabajando con una **traducción de pivote** (pivot translation), donde el inglés funcionó como lengua intermedia antes de llegar al español.
 

@@ -6,7 +6,7 @@ grand_parent: Unidad 2
 nav_order: 3
 ---
 
-# Tarea: documentación para usuarios
+# Tarea: traducción de documentación para usuarios
 
 **Valor**: 3 puntos
 

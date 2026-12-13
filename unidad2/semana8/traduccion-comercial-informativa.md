@@ -30,7 +30,7 @@ En las últimas semanas, has explorado cinco contextos comunicativos distintos d
 
 ### Tabla comparativa de audiencias
 
-| **Semana** | **Tipo de audiencia** | **Contexto comunicativo** | **Características clave** | **Tu trabajo** |
+| **Semana** | **Tipo de audiencia** | **Contexto comunicativo** | **Características clave** | **Tu tarea** |
 |---|---|---|---|---|
 | **Semana 3** | **Profesionales de comercio internacional** | Fundamentos teóricos y documentación comercial básica | - Terminología técnica estandarizada<br>- Precisión en clasificaciones y procesos<br>- Enfoque en marcos regulatorios | Glosario de términos comerciales |
 | **Semana 4** | **Proveedores y contratistas independientes** | Documentación de onboarding y términos de servicio | - Claridad en obligaciones y derechos<br>- Balance entre formalidad y accesibilidad<br>- Adaptación jurisdiccional | Traducción de "Introduction to Quality Reviews" |

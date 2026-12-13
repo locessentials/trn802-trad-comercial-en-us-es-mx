@@ -162,4 +162,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**Próxima actividad**: [Tarea: documentación para usuarios](tarea-documentacion-usuarios.md)
+**Próxima actividad**: [Tarea: traducción de documentación para usuarios](tarea-documentacion-usuarios.md)
