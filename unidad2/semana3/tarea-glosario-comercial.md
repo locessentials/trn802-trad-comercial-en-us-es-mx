@@ -124,10 +124,12 @@ Cada entrada del glosario debe unir la información terminológica requirida par
 
 ### Entregables
 
+- **Nomenclatura:** apellidos de cada integrante, separados por guiones bajos
 - **Proyecto individual**: `Apellidos_GlosarioComercial.docx`
   - Ejemplo: `Brandt_GlosarioComercial.docx`
 - **Para equipos**: `Apellidos1_Apellidos2_GlosarioComercial.docx`
   - Ejemplo: `Brandt_GuerreraFlores_GlosarioComercial.docx`
+- **Entrega:** una sola persona del equipo entrega los archivos
 
 ---
 

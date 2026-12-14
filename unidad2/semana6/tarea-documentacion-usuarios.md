@@ -121,16 +121,17 @@ En lugar del glosario especializado, incluye una lista de las aproximadamente 5 
 
 | **Fase del proyecto** | **Completada por** | **Tiempo dedicado / persona** | **Desafíos encontrados** |
 |----------------------|--------------------|-----------------------------|--------------------------|
-| Análisis del texto fuente y formato | | | |
-| Desarrollo de guías de estilo | | | |
+| Análisis de versiones (inglés/francés) | | | |
+| Investigación contextual | | | |
+| Glosario / guía de estilo | | | |
 | Traducción inicial | | | |
-| Revisión de formato markdown | | | |
-| Corrección de estilo final | | | |
+| Revisión inicial | | | |
+| Revisión final | | | |
 | Documentación y entrega | | | |
 
-**Total de horas del team member 1:**<br>
-**Total de horas del team member 2:**<br>
-**Total de horas del team member 3:**<br>
+**Total de horas del team member 1:**  
+**Total de horas del team member 2:**  
+**Total de horas del team member 3:**  
 **Total de horas del proyecto:** [suma total]
 
 **Reflexión grupal**  
@@ -145,9 +146,9 @@ Párrafo de 150-200 palabras que incluya:
 - **Archivos:** 
   - `Apellidos_lilt-translate-toolbar.md`
   - `Apellidos_lilt-toolbar-reflexión.docx`
-- **Nomenclatura:** primer apellido de cada integrante, separados por guiones
+- **Nomenclatura:** apellidos de cada integrante, separados por guiones bajos
 - **Ejemplo:** `HernándezMartínez_Brandt_lilt-translate-toolbar.md`
-- **Entrega:** una sola persona del equipo entrega ambos archivos
+- **Entrega:** una sola persona del equipo entrega los archivos
 
 ---
 

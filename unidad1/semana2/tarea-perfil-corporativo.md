@@ -101,6 +101,9 @@ Referencias en formato profesional:
 
 ## Entregables
 
+- **Nomenclatura:** apellidos de cada integrante, separados por guiones bajos
+- **Entrega:** una sola persona del equipo entrega los archivos
+
 ### Documento principal
 - **Proyecto individual**: `Apellidos_PerfilCorporativo.pdf`
 - **Para equipos**: `Apellidos1_Apellidos2_PerfilCorporativo.pdf`

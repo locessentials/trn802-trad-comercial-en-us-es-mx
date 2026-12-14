@@ -109,6 +109,8 @@ Incluyan todas las fuentes que consultaron al realizar su análisis en formato A
   - Ejemplo: `Brandt_ContratoComercial.docx`
 - **Equipos**: `Apellidos1_Apellidos2_ContratoComercial.docx`
   - Ejemplo: `Brandt_RodríguezMorales_ContratoComercial.docx`
+- **Nomenclatura:** apellidos de cada integrante, separados por guiones bajos
+- **Entrega:** una sola persona del equipo entrega los archivos
 
 ---
 

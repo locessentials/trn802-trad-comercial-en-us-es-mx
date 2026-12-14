@@ -106,17 +106,20 @@ Hay que descargar el archivo .md y abrirlo para ver el markdown crudo.
 
 **Registro detallado de tiempo y tareas**
 
-| **Fase del Proyecto** | **Completada por** | **Tiempo dedicado / persona** | **Desafíos encontrados** |
+| **Fase del proyecto** | **Completada por** | **Tiempo dedicado / persona** | **Desafíos encontrados** |
 |----------------------|--------------------|-----------------------------|--------------------------|
-| Análisis del texto fuente | | | |
-| Investigación terminológica | | | |
-| Creación del glosario | | | |
+| Análisis de versiones (inglés/francés) | | | |
+| Investigación contextual | | | |
+| Glosario / guía de estilo | | | |
 | Traducción inicial | | | |
 | Revisión inicial | | | |
 | Revisión final | | | |
 | Documentación y entrega | | | |
 
-**Total de horas del proyecto:** [Suma total]
+**Total de horas del team member 1:**  
+**Total de horas del team member 2:**  
+**Total de horas del team member 3:**  
+**Total de horas del proyecto:** [suma total]
 
 **Reflexión grupal**  
 Párrafo de 150-200 palabras que incluya:
@@ -133,7 +136,7 @@ Párrafo de 150-200 palabras que incluya:
   - `Apellidos_reflexión-quality-reviews.docx`
 - **Nomenclatura:** apellidos de cada integrante, separados por guiones bajos
 - **Ejemplo:** `Brandt_GuerreraFlores_intro-to-quality-reviews.md`
-- **Entrega:** una sola persona del equipo entrega ambos archivos
+- **Entrega:** una sola persona del equipo entrega los archivos
 
 ---
 

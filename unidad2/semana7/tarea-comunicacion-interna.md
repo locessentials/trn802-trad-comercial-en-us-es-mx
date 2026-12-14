@@ -79,17 +79,18 @@ Como sabes, tu tarea es traducir una página del sitio web de NetApp dirigida a 
 
 **Registro detallado de tiempo y tareas**
 
-| **Fase del Proyecto** | **Completada por** | **Tiempo dedicado / persona** | **Desafíos encontrados** |
+| **Fase del proyecto** | **Completada por** | **Tiempo dedicado / persona** | **Desafíos encontrados** |
 |----------------------|--------------------|-----------------------------|--------------------------|
 | Análisis del texto fuente | | | |
-| Investigación terminológica | | | |
-| Creación del glosario | | | |
+| Investigación contextual | | | |
+| Glosario / guía de estilo | | | |
 | Traducción inicial | | | |
 | Revisión inicial | | | |
 | Revisión final | | | |
 | Documentación y entrega | | | |
 
-**Total de horas del proyecto:** [Suma total]
+**Total de horas por integrante:**  
+**Total de horas del proyecto:** [suma total]
 
 **Reflexión grupal**  
 Párrafo de 150-200 palabras que incluya:  
@@ -103,9 +104,9 @@ Párrafo de 150-200 palabras que incluya:
 - **Archivos:** 
   - `Apellidos_life-at-netapp.md`
   - `Apellidos_netapp-reflexión.docx`
-- **Nomenclatura:** Apellido de cada integrante, separados por guiones bajos
+- **Nomenclatura:** apellidos de cada integrante, separados por guiones bajos
 - **Por ejemplo:** `Brandt_MoralesVega_life-at-netapp.md`
-- **Entrega:** Una sola persona del equipo entrega ambos archivos
+- **Entrega:** una sola persona del equipo entrega los archivos
 
 ---
 
